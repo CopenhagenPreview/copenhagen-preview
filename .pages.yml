@@ -383,6 +383,21 @@ content:
       - name: stedDetalje
         label: Adresse
         type: string
+      - name: faktaBillede
+        label: Billede under faktaboksen
+        type: image
+        description: 'Vises på forsiden under dato, sted og priser. Tom = intet billede.'
+      - name: faktaBilledeAlt
+        label: Beskrivelse af billedet (for skærmlæsere)
+        type: string
+      - name: faktaBilledeTekst
+        label: Billedtekst
+        type: string
+        description: 'Lille tekst under billedet. Kan være tom.'
+      - name: faktaBilledeLink
+        label: Link fra billedet
+        type: string
+        description: 'Fx https://www.nbt.dk/. Kan være tom.'
       - name: kontaktEmail
         label: Kontaktmail
         type: string

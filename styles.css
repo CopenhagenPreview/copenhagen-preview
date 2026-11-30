@@ -82,6 +82,10 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .facts dd { margin: 0; font-family: var(--display); font-size: 1.4rem; line-height: 1.2; }
 .facts dd small { display: block; font-family: var(--body); font-size: 0.9rem; color: var(--muted); }
 
+.fakta-billede { margin: 0; display: grid; gap: 8px; }
+.fakta-billede img { width: 100%; height: auto; mix-blend-mode: multiply; }
+.fakta-billede a { display: block; line-height: 0; }
+.fakta-billede figcaption { color: var(--muted); font-size: 0.7rem; }
 .stamp { width: 168px; height: 168px; transform: rotate(-9deg); transition: transform 0.6s cubic-bezier(.2,.8,.2,1); text-decoration: none; justify-self: start; }
 .stamp:hover { transform: rotate(351deg); }
 .stamp svg { width: 100%; height: 100%; overflow: visible; }
@@ -346,7 +350,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .about-label, .about-text, .about-venue > div, .audience,
   .x-none,
   .hero-main, .hero-side, .news-lead, .news-list, .page-head h1, .page-head .intro { grid-column: 1 / -1; }
-  .hero-side { border-left: 0; padding-left: 0; grid-template-columns: 1fr auto; align-items: start; }
+  .hero-side { border-left: 0; padding-left: 0; grid-template-columns: 1fr 1fr; align-items: start; gap: 32px; }
   .news-lead { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--ink); padding-bottom: 28px; }
   .sponsors, .band .wrap, .info { grid-template-columns: 1fr; }
   .slots--6 { grid-template-columns: repeat(3, 1fr); }

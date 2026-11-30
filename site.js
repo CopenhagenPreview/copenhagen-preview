@@ -67,6 +67,17 @@
       }).join(" · ") + "</small>");
     }
 
+    /* Billede under faktaboksen */
+    var fb = $("fakta-billede");
+    if (fb) {
+      if (S.faktaBillede) {
+        var bimg = '<img src="' + esc(src(S.faktaBillede)) + '" alt="' + esc(S.faktaBilledeAlt || "") + '">';
+        fb.innerHTML = (S.faktaBilledeLink ? '<a href="' + esc(S.faktaBilledeLink) + '">' + bimg + "</a>" : bimg) +
+          (S.faktaBilledeTekst ? '<figcaption class="mono">' + esc(S.faktaBilledeTekst) + "</figcaption>" : "");
+        fb.hidden = false;
+      } else { fb.hidden = true; fb.innerHTML = ""; }
+    }
+
     /* Nyheder */
     if ($("news") && nyheder.length) {
       var item = function (n) {
