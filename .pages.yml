@@ -354,6 +354,10 @@ content:
       - name: navn
         label: Konferencens navn
         type: string
+      - name: logo
+        label: Logo
+        type: image
+        description: 'Bruges i header og footer. Brug helst en PNG med gennemsigtig baggrund og ingen luft omkring logoet.'
       - name: tema
         label: Overskrift på forsiden
         type: string

@@ -37,6 +37,9 @@
         program = list(C.program), sponsorer = list(C.sponsorer), om = C.om || {}, info = C.billetinfo || {};
     var tel = function () { return "tel:+45" + String(S.kontaktTelefon || "").replace(/\s/g, ""); };
 
+    /* Logo fra Indstillinger */
+    if (S.logo) document.querySelectorAll(".logo img").forEach(function (img) { img.src = src(S.logo); if (S.navn) img.alt = S.navn; });
+
     /* Fælles felter */
     document.querySelectorAll("[data-konf]").forEach(function (el) {
       var key = el.getAttribute("data-konf");
