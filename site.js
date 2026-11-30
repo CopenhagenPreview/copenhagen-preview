@@ -256,5 +256,6 @@
 
     var y = $("year"); if (y) y.textContent = new Date().getFullYear();
     document.documentElement.classList.add("indhold-klar");
+    document.documentElement.classList.remove("laster");
   }
 })();
