@@ -36,7 +36,7 @@ p { margin: 0; }
 
 /* Masthead */
 /* Header: logo og menu på én linje */
-.site-header { border-bottom: 4px solid var(--ink); }
+.site-header { border-bottom: 1px solid var(--ink); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px 40px; padding-top: 22px; padding-bottom: 18px; }
 .wordmark { text-decoration: none; font-family: var(--display); font-weight: 500; font-size: clamp(2.3rem, 6.6vw, 5.8rem); line-height: 0.88; letter-spacing: -0.025em; }
 .wordmark .konf { font-style: italic; color: var(--signal); font-weight: 400; }
@@ -74,7 +74,7 @@ p { margin: 0; }
 .hero-side { grid-column: span 4; border-left: 1px solid var(--ink); padding-left: 32px; display: grid; align-content: start; gap: 24px; }
 .facts { margin: 0; display: grid; }
 .facts div { border-top: 1px solid var(--ink); padding: 12px 0 14px; display: grid; gap: 2px; }
-.facts div:first-child { border-top-width: 4px; }
+.facts div:first-child { border-top: 0; padding-top: 0; }
 .facts dt { color: var(--muted); }
 .facts dd { margin: 0; font-family: var(--display); font-size: 1.4rem; line-height: 1.2; }
 .facts dd small { display: block; font-family: var(--body); font-size: 0.9rem; color: var(--muted); }
