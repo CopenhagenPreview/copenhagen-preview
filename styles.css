@@ -42,7 +42,8 @@ p { margin: 0; }
 .wordmark .konf { font-style: italic; color: var(--signal); font-weight: 400; }
 .logo { display: block; line-height: 0; flex: none; }
 .site-header .logo img { width: clamp(179px, 30vw, 380px); height: auto; }
-.footer .logo img { width: min(224px, 100%); }
+.logo img { height: auto; }
+.footer .logo img { width: min(224px, 100%); height: auto; }
 
 .mainnav { min-width: 0; }
 .mainnav ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: clamp(14px, 1.8vw, 28px); overflow-x: auto; scrollbar-width: none; }
