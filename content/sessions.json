@@ -4,7 +4,6 @@
     "titel": "Historien bag brand storytelling: Hvad Roomies kan lære os",
     "billede": "/billeder/roomies.jpg",
     "billedeFokus": "50% 38%",
-    "maerke": "",
     "beskrivelse": "Hvad sker der, når et brand bevæger sig ud over traditionel markedsføring og skaber sin egen originale underholdning?",
     "mere": [
       "Hvad sker der, når et brand bevæger sig ud over traditionel markedsføring og skaber sin egen originale underholdning? Showrunnerne Cyrus Ferguson og Brooke Brazer tager os med bag kulisserne på Bilts vertikale sociale sitcom Roomies. De fortæller om tankerne, den kreative proces og produktionen bag serien, og om hvorfor et brand nogle gange gør det stærkeste indtryk ved at træde i baggrunden.",
@@ -47,9 +46,8 @@
   {
     "type": "Session",
     "titel": "AI for public relations og kommunikation",
-    "billede": "/billeder/ai-for-public-relations.jpg",
+    "billede": "/billeder/xxlarge_9781398625037.jpg",
     "billedeFokus": "50% 30%",
-    "maerke": "",
     "beskrivelse": "Stephen Waddington om, hvordan kommunikationsfaget tager AI i brug, så det styrker både arbejdet og fagets plads ved ledelsesbordet.",
     "mere": [
       "AI ændrer allerede, hvordan vi skriver, planlægger og måler kommunikation. Men det afgørende er ikke værktøjerne. Det er, om faget bruger dem til at blive en stærkere del af organisationens strategi og ledelse, eller ender som et produktionsled, maskinerne kan overtage.",
@@ -75,8 +73,6 @@
   {
     "type": "Tema",
     "titel": "Når maskinen skriver med",
-    "billede": "",
-    "billedeFokus": "",
     "maerke": "50 %",
     "beskrivelse": "Omkring halvdelen af de engelsksprogede artikler på nettet er nu skrevet af AI. Hvad betyder det for dem, der lever af at skrive?",
     "mere": [
@@ -84,14 +80,11 @@
       "Hvad sker der med troværdighed, afsender og læserens tillid, når en stor del af teksten omkring os er skrevet af maskiner?"
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november",
-    "personer": []
+    "talere": "Annonceres i slutningen af november"
   },
   {
     "type": "Tema",
     "titel": "Platformene flytter publikum",
-    "billede": "",
-    "billedeFokus": "",
     "maerke": "44 %",
     "beskrivelse": "YouTube er den mest brugte podcastplatform i USA. Globale platforme afgør i stigende grad, hvad borgerne får adgang til.",
     "mere": [
@@ -99,14 +92,11 @@
       "Globale platforme afgør i stigende grad, hvilke nyheder, hvilken viden og hvilken kultur borgerne møder. Hvad betyder det for danske medier og institutioner?"
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november",
-    "personer": []
+    "talere": "Annonceres i slutningen af november"
   },
   {
     "type": "Tema",
     "titel": "Unge og chatbots",
-    "billede": "",
-    "billedeFokus": "",
     "maerke": "72 %",
     "beskrivelse": "72 procent af amerikanske teenagere har brugt AI-chatbots til personlige samtaler. Også i Danmark taler unge med maskinerne.",
     "mere": [
@@ -114,14 +104,11 @@
       "Forskellen mellem USA og Danmark er ikke et fripas. Den er et forspring, vi kan bruge."
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november",
-    "personer": []
+    "talere": "Annonceres i slutningen af november"
   },
   {
     "type": "Tema",
     "titel": "AI og klimakrisen",
-    "billede": "",
-    "billedeFokus": "",
     "maerke": "AI + klima",
     "beskrivelse": "AI og klimakrisen kræver fælles beslutninger af en størrelse, demokratierne aldrig har stået over for.",
     "mere": [
@@ -129,14 +116,11 @@
       "Hvordan kommunikerer man om forandringer, der er så store, at de er svære at få øje på i hverdagen?"
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november",
-    "personer": []
+    "talere": "Annonceres i slutningen af november"
   },
   {
     "type": "Tema",
     "titel": "Autokrati og dyrket mistillid",
-    "billede": "",
-    "billedeFokus": "",
     "maerke": "Tillid",
     "beskrivelse": "Mistillid dyrkes og udnyttes digitalt af aktører, der ved præcis, hvor samfundets revner går.",
     "mere": [
@@ -144,14 +128,11 @@
       "Hvilken rolle skal journalister, kommunikatører og kunstnere spille, når andre ikke spiller efter reglerne? Og hvad kan vi konkret gøre?"
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november",
-    "personer": []
+    "talere": "Annonceres i slutningen af november"
   },
   {
     "type": "Tema",
     "titel": "Medier som demokratisk infrastruktur",
-    "billede": "",
-    "billedeFokus": "",
     "maerke": "Demokrati",
     "beskrivelse": "Medier og institutioner er den infrastruktur, en demokratisk samtale hviler på.",
     "mere": [
@@ -159,7 +140,6 @@
       "Problemet er ikke adgangen til tallene. Problemet er, at vi læser dem som nyheder om teknologi i stedet for som beskrivelser af vores eget marked, og af de vilkår, borgerne får adgang til viden, nyheder og kultur under."
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november",
-    "personer": []
+    "talere": "Annonceres i slutningen af november"
   }
 ]
