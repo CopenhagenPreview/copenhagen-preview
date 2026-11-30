@@ -63,7 +63,7 @@
       var hoved = billetter.filter(function (b) { return b.fremhaevet; })[0] || billetter[0];
       var andre = billetter.filter(function (b) { return b !== hoved && b.pris != null && b.pris !== ""; });
       set("pris-fakta", esc(kr(hoved.pris)) + "<small>" + andre.map(function (b) {
-        return esc(b.navn) + " " + esc(kr(b.pris)) + (b.stempel ? " (" + esc(b.stempel) + ")" : "");
+        return esc(b.navn) + " " + esc(kr(b.pris));
       }).join(" · ") + "</small>");
     }
 
