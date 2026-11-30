@@ -12,30 +12,24 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="masthead masthead--small"><div class="wrap">
+<header class="site-header"><div class="wrap">
   <a class="logo" href="index.html"><img src="logo.png" alt="Copenhagen Preview" width="1600" height="209"></a>
-  <div class="issue mono"><strong data-konf="datoKort"></strong><span data-konf="sted"></span></div>
+  <nav class="mainnav mono" aria-label="Hovedmenu"><ul>
+    <li><a href="index.html">Forside</a></li>
+    <li><a href="program.html">Program</a></li>
+    <li><a href="billetter.html">Billetter</a></li>
+    <li><a href="index.html#nyheder">Nyheder</a></li>
+    <li><a href="index.html#sponsorer">Sponsorer</a></li>
+    <li><a href="om.html" aria-current="page">Om</a></li>
+    <li class="nav-cta"><a href="billetter.html">Køb billet →</a></li>
+  </ul></nav>
 </div></header>
-<nav class="mainnav mono" aria-label="Hovedmenu"><div class="wrap"><ul>
-  <li><a href="index.html">Forside</a></li>
-  <li><a href="program.html">Program</a></li>
-  <li><a href="billetter.html">Billetter</a></li>
-  <li><a href="index.html#nyheder">Nyheder</a></li>
-  <li><a href="index.html#sponsorer">Sponsorer</a></li>
-  <li><a href="om.html" aria-current="page">Om</a></li>
-  <li class="nav-cta"><a href="billetter.html">Køb billet →</a></li>
-</ul></div></nav>
 <main>
 <section class="section"><div class="wrap">
   <div class="about">
     <div class="about-label"><span class="mono red">Konferencen</span><h2>Copenhagen Preview 2027</h2></div>
     <div class="about-text" id="om-indledning"></div>
   </div>
-  <dl class="about-venue">
-    <div><dt class="mono">Hvornår</dt><dd><span data-konf="datoLang"></span><br><span data-konf="tid"></span></dd></div>
-    <div><dt class="mono">Hvor</dt><dd><span data-konf="sted"></span><br><span data-konf="stedDetalje"></span></dd></div>
-    <div><dt class="mono">Hvem</dt><dd>Over 300 fagfolk fra medier og kommunikation</dd></div>
-  </dl>
 </div></section>
 
 <section class="section"><div class="wrap">
