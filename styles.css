@@ -202,6 +202,10 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .tag--Pause, .tag--Netværk { border-color: var(--muted); color: var(--muted); }
 .note { color: var(--muted); padding-bottom: 8px; }
 
+/* Programsiden, før programmet er klar */
+.program-tom { padding: 72px 0 96px; display: grid; gap: 36px; }
+.program-tom-tekst { font-family: var(--display); font-size: clamp(2rem, 4.6vw, 3.6rem); line-height: 1.08; letter-spacing: -0.02em; max-width: 20em; text-wrap: balance; }
+
 /* Ticket page */
 .tickets { border-top: 4px solid var(--ink); margin-top: 40px; }
 .ticket { display: grid; grid-template-columns: 1.3fr 1.2fr 0.8fr auto; gap: 28px; align-items: start; border-bottom: 1px solid var(--ink); padding: 26px 0; position: relative; }

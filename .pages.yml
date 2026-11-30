@@ -422,8 +422,12 @@ content:
       - name: sessionsNote
         label: Tekst over Speakers & sessions
         type: text
+      - name: visProgram
+        label: Vis programmet
+        type: boolean
+        description: 'Slå til, når programmet er klar. Indtil da viser programsiden kun teksten herunder.'
       - name: programNote
-        label: Tekst øverst på programsiden
+        label: Tekst på programsiden (når programmet ikke vises)
         type: text
       - name: sponsorTekst
         label: 'Tekst i "Bliv samarbejdspartner"'

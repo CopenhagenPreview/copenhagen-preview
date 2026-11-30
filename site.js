@@ -127,8 +127,10 @@
     set("teaser", sessions.map(function (p, i) { return boxHtml(p, i, false, "sessions", i); }).join(""));
     var sNote = $("sessions-note"); if (sNote) sNote.textContent = S.sessionsNote || "";
 
-    if ($("schedule")) {
-      var pNote = $("program-note"); if (pNote) pNote.textContent = S.programNote || "";
+    var pNote = $("program-note"); if (pNote) pNote.textContent = S.programNote || "";
+    if ($("program-tom")) $("program-tom").hidden = !!S.visProgram;
+    if ($("program-fuldt")) $("program-fuldt").hidden = !S.visProgram;
+    if ($("schedule") && S.visProgram) {
       var n = 0;
       set("schedule", program.map(function (p, idx) {
         var time = '<div class="tl-time">' + esc(p.start) + (p.slut ? "<small>til " + esc(p.slut) + "</small>" : "") + "</div>";

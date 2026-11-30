@@ -21,6 +21,7 @@
   "nyhedsbrevUrl": "https://www.copenhagen-review-of-communication.com/#/portal/signup",
   "sosterSite": "https://www.copenhagen-review-of-communication.com/",
   "sessionsNote": "Programmet annonceres løbende. Her er de første sessioner og de temaer, dagen tager fat på. Klik på en session for at møde oplægsholderne.",
-  "programNote": "Programmet til Copenhagen Preview 2027 annonceres løbende. Indtil da kan du se, hvordan dagen er bygget op.",
+  "visProgram": false,
+  "programNote": "Sessions og speakers annonceres løbende, og det endelige program fastlægges i januar.",
   "sponsorTekst": "Vil din organisation støtte eller samarbejde om Copenhagen Preview? Kontakt Felicia Elisabeth Jackson."
 }

@@ -30,13 +30,21 @@
   <h1>Program</h1>
   <div class="intro">
     <p><strong data-konf="datoLang"></strong>, <span data-konf="tid"></span>, på <span data-konf="sted"></span>.</p>
-    <p id="program-note"></p>
     <p><a class="link-arrow" href="billetter.html">Køb billet →</a></p>
   </div>
 </div></section>
 <div class="wrap">
-  <div class="schedule" id="schedule"></div>
-  <p class="note mono">Ret til ændringer forbeholdes.</p>
+  <div class="program-tom" id="program-tom" hidden>
+    <p class="program-tom-tekst" id="program-note"></p>
+    <div class="cta-row">
+      <a class="btn" href="index.html#speakers-sessions">Se speakers &amp; sessions</a>
+      <a class="link-arrow" data-nyhedsbrev href="#">Få besked, når programmet er klar →</a>
+    </div>
+  </div>
+  <div id="program-fuldt" hidden>
+    <div class="schedule" id="schedule"></div>
+    <p class="note mono">Ret til ændringer forbeholdes.</p>
+  </div>
 </div>
 </main>
 <footer class="footer"><div class="wrap">
