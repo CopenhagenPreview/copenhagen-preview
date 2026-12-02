@@ -281,8 +281,17 @@ content:
     path: content/om.json
     format: json
     fields:
+      - name: temaLabel
+        label: Lille rød overskrift over temaet
+        type: string
+      - name: temaOverskrift
+        label: Overskrift på temaet
+        type: string
+      - name: temaUnderoverskrift
+        label: Underoverskrift på temaet
+        type: string
       - name: indledning
-        label: Konferencen (afsnit)
+        label: Tekst om temaet (afsnit)
         type: text
         list: true
       - name: frem

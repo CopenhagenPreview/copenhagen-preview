@@ -1,26 +1,28 @@
 {
+  "temaLabel": "Årets tema",
+  "temaOverskrift": "The Humans Are Coming",
+  "temaUnderoverskrift": "Comeback til mennesker, hvis vi tør",
   "indledning": [
-    "Den 11. marts 2027 samler vi 300+ fagfolk fra medier og kommunikationsbranchen på Nørrebro Teater i København til en heldagskonference, der oversætter de internationale forskydninger i medier og kommunikation til danske vilkår.",
-    " En redaktionelt kurateret dag, hvor hver session sætter teori op mod praksis og slutter et sted, du kan bruge mandag morgen."
+    "Copenhagen Preview 2027 oversætter de internationale forskydninger i medier og kommunikation til danske vilkår. Et preview er ikke en forudsigelse, men et forsøg på at se det, der allerede er her, mens det stadig er her. Årets tema, The Humans Are Coming er hverken en protest mod teknologien eller et nostalgisk ønske om at skrue tiden tilbage. Temaet bygger på en enkel påstand: Når AI kan klare mere og mere af det målbare, er adgangen til AI ikke længere det, der gør forskellen. Det gør evnen til at vide, hvad vi vil bruge den til, og modet til at stå ved det.",
+    "For de journalister, redaktører, forskere, formidlere og kommunikatører, der samles på Nørrebro Teater, er det et meget konkret spørgsmål. Det rører ved selve produktet, ved relationen til publikum og ved den tillid, som både medier og afsendere er afhængige af. Når maskinen kan skrive det første udkast, bliver vurderingen, prioriteringen og holdningen det menneskelige bidrag. Det er dømmekraften, ikke produktionen, der gør forskellen. Publikum følger i stigende grad stemmer og personer frem for institutioner, og tilliden hviler på mennesker, der holder det, de lover. Algoritmen kan hjælpe indhold frem, men den kan ikke erstatte en stærk idé, og originalitet vejer tungere end perfekt polering. Nogle gange er det netop friktionen, altså den svære samtale, den skæve idé og det uperfekte, der skaber forbindelse mellem mennesker. Derfor bliver nysgerrighed, mod, kreativitet, empati og kommunikation til hårde kompetencer.",
+    "Dagens samlende spørgsmål er derfor ikke, hvor meget vi kan automatisere. Det er snarere, hvordan godt ser ud: medier og organisationer, hvor AI løfter mennesker frem i stedet for at skjule dem. Det er også et demokratisk spørgsmål. Få globale platforme afgør i stigende grad, hvad borgerne får adgang til, og mistillid bliver dyrket digitalt. Derfor er medier og institutioner den infrastruktur, som den offentlige samtale hviler på. Hver session sætter teori op mod praksis og slutter et sted, du kan bruge mandag morgen. The humans are coming, hvis vi tør."
   ],
   "frem": [
     "Vi ser nutiden gennem et bakspejl, sagde McLuhan. Vi marcherer baglæns ind i fremtiden.",
-    "Sådan er branchen bygget. Vi laver reviews. Vi analyserer det, der er sket, med en præcision, der først bliver mulig, når det er for sent at handle på den. Mediet, der er afsender her, hedder endda Copenhagen Review of Communication.",
-    "Et preview er den modsatte bevægelse. Ikke en forudsigelse, for de rammer sjældent. Et forsøg på at se det, der allerede er her, mens det stadig er her.",
+    "Sådan er branchen bygget. Vi laver reviews. Vi analyserer det, der er sket, med en præcision, der først bliver mulig, når det er for sent at handle på den. Et preview er den modsatte bevægelse. Ikke en forudsigelse, for de rammer sjældent. Et forsøg på at se det, der allerede er her, mens det stadig er her.",
     "For hvert år lægger branchen budget for et år, den ikke kan se. I marts går det op for os, at det afgørende skete i november.",
     "Tallene er ikke hemmelige. Omkring halvdelen af alle engelsksprogede artikler på nettet er i dag AI-genereret. YouTube er den mest brugte podcastplatform i USA med 44 procent, mod Spotifys 14. Og i USA har 72 procent af teenagere brugt AI-chatbots til personlige samtaler, mens et dansk studie fra Aarhus Universitet finder, at 14,6 procent af unge har haft venneagtige samtaler med en chatbot. Forskellen er ikke et fripas. Den er et forspring, vi kan bruge.",
     "Problemet er ikke adgangen til tallene. Problemet er, at vi læser dem som nyheder om teknologi i stedet for som beskrivelser af vores eget marked, og af de vilkår, borgerne får adgang til viden, nyheder og kultur under.",
-    "AI og klimakrisen kræver fælles beslutninger af en størrelse, demokratierne aldrig har stået over for. Samtidig vinder autokratierne frem, og mistillid dyrkes og udnyttes digitalt af aktører, der ved præcis, hvor samfundets revner går. Hvilken rolle skal journalister, kommunikatører og kunstnere spille, når andre ikke spiller efter reglerne? Og hvad kan vi konkret gøre?",
-    "Medier og institutioner er den infrastruktur, en demokratisk samtale hviler på, og få globale platforme afgør i stigende grad, hvad borgerne får adgang til. Copenhagen Preview 2027 er bygget til at lukke hullet mellem november og marts."
+    "AI & klimakrisen kræver fælles beslutninger af en størrelse, demokratierne aldrig har stået over for. Samtidig vinder autokratierne frem, og mistillid dyrkes og udnyttes digitalt af aktører, der ved præcis, hvor samfundets revner går. Hvilken rolle skal journalister og kommunikatører og medier spille, når andre ikke spiller efter reglerne? Og hvad kan vi konkret gøre?"
   ],
   "principper": [
     {
-      "titel": "Ingen leverandører på scenen",
-      "tekst": "Scenen er til indsigt, ikke til salg."
+      "titel": "Dømmekraft frem for produktion",
+      "tekst": "Når maskinen kan skrive det første udkast, er vurderingen, prioriteringen og holdningen det menneskelige bidrag."
     },
     {
-      "titel": "Ingen paneler, hvor fire mennesker er enige",
-      "tekst": "Vi sætter folk sammen, der har noget at tale om."
+      "titel": "Originalitet frem for polering",
+      "tekst": "Algoritmen kan hjælpe indhold frem, men den kan ikke erstatte en stærk idé."
     },
     {
       "titel": "Redaktionelt kurateret",

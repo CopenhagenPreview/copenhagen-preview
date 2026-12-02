@@ -221,6 +221,9 @@
     var sTekst = $("sponsor-tekst"); if (sTekst) sTekst.textContent = S.sponsorTekst || "";
 
     /* Om-siden og forsidens principper */
+    set("om-tema-label", esc(om.temaLabel || ""));
+    set("om-tema-overskrift", esc(om.temaOverskrift || ""));
+    set("om-tema-under", esc(om.temaUnderoverskrift || ""));
     set("om-indledning", paras(om.indledning));
     set("om-frem", paras(om.frem));
     set("om-arrangoer", paras(om.samarbejde));
