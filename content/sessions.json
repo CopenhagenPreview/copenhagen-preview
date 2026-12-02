@@ -4,6 +4,7 @@
     "titel": "Historien bag brand storytelling: Hvad Roomies kan lære os",
     "billede": "/billeder/roomies.jpg",
     "billedeFokus": "50% 38%",
+    "billedeHele": false,
     "beskrivelse": "Hvad sker der, når et brand bevæger sig ud over traditionel markedsføring og skaber sin egen originale underholdning?",
     "mere": [
       "Hvad sker der, når et brand bevæger sig ud over traditionel markedsføring og skaber sin egen originale underholdning? Showrunnerne Cyrus Ferguson og Brooke Brazer tager os med bag kulisserne på Bilts vertikale sociale sitcom Roomies. De fortæller om tankerne, den kreative proces og produktionen bag serien, og om hvorfor et brand nogle gange gør det stærkeste indtryk ved at træde i baggrunden.",
@@ -47,7 +48,8 @@
     "type": "Session",
     "titel": "State of Corporate Communication 2027",
     "billede": "/billeder/pr-three-horizons.jpg",
-    "billedeFokus": "",
+    "billedeHele": true,
+    "billedeBaggrund": "#EBF4EC",
     "beskrivelse": "Kommunikation er kommet på agendaen og tættere på ledelsen end nogensinde.",
     "mere": [
       "Kommunikation er kommet på agendaen og tættere på ledelsen end nogensinde. Samtidig er vi på vej ind i et zero click-internet, hvor agenterne er vores nye læsere og afgør vores omdømme. Indhold er blevet gratis, opmærksomheden en mangelvare, og workslop er det nye problem.",
@@ -68,15 +70,14 @@
         "url": "https://wadds.co.uk/",
         "linkTekst": "wadds.co.uk →"
       }
-    ],
-    "billedeHele": true,
-    "billedeBaggrund": "#EBF4EC"
+    ]
   },
   {
     "type": "Session",
     "titel": "The Slopification of Everything",
     "billede": "/billeder/slopification.jpg",
     "billedeFokus": "50% 40%",
+    "billedeHele": false,
     "maerke": "Slop",
     "beskrivelse": "Ingen kan undslippe AI-slop. Flodbølgen af workslop, slopganda og thinkslop. Ja, whatever slop.",
     "mere": [
@@ -101,11 +102,12 @@
   },
   {
     "type": "Tema",
-    "titel": "Platformene flytter publikum",
-    "maerke": "44 %",
-    "beskrivelse": "YouTube er den mest brugte podcastplatform i USA. Globale platforme afgør i stigende grad, hvad borgerne får adgang til.",
+    "titel": "Mennesker i lænestole - hvad sker der på YouTube lige nu?",
+    "billede": "/billeder/1793699223502.jpg",
+    "billedeHele": false,
+    "beskrivelse": "YouTube er blevet verdens største tv-kanal og spiste podcasten til morgenmad. Se de de trends der lige nu ændrer platformenog hør om creators, publikum og AI-video og om, hvorfor smag og et tydeligt ståsted betyder mere end teknik.",
     "mere": [
-      "I USA er YouTube den mest brugte podcastplatform med 44 procent, mens Spotify står på 14 procent. Lyd er blevet video, og publikum følger platformen.",
+      "I dag ser folk YouTube på stuens fladskærm, og et af de mest sete formater er det mest enkle af dem alle: to mennesker, to mikrofoner og en lang samtale. Samtidig gør AI det muligt for alle at producere noget, der ligner høj kvalitet. Hvad får så folk til at se med?\n\nJoe Bergan, der har ansvaret for partnerskaber i Norden hos YouTube Northern Europe, viser de trends, der lige nu ændrer platformen. Han taler om creators, publikum og AI-video og om, hvorfor smag og et tydeligt ståsted betyder mere end teknik. Han bruger YouTubes nye rapport om menneskelig kreativitet og AI som afsæt.\n\nHvis du arbejder med kommunikation, får du et billede af, hvor dit publikum er på vej hen. Og et bud på, hvad det kræver at få dem til at blive.",
       "Globale platforme afgør i stigende grad, hvilke nyheder, hvilken viden og hvilken kultur borgerne møder. Hvad betyder det for danske medier og institutioner?"
     ],
     "talereLabel": "Oplægsholdere",
@@ -114,6 +116,7 @@
   {
     "type": "Tema",
     "titel": "Unge og chatbots",
+    "billedeHele": false,
     "maerke": "72 %",
     "beskrivelse": "72 procent af amerikanske teenagere har brugt AI-chatbots til personlige samtaler. Også i Danmark taler unge med maskinerne.",
     "mere": [
@@ -126,6 +129,7 @@
   {
     "type": "Tema",
     "titel": "AI og klimakrisen",
+    "billedeHele": false,
     "maerke": "AI + klima",
     "beskrivelse": "AI og klimakrisen kræver fælles beslutninger af en størrelse, demokratierne aldrig har stået over for.",
     "mere": [
@@ -138,6 +142,7 @@
   {
     "type": "Tema",
     "titel": "Autokrati og dyrket mistillid",
+    "billedeHele": false,
     "maerke": "Tillid",
     "beskrivelse": "Mistillid dyrkes og udnyttes digitalt af aktører, der ved præcis, hvor samfundets revner går.",
     "mere": [
@@ -150,6 +155,7 @@
   {
     "type": "Tema",
     "titel": "Medier som demokratisk infrastruktur",
+    "billedeHele": false,
     "maerke": "Demokrati",
     "beskrivelse": "Medier og institutioner er den infrastruktur, en demokratisk samtale hviler på.",
     "mere": [
