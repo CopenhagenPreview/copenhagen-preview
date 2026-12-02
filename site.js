@@ -221,16 +221,24 @@
       var cls = pladser === 1 ? "slots--1" : pladser <= 4 ? "slots--" + pladser : "slots--6";
       return '<div class="tier"><h3>' + esc(lvl.navn) + '</h3><div class="slots ' + cls + '">' + slots.join("") + "</div></div>";
     }).join(""));
-    /* Logoer fylder lige meget: bredden afhænger af forholdet mellem bredde og højde */
+    /* Logoer fylder lige meget: størrelsen afhænger af forholdet mellem bredde og højde.
+       På mobil får brede logoer mere plads på rækken. */
+    var mobil = window.matchMedia ? window.matchMedia("(max-width: 720px)") : null;
     var fitLogo = function (img) {
       var r = img.naturalWidth / img.naturalHeight; if (!r) return;
-      var w = 40 * Math.sqrt(r);              /* % af feltets bredde */
-      var maxW = 80 * r / 1.5;                /* så højden højst bliver ca. 80 % af feltet */
-      img.style.width = Math.min(95, w, maxW).toFixed(1) + "%";
+      if (mobil && mobil.matches) {
+        img.style.width = Math.round(Math.sqrt(3200 * r)) + "px";
+      } else {
+        var w = 40 * Math.sqrt(r);              /* % af feltets bredde */
+        var maxW = 80 * r / 1.5;                /* så højden højst bliver ca. 80 % af feltet */
+        img.style.width = Math.min(95, w, maxW).toFixed(1) + "%";
+      }
     };
+    var fitAll = function () { document.querySelectorAll(".slot img").forEach(fitLogo); };
     document.querySelectorAll(".slot img").forEach(function (img) {
       if (img.complete) fitLogo(img); else img.addEventListener("load", function () { fitLogo(img); });
     });
+    if (mobil) { if (mobil.addEventListener) mobil.addEventListener("change", fitAll); else if (mobil.addListener) mobil.addListener(fitAll); }
     var sTekst = $("sponsor-tekst"); if (sTekst) sTekst.textContent = S.sponsorTekst || "";
 
     /* Om-siden og forsidens principper */

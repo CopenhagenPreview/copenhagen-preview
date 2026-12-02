@@ -376,7 +376,9 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .principles { grid-template-columns: 1fr; border-left: 0; }
   .principle { border-right: 0; border-top: 1px solid var(--ink); padding: 14px 0; }
   .audience { grid-template-columns: 1fr; }
-  .slots--3 { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .slots--3 { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 8px 0; }
+  .slots--3 .slot { aspect-ratio: auto; padding: 0; }
+  .slots--3 .slot img { max-width: 100%; }
   .modal { width: calc(100% - 24px); max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); box-shadow: 6px 6px 0 var(--signal); }
   .modal-inner { grid-template-columns: 1fr; }
   .modal-img { display: none; }
