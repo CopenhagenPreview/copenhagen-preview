@@ -46,8 +46,8 @@
   {
     "type": "Session",
     "titel": "State of Corporate Communication 2027",
-    "billede": "/billeder/xxlarge_9781398625037.jpg",
-    "billedeFokus": "50% 30%",
+    "billede": "/billeder/pr-three-horizons.jpg",
+    "billedeFokus": "",
     "beskrivelse": "Kommunikation er kommet på agendaen og tættere på ledelsen end nogensinde.",
     "mere": [
       "Kommunikation er kommet på agendaen og tættere på ledelsen end nogensinde. Samtidig er vi på vej ind i et zero click-internet, hvor agenterne er vores nye læsere og afgør vores omdømme. Indhold er blevet gratis, opmærksomheden en mangelvare, og workslop er det nye problem.",
@@ -68,7 +68,9 @@
         "url": "https://wadds.co.uk/",
         "linkTekst": "wadds.co.uk →"
       }
-    ]
+    ],
+    "billedeHele": true,
+    "billedeBaggrund": "#EBF4EC"
   },
   {
     "type": "Session",
