@@ -355,6 +355,14 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .site-header .mainnav { width: 100%; }
 }
 @media (max-width: 960px) {
+  .modal-inner { grid-template-columns: 1fr; }
+  .modal-img { display: none; }
+  .modal-thumb { display: block; width: 64px; height: 64px; flex: none; overflow: hidden; border: 1px solid var(--ink); }
+  .modal-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .modal-thumb .ph { padding: 4px 6px; }
+  .modal-thumb .ph span { font-size: 1.6rem; }
+  .modal-thumb .ph--word span { font-size: 0.8rem; letter-spacing: 0; }
+  .modal-top-left { display: flex; align-items: center; gap: 12px; }
   .principles { grid-template-columns: 1fr 1fr; }
   .about-label, .about-text, .about-venue > div, .audience,
   .x-none,
