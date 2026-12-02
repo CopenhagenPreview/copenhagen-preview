@@ -73,8 +73,8 @@
   {
     "type": "Session",
     "titel": "The Slopification of Everything",
-    "billede": "",
-    "billedeFokus": "",
+    "billede": "/billeder/slopification.jpg",
+    "billedeFokus": "50% 40%",
     "maerke": "Slop",
     "beskrivelse": "Ingen kan undslippe AI-slop. Flodbølgen af workslop, slopganda og thinkslop. Ja, whatever slop.",
     "mere": [
@@ -85,7 +85,17 @@
     ],
     "talereLabel": "Oplægsholder",
     "talere": "Johan Farkas",
-    "personer": []
+    "personer": [
+      {
+        "navn": "Johan Farkas",
+        "rolle": "Speaker",
+        "billede": "/billeder/johan-farkas.jpg",
+        "billedeFokus": "50% 30%",
+        "bio": [
+          "Johan Farkas er adjunkt i medievidenskab på Københavns Universitet og ekspert i slopganda. Han forsker i krydsfeltet mellem digitale medier og demokrati og har skrevet bogen Post-Truth, Fake News and Democracy."
+        ]
+      }
+    ]
   },
   {
     "type": "Tema",
