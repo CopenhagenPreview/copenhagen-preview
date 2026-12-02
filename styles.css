@@ -142,10 +142,11 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .slots--1 { grid-template-columns: 1fr; }
 .slots--4 { grid-template-columns: repeat(4, 1fr); }
 .slots--6 { grid-template-columns: repeat(6, 1fr); }
-.slot { border: 1px solid var(--ink); aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 14px; text-decoration: none; text-align: center; overflow: hidden; }
+.slot { aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 8px; text-decoration: none; text-align: center; overflow: hidden; }
 .slots--1 .slot { aspect-ratio: 5 / 1.4; }
 .slot img { display: block; width: 40%; height: auto; max-width: 80%; }
-.slot:hover { background: var(--wash); }
+a.slot img { transition: opacity 0.15s; }
+a.slot:hover img { opacity: 0.7; }
 .slot .slot-name { font-family: var(--display); font-size: 1.2rem; }
 .slots--1 .slot .slot-name { font-size: 2rem; }
 .slot--empty { background: transparent; border-style: dashed; border-color: var(--muted); color: var(--muted); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; }
@@ -375,7 +376,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .principles { grid-template-columns: 1fr; border-left: 0; }
   .principle { border-right: 0; border-top: 1px solid var(--ink); padding: 14px 0; }
   .audience { grid-template-columns: 1fr; }
-  .slots--3 { grid-template-columns: 1fr 1fr; }
+  .slots--3 { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .modal { width: calc(100% - 24px); max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); box-shadow: 6px 6px 0 var(--signal); }
   .modal-inner { grid-template-columns: 1fr; }
   .modal-img { display: none; }
