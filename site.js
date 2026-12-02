@@ -33,7 +33,7 @@
 
   function render(C) {
     var S = C.indstillinger || {};
-    var billetter = list(C.billetter), nyheder = list(C.nyheder), sessions = list(C.sessions),
+    var billetter = list(C.billetter), nyheder = list(C.nyheder), sessions = list(C.sessions).filter(function (x) { return !x.skjult; }),
         program = list(C.program), sponsorer = list(C.sponsorer), om = C.om || {}, info = C.billetinfo || {};
     var tel = function () { return "tel:+45" + String(S.kontaktTelefon || "").replace(/\s/g, ""); };
 
@@ -94,6 +94,7 @@
 
     /* Kasser */
     var tones = ["wash", "ink", "signal"];
+    var synlige = function (arr) { return list(arr).filter(function (x) { return !x.skjult; }); };
     var DATA = { sessions: sessions, program: program };
     var isBreak = function (p) { return p.type === "Pause" || p.type === "Netværk" || (p.type === "Afslutning" && !p.beskrivelse); };
     var phText = function (p) {
@@ -160,7 +161,7 @@
       var p = cur.p;
       var text = (p.mere && p.mere.length ? p.mere : [p.beskrivelse]).filter(Boolean);
       var people = "";
-      var personer = list(p.personer);
+      var personer = synlige(p.personer);
       if (personer.length) {
         people = '<div class="modal-speaker"><span class="mono">' + (personer.length === 1 ? "Mød oplægsholderen" : "Mød oplægsholderne") + "</span>" + '<div class="people">' +
           personer.map(function (x, i) {
@@ -175,7 +176,7 @@
         '<a class="btn" href="billetter.html">Køb billet →</a>' + (cur.src === "program" ? "" : '<a class="link-arrow" href="program.html">Se programmet</a>'));
     };
     var showPerson = function (i) {
-      var x = list(cur.p.personer)[i]; if (!x) return;
+      var x = synlige(cur.p.personer)[i]; if (!x) return;
       var pic = x.billede ? imgTag(x.billede, x.billedeFokus) : '<div class="ph ph--ink"><span>' + esc(initials(x.navn)) + "</span></div>";
       dlg.innerHTML = shell(pic, tagHtml(x.rolle),
         '<h2 id="modal-title">' + esc(x.navn) + '</h2><div class="modal-text">' + paras(x.bio) +

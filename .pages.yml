@@ -44,6 +44,10 @@ content:
     format: json
     list: true
     fields:
+      - name: skjult
+        label: Skjul på sitet
+        type: boolean
+        description: 'Slå til for at skjule sessionen uden at slette den.'
       - name: type
         label: Type
         type: select
@@ -95,6 +99,10 @@ content:
         type: object
         list: true
         fields:
+          - name: skjult
+            label: Skjul på sitet
+            type: boolean
+            description: 'Slå til for at skjule personen uden at slette vedkommende.'
           - name: navn
             label: Navn
             type: string
