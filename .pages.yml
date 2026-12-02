@@ -61,6 +61,14 @@ content:
         label: Billedets fokuspunkt
         type: string
         description: 'Hvor billedet beskæres, fx "50% 30%" (vandret, lodret). Tom = midten.'
+      - name: billedeHele
+        label: Vis hele billedet
+        type: boolean
+        description: 'Slå til for grafikker og billeder med tekst, så intet bliver skåret af.'
+      - name: billedeBaggrund
+        label: Farve rundt om billedet
+        type: string
+        description: 'Bruges med "Vis hele billedet". Skriv billedets baggrundsfarve, fx #EBF4EC.'
       - name: maerke
         label: Mærke
         type: string

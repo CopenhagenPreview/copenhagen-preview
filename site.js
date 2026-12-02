@@ -102,11 +102,14 @@
       if (!who || /annonceres|arrangørerne|panel/i.test(who)) return p.type;
       return initials(who);
     };
-    var imgTag = function (path, fokus) {
-      return '<img src="' + esc(src(path)) + '" alt=""' + (fokus ? ' style="object-position:' + esc(fokus) + '"' : "") + ">";
+    var imgTag = function (path, fokus, hele, baggrund) {
+      var st = [];
+      if (fokus) st.push("object-position:" + fokus);
+      if (hele) st.push("object-fit:contain", "background-color:" + (baggrund || "transparent"));
+      return '<img src="' + esc(src(path)) + '" alt=""' + (st.length ? ' style="' + esc(st.join(";")) + '"' : "") + ">";
     };
     var imgHtml = function (p, i) {
-      if (p.billede) return imgTag(p.billede, p.billedeFokus);
+      if (p.billede) return imgTag(p.billede, p.billedeFokus, p.billedeHele, p.billedeBaggrund);
       var ph = phText(p) || "";
       return '<div class="ph ph--' + tones[i % 3] + (ph.length > 4 ? " ph--word" : "") + '" aria-hidden="true"><span>' + esc(ph) + "</span></div>";
     };
