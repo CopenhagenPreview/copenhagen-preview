@@ -71,16 +71,21 @@
     ]
   },
   {
-    "type": "Tema",
-    "titel": "Når maskinen skriver med",
-    "maerke": "50 %",
-    "beskrivelse": "Omkring halvdelen af de engelsksprogede artikler på nettet er nu skrevet af AI. Hvad betyder det for dem, der lever af at skrive?",
+    "type": "Session",
+    "titel": "The Slopification of Everything",
+    "billede": "",
+    "billedeFokus": "",
+    "maerke": "Slop",
+    "beskrivelse": "Ingen kan undslippe AI-slop. Flodbølgen af workslop, slopganda og thinkslop. Ja, whatever slop.",
     "mere": [
-      "Omkring halvdelen af de engelsksprogede artikler på nettet er i dag genereret af AI. Det er ikke en teknologinyhed. Det er en beskrivelse af det marked, journalister og kommunikatører arbejder på.",
-      "Hvad sker der med troværdighed, afsender og læserens tillid, når en stor del af teksten omkring os er skrevet af maskiner?"
+      "Ingen kan undslippe AI-slop. Flodbølgen af workslop, slopganda og thinkslop. Ja, whatever slop.",
+      "Vi er seriøst ved at drukne i AI-slop. Trump truer os med sin slopganda. Vores arbejdsplads og mailbox er fulde af workslop. Blanke, farvestrålende spøgelsesskibe: tekster skrevet af robotter, men solgt og sendt rundt, som om et menneske havde skrevet dem.",
+      "Slop flytter den kognitive opgave fra afsender til modtager, som må rydde op, gætte konteksten og skrive det hele om. Den energi, der skal til for at tilbagevise slop, er en størrelsesorden større end den, der skal til for at producere det.",
+      "Hvad gør vi? Hvordan skal vi forstå det? Og hvordan påvirker det os? Johan Farkas giver sit bud."
     ],
-    "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november"
+    "talereLabel": "Oplægsholder",
+    "talere": "Johan Farkas",
+    "personer": []
   },
   {
     "type": "Tema",
