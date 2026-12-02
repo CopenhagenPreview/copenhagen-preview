@@ -1,5 +1,6 @@
 [
   {
+    "skjult": true,
     "type": "Session",
     "titel": "Historien bag brand storytelling: Hvad Roomies kan lære os",
     "billede": "/billeder/roomies.jpg",
@@ -14,6 +15,7 @@
     "talere": "Cyrus Ferguson og Brooke Brazer. Vært: Milan Ganesan",
     "personer": [
       {
+        "skjult": false,
         "navn": "Cyrus Ferguson",
         "rolle": "Speaker",
         "billede": "/billeder/cyrus.jpg",
@@ -24,6 +26,7 @@
         ]
       },
       {
+        "skjult": false,
         "navn": "Brooke Brazer",
         "rolle": "Speaker",
         "billede": "/billeder/brooke.jpg",
@@ -34,6 +37,7 @@
         ]
       },
       {
+        "skjult": false,
         "navn": "Milan Ganesan",
         "rolle": "Sessionvært",
         "billede": "/billeder/milan.jpg",
@@ -45,6 +49,7 @@
     ]
   },
   {
+    "skjult": false,
     "type": "Session",
     "titel": "State of Corporate Communication 2027",
     "billede": "/billeder/pr-three-horizons.jpg",
@@ -60,6 +65,7 @@
     "talere": "Stephen Waddington",
     "personer": [
       {
+        "skjult": false,
         "navn": "Stephen Waddington",
         "rolle": "Speaker",
         "billede": "/billeder/stephen-waddington.jpg",
@@ -73,6 +79,7 @@
     ]
   },
   {
+    "skjult": false,
     "type": "Session",
     "titel": "The Slopification of Everything",
     "billede": "/billeder/slopification.jpg",
@@ -90,6 +97,7 @@
     "talere": "Johan Farkas",
     "personer": [
       {
+        "skjult": false,
         "navn": "Johan Farkas",
         "rolle": "Speaker",
         "billede": "/billeder/johan-farkas.jpg",
@@ -101,6 +109,7 @@
     ]
   },
   {
+    "skjult": false,
     "type": "Tema",
     "titel": "Mennesker i lænestole - hvad sker der på YouTube lige nu?",
     "billede": "/billeder/1793699223502.jpg",
@@ -114,6 +123,7 @@
     "talere": "Annonceres i slutningen af november"
   },
   {
+    "skjult": false,
     "type": "Tema",
     "titel": "Unge og chatbots",
     "billedeHele": false,
@@ -127,6 +137,7 @@
     "talere": "Annonceres i slutningen af november"
   },
   {
+    "skjult": false,
     "type": "Tema",
     "titel": "AI og klimakrisen",
     "billedeHele": false,
@@ -140,6 +151,7 @@
     "talere": "Annonceres i slutningen af november"
   },
   {
+    "skjult": false,
     "type": "Tema",
     "titel": "Autokrati og dyrket mistillid",
     "billedeHele": false,
@@ -153,6 +165,7 @@
     "talere": "Annonceres i slutningen af november"
   },
   {
+    "skjult": false,
     "type": "Tema",
     "titel": "Medier som demokratisk infrastruktur",
     "billedeHele": false,
