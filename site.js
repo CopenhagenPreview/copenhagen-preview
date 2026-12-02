@@ -218,6 +218,16 @@
       var cls = pladser === 1 ? "slots--1" : pladser <= 4 ? "slots--" + pladser : "slots--6";
       return '<div class="tier"><h3>' + esc(lvl.navn) + '</h3><div class="slots ' + cls + '">' + slots.join("") + "</div></div>";
     }).join(""));
+    /* Logoer fylder lige meget: bredden afhænger af forholdet mellem bredde og højde */
+    var fitLogo = function (img) {
+      var r = img.naturalWidth / img.naturalHeight; if (!r) return;
+      var w = 30 * Math.sqrt(r);              /* % af kassens bredde */
+      var maxW = 62 * r / 1.5;                /* så højden højst bliver ca. 62 % af kassen */
+      img.style.width = Math.min(80, w, maxW).toFixed(1) + "%";
+    };
+    document.querySelectorAll(".slot img").forEach(function (img) {
+      if (img.complete) fitLogo(img); else img.addEventListener("load", function () { fitLogo(img); });
+    });
     var sTekst = $("sponsor-tekst"); if (sTekst) sTekst.textContent = S.sponsorTekst || "";
 
     /* Om-siden og forsidens principper */

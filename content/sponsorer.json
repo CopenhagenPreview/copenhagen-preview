@@ -5,17 +5,17 @@
     "sponsorer": [
       {
         "navn": "DM",
-        "logo": "/billeder/DM_Logo_BLACK_RGB.jpg",
+        "logo": "/billeder/dm-logo.png",
         "url": "https://dm.dk/"
       },
       {
         "navn": "Politiken-Fonden",
-        "logo": "/billeder/pol fond logo.png",
+        "logo": "/billeder/politiken-fonden-logo.png",
         "url": "https://www.politikenfonden.dk/"
       },
       {
         "navn": "Nørrebro Teater",
-        "logo": "/billeder/NBT_LOGO_GREY_RGB_FULL_COLOR.svg",
+        "logo": "/billeder/norrebro-teater-logo.svg",
         "url": "https://www.nbt.dk/"
       }
     ]

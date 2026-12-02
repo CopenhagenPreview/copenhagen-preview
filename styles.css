@@ -142,9 +142,10 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .slots--1 { grid-template-columns: 1fr; }
 .slots--4 { grid-template-columns: repeat(4, 1fr); }
 .slots--6 { grid-template-columns: repeat(6, 1fr); }
-.slot { border: 1px solid var(--ink); aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 14px; text-decoration: none; text-align: center; background: #fff; }
+.slot { border: 1px solid var(--ink); aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 14px; text-decoration: none; text-align: center; overflow: hidden; }
 .slots--1 .slot { aspect-ratio: 5 / 1.4; }
-.slot img { max-height: 70%; width: auto; object-fit: contain; }
+.slot img { display: block; width: 40%; height: auto; max-width: 80%; }
+.slot:hover { background: var(--wash); }
 .slot .slot-name { font-family: var(--display); font-size: 1.2rem; }
 .slots--1 .slot .slot-name { font-size: 2rem; }
 .slot--empty { background: transparent; border-style: dashed; border-color: var(--muted); color: var(--muted); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; }
