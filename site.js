@@ -1,6 +1,6 @@
 /* Copenhagen Preview: henter indhold fra content/*.json (redigeres i Pages CMS) og bygger siderne. */
 (function () {
-  var FILER = ["indstillinger", "billetter", "nyheder", "sessions", "program", "sponsorer", "om", "billetinfo"];
+  var FILER = ["indstillinger", "billetter", "nyheder", "sessions", "program", "sponsorer", "om", "billetinfo", "vaert"];
 
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) {
@@ -34,7 +34,7 @@
   function render(C) {
     var S = C.indstillinger || {};
     var billetter = list(C.billetter), nyheder = list(C.nyheder), sessions = list(C.sessions).filter(function (x) { return !x.skjult; }),
-        program = list(C.program), sponsorer = list(C.sponsorer), om = C.om || {}, info = C.billetinfo || {};
+        program = list(C.program), sponsorer = list(C.sponsorer), om = C.om || {}, info = C.billetinfo || {}, V = C.vaert || {};
     var tel = function () { return "tel:+45" + String(S.kontaktTelefon || "").replace(/\s/g, ""); };
 
     /* Logo fra Indstillinger */
@@ -76,6 +76,19 @@
           (S.faktaBilledeTekst ? '<figcaption class="mono">' + esc(S.faktaBilledeTekst) + "</figcaption>" : "");
         fb.hidden = false;
       } else { fb.hidden = true; fb.innerHTML = ""; }
+    }
+
+    /* Dagens vært i faktaboksen */
+    var vf = $("vaert-fakta");
+    if (vf) {
+      if (V.vis && V.navn) {
+        var vpic = V.billede ? '<img src="' + esc(src(V.billede)) + '" alt=""' + (V.billedeFokus ? ' style="object-position:' + esc(V.billedeFokus) + '"' : "") + ">" : '<span class="person-ini">' + esc(initials(V.navn)) + "</span>";
+        vf.innerHTML = '<dt class="mono">' + esc(V.label || "Dagens vært") + "</dt>" +
+          '<dd><button type="button" class="vaert-knap" aria-label="Læs mere om ' + esc(V.navn) + '">' +
+          '<span class="vaert-img">' + vpic + '</span><span class="vaert-txt"><span class="vaert-navn">' + esc(V.navn) + "</span>" +
+          (V.kortTekst ? "<small>" + esc(V.kortTekst) + "</small>" : "") + '<span class="vaert-mere mono">Mød værten +</span></span></button></dd>';
+        vf.hidden = false;
+      } else { vf.hidden = true; vf.innerHTML = ""; }
     }
 
     /* Nyheder */
@@ -185,8 +198,26 @@
         '<button type="button" class="btn btn--ghost modal-back">← Tilbage til sessionen</button><a class="link-arrow" href="billetter.html">Køb billet →</a>');
       var c = dlg.querySelector(".modal-back"); if (c) c.focus();
     };
+    var aabn = function () {
+      document.documentElement.classList.add("modal-open");
+      if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+    };
+    var showHost = function () {
+      var pic = V.billede ? imgTag(V.billede, V.billedeFokus) : '<div class="ph ph--ink"><span>' + esc(initials(V.navn)) + "</span></div>";
+      var bio = list(V.bio).length ? V.bio : [V.kortTekst];
+      dlg.innerHTML = shell(pic, tagHtml("Vært"),
+        '<h2 id="modal-title">' + esc(V.navn) + '</h2><div class="modal-text">' + paras(bio) +
+          (V.url ? '<p><a class="link-arrow" href="' + esc(V.url) + '">' + esc(V.linkTekst || "Hjemmeside →") + "</a></p>" : "") + "</div>",
+        '<a class="btn" href="billetter.html">Køb billet →</a><a class="link-arrow" href="program.html">Se programmet</a>');
+    };
     var openBox = function (kilde, idx, tone) {
       var p = (DATA[kilde] || [])[idx]; if (!p) return;
+      lavDlg();
+      cur = { src: kilde, p: p, tone: tone };
+      showSession();
+      aabn();
+    };
+    var lavDlg = function () {
       if (!dlg) {
         dlg = document.createElement("dialog");
         dlg.className = "modal";
@@ -200,12 +231,9 @@
         });
         dlg.addEventListener("close", function () { document.documentElement.classList.remove("modal-open"); });
       }
-      cur = { src: kilde, p: p, tone: tone };
-      showSession();
-      document.documentElement.classList.add("modal-open");
-      if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
     };
     document.addEventListener("click", function (e) {
+      if (e.target.closest(".vaert-knap")) { lavDlg(); cur = null; showHost(); aabn(); return; }
       var box = e.target.closest(".box[data-idx]");
       if (box) openBox(box.dataset.src, +box.dataset.idx, +box.dataset.tone || 0);
     });
