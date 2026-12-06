@@ -439,7 +439,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
 }
 
 /* Kompakt popup på lave skærme (skal stå sidst) */
-@media (max-height: 660px) { .modal-facts { display: none; } .modal-text { font-size: 0.9rem; line-height: 1.42; } .modal h2 { font-size: 1.5rem; } }
+@media (max-height: 740px) { .modal-facts { display: none; } .modal-text { font-size: 0.9rem; line-height: 1.42; } .modal h2 { font-size: 1.5rem; } }
 @media (max-width: 720px) and (max-height: 700px) {
   .modal-body { padding: 14px 16px 16px; gap: 8px; }
   .modal-text { font-size: 0.82rem; line-height: 1.38; gap: 5px; }
