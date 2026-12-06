@@ -146,7 +146,18 @@
       "Hvad betyder det for kommercielle medier og public service-\nmedier, når teknologi, platforme og AI omkalfatrer adgangen til information, relationen til brugerne og fundamentet for vores medieforretninger?\n\nHvad kan vi lære af udviklingen i et land uden en teknologisk stopknap, men også uden demokrati og fri journalistik?"
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Pernille Hollbøl"
+    "talere": "Pernille Hollbøl",
+    "personer": [
+      {
+        "skjult": false,
+        "navn": "Pernille Holbølll",
+        "rolle": "Speaker",
+        "billede": "/billeder/pernille-holboell-better-collective.webp",
+        "bio": [
+          "Pernille Holbøll er uddannet journalist og har en mangeårig karriere som medieleder og ansvarshavende chefredaktør i krydsfeltet mellem strategi, journalistik, forretning og teknologi.\nHun har ledet både danske og internationale medier med publicistisk, strategisk og kommercielt ansvar og har gennem sin karriere arbejdet med digital transformation og organisatorisk udvikling.\nHun er særligt optaget af, hvordan organisationer i en tid med store teknologiske og samfundsmæssige forandringer udvikler deres forretning, styrker deres relevans og tager ansvar for den rolle, de spiller i samfundet.\nHun læser en Executive MBA på Copenhagen Business School med specialisering i AI og digitalisering."
+        ]
+      }
+    ]
   },
   {
     "skjult": false,
