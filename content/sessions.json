@@ -110,7 +110,7 @@
   },
   {
     "skjult": false,
-    "type": "Tema",
+    "type": "Session",
     "titel": "Mennesker i lænestole - hvad sker der på YouTube lige nu?",
     "billede": "/billeder/1793699223502.jpg",
     "billedeHele": false,
@@ -124,17 +124,17 @@
   },
   {
     "skjult": false,
-    "type": "Tema",
-    "titel": "Unge og chatbots",
+    "type": "Session",
+    "titel": "China Speed – Kan vi konkurrere med en udvikling vi ikke forstår?",
+    "billede": "/billeder/Screenshot 2026-12-06 at 17.40.55.png",
     "billedeHele": false,
-    "maerke": "72 %",
-    "beskrivelse": "72 procent af amerikanske teenagere har brugt AI-chatbots til personlige samtaler. Også i Danmark taler unge med maskinerne.",
+    "beskrivelse": "Har vi i Europa egentlig forstået, hvor hurtigt den teknologiske udvikling i Kina bevæger sig? Og hvad kan vi lære af det?\n",
     "mere": [
-      "72 procent af amerikanske teenagere har brugt AI-chatbots til personlige samtaler. Et studie fra Aarhus Universitet viser, at 14,6 procent af danske unge har haft venneagtige samtaler med en chatbot.",
-      "Forskellen mellem USA og Danmark er ikke et fripas. Den er et forspring, vi kan bruge."
+      "Med afsæt i førstehåndsoplevelser fra Shanghai og Kinas svar på Silicon Valley, Hangzhou, tager Pernille Holbøll os tættere på China Speed, scale, leapfrogging, robotteknologi, neurotech og AI-automatisering af stort set alt. Det er en udvikling, der både imponerer og bekymrer, og som udfordrer vores forståelse af innovation, digitalisering og konkurrenceevne.\n",
+      "Hvad betyder det for kommercielle medier og public service-\nmedier, når teknologi, platforme og AI omkalfatrer adgangen til information, relationen til brugerne og fundamentet for vores medieforretninger?\n\nHvad kan vi lære af udviklingen i et land uden en teknologisk stopknap, men også uden demokrati og fri journalistik?"
     ],
     "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november"
+    "talere": "Pernille Hollbøl"
   },
   {
     "skjult": false,
