@@ -158,47 +158,5 @@
         ]
       }
     ]
-  },
-  {
-    "skjult": false,
-    "type": "Tema",
-    "titel": "AI og klimakrisen",
-    "billedeHele": false,
-    "maerke": "AI + klima",
-    "beskrivelse": "AI og klimakrisen kræver fælles beslutninger af en størrelse, demokratierne aldrig har stået over for.",
-    "mere": [
-      "AI og klimakrisen kræver fælles beslutninger af en størrelse, demokratierne aldrig har stået over for.",
-      "Hvordan kommunikerer man om forandringer, der er så store, at de er svære at få øje på i hverdagen?"
-    ],
-    "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november"
-  },
-  {
-    "skjult": false,
-    "type": "Tema",
-    "titel": "Autokrati og dyrket mistillid",
-    "billedeHele": false,
-    "maerke": "Tillid",
-    "beskrivelse": "Mistillid dyrkes og udnyttes digitalt af aktører, der ved præcis, hvor samfundets revner går.",
-    "mere": [
-      "Autokratierne vinder frem, og mistillid dyrkes og udnyttes digitalt af aktører, der ved præcis, hvor samfundets revner går.",
-      "Hvilken rolle skal journalister, kommunikatører og kunstnere spille, når andre ikke spiller efter reglerne? Og hvad kan vi konkret gøre?"
-    ],
-    "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november"
-  },
-  {
-    "skjult": false,
-    "type": "Tema",
-    "titel": "Medier som demokratisk infrastruktur",
-    "billedeHele": false,
-    "maerke": "Demokrati",
-    "beskrivelse": "Medier og institutioner er den infrastruktur, en demokratisk samtale hviler på.",
-    "mere": [
-      "Medier og institutioner er den infrastruktur, en demokratisk samtale hviler på, og få globale platforme afgør i stigende grad, hvad borgerne får adgang til.",
-      "Problemet er ikke adgangen til tallene. Problemet er, at vi læser dem som nyheder om teknologi i stedet for som beskrivelser af vores eget marked, og af de vilkår, borgerne får adgang til viden, nyheder og kultur under."
-    ],
-    "talereLabel": "Oplægsholdere",
-    "talere": "Annonceres i slutningen af november"
   }
 ]
