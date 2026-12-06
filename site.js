@@ -263,7 +263,7 @@
     var fitLogo = function (img) {
       var r = img.naturalWidth / img.naturalHeight; if (!r) return;
       if (mobil && mobil.matches) {
-        img.style.width = Math.round(Math.sqrt(3200 * r)) + "px";
+        img.style.width = Math.round(Math.sqrt(4800 * r)) + "px";
       } else {
         var w = 40 * Math.sqrt(r);              /* % af feltets bredde */
         var maxW = 80 * r / 1.5;                /* så højden højst bliver ca. 80 % af feltet */

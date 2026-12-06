@@ -147,7 +147,7 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .news-lead .dropcap::first-letter { font-family: var(--display); float: left; font-size: 4.2em; line-height: 0.8; padding: 6px 10px 0 0; color: var(--signal); }
 
 /* Sponsors */
-.sponsors { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; align-items: start; }
+.sponsors { display: grid; grid-template-columns: 1fr; gap: 48px; align-items: start; }
 .tiers { display: grid; gap: 28px; }
 .tier h3 { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 10px; color: var(--muted); }
 .slots { display: grid; gap: 12px; }
@@ -162,7 +162,9 @@ a.slot:hover img { opacity: 0.7; }
 .slot .slot-name { font-family: var(--display); font-size: 1.2rem; }
 .slots--1 .slot .slot-name { font-size: 2rem; }
 .slot--empty { background: transparent; border-style: dashed; border-color: var(--muted); color: var(--muted); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; }
-.sponsor-pitch { background: var(--wash); padding: 28px; display: grid; gap: 16px; }
+.sponsor-pitch { background: var(--wash); padding: 32px; display: grid; grid-template-columns: 1.3fr 1fr auto; gap: 16px 40px; align-items: end; }
+.sponsor-pitch-head { display: grid; gap: 12px; }
+.sponsor-pitch p { margin: 0; }
 .sponsor-pitch h3 { font-size: 1.9rem; line-height: 1.05; }
 .sponsor-pitch ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 .sponsor-pitch li { padding-left: 20px; position: relative; }
@@ -382,7 +384,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .hero-main, .hero-side, .news-lead, .news-list, .page-head h1, .page-head .intro { grid-column: 1 / -1; }
   .hero-side { border-left: 0; padding-left: 0; grid-template-columns: 1fr 1fr; align-items: start; gap: 32px; }
   .news-lead { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--ink); padding-bottom: 28px; }
-  .sponsors, .band .wrap, .info { grid-template-columns: 1fr; }
+  .sponsors, .band .wrap, .info, .sponsor-pitch { grid-template-columns: 1fr; }
   .slots--6 { grid-template-columns: repeat(3, 1fr); }
   .footer .wrap { grid-template-columns: 1fr 1fr; }
   .ticket { grid-template-columns: 1fr 1fr; }
@@ -422,6 +424,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .mainnav a { padding: 6px 0 4px; }
   .hero-side { grid-template-columns: 1fr; }
   .slots--4 { grid-template-columns: repeat(2, 1fr); }
+  .slots--4 .slot img { max-width: 92%; }
   .slots--6 { grid-template-columns: repeat(2, 1fr); }
   .slots--1 .slot { aspect-ratio: 5 / 2; }
   .tl-row { grid-template-columns: 1fr; gap: 10px; }
