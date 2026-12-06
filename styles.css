@@ -82,18 +82,22 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .facts dd { margin: 0; font-family: var(--display); font-size: 1.4rem; line-height: 1.2; }
 .facts dd small { display: block; font-family: var(--body); font-size: 0.9rem; color: var(--muted); }
 
-/* Dagens vært i faktaboksen */
-.facts .vaert-fakta[hidden] { display: none; }
-.vaert-knap { all: unset; cursor: pointer; display: flex; gap: 14px; align-items: center; width: 100%; }
+/* Dagens vært i toppen af Speakers & sessions */
+.vaert[hidden] { display: none; }
+.vaert { max-width: 400px; }
+.vaert-knap { all: unset; cursor: pointer; display: flex; gap: 16px; align-items: center; }
 .vaert-knap:focus-visible { outline: 2px solid var(--signal); outline-offset: 4px; }
-.vaert-img { flex: 0 0 64px; width: 64px; height: 64px; overflow: hidden; background: var(--wash); display: grid; place-items: center; }
+.vaert-img { flex: 0 0 84px; width: 84px; height: 84px; overflow: hidden; background: var(--wash); display: grid; place-items: center; }
 .vaert-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .vaert-txt { display: grid; gap: 2px; min-width: 0; }
-.vaert-navn { font-family: var(--display); font-size: 1.4rem; line-height: 1.2; }
-.facts .vaert-txt small { font-family: var(--body); font-size: 0.9rem; color: var(--muted); line-height: 1.35; }
+.vaert-label { font-size: 0.72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.vaert-navn { font-family: var(--display); font-size: 1.35rem; line-height: 1.15; }
+.vaert-txt small { font-size: 0.88rem; color: var(--muted); line-height: 1.35; }
 .vaert-mere { font-size: 0.72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--signal); margin-top: 2px; }
 .vaert-knap:hover .vaert-img img { opacity: .7; }
 .vaert-knap:hover .vaert-mere { text-decoration: underline; }
+.boxes-fod { margin: 32px 0 0; text-align: right; }
+@media (max-width: 720px) { .vaert-img { flex-basis: 64px; width: 64px; height: 64px; } .boxes-fod { text-align: left; } }
 
 .fakta-billede { margin: 0; display: grid; gap: 8px; }
 .fakta-billede img { width: 100%; height: auto; mix-blend-mode: multiply; }

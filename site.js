@@ -78,15 +78,15 @@
       } else { fb.hidden = true; fb.innerHTML = ""; }
     }
 
-    /* Dagens vært i faktaboksen */
-    var vf = $("vaert-fakta");
+    /* Dagens vært i toppen af Speakers & sessions */
+    var vf = $("vaert");
     if (vf) {
       if (V.vis && V.navn) {
         var vpic = V.billede ? '<img src="' + esc(src(V.billede)) + '" alt=""' + (V.billedeFokus ? ' style="object-position:' + esc(V.billedeFokus) + '"' : "") + ">" : '<span class="person-ini">' + esc(initials(V.navn)) + "</span>";
-        vf.innerHTML = '<dt class="mono">' + esc(V.label || "Dagens vært") + "</dt>" +
-          '<dd><button type="button" class="vaert-knap" aria-label="Læs mere om ' + esc(V.navn) + '">' +
-          '<span class="vaert-img">' + vpic + '</span><span class="vaert-txt"><span class="vaert-navn">' + esc(V.navn) + "</span>" +
-          (V.kortTekst ? "<small>" + esc(V.kortTekst) + "</small>" : "") + '<span class="vaert-mere mono">Mød værten +</span></span></button></dd>';
+        vf.innerHTML = '<button type="button" class="vaert-knap" aria-label="Læs mere om ' + esc(V.navn) + '">' +
+          '<span class="vaert-img">' + vpic + '</span><span class="vaert-txt"><span class="mono vaert-label">' + esc(V.label || "Dagens vært") + "</span>" +
+          '<span class="vaert-navn">' + esc(V.navn) + "</span>" +
+          (V.kortTekst ? "<small>" + esc(V.kortTekst) + "</small>" : "") + '<span class="vaert-mere mono">Mød værten +</span></span></button>';
         vf.hidden = false;
       } else { vf.hidden = true; vf.innerHTML = ""; }
     }
