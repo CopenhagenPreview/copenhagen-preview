@@ -52,10 +52,12 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px 40px; padding-top: 22px; padding-bottom: 18px; }
 .wordmark { text-decoration: none; font-family: var(--display); font-weight: 500; font-size: clamp(2.3rem, 6.6vw, 5.8rem); line-height: 0.88; letter-spacing: -0.025em; }
 .wordmark .konf { font-style: italic; color: var(--signal); font-weight: 400; }
-.logo { display: block; line-height: 0; flex: none; }
-.site-header .logo img { width: clamp(179px, 30vw, 380px); height: auto; }
-.logo img { height: auto; }
-.footer .logo img { width: min(224px, 100%); height: auto; }
+.logo { display: block; line-height: 0; flex: none; overflow: hidden; }
+.site-header .logo { width: clamp(179px, 30vw, 380px); }
+.logo img { display: block; width: 100%; max-width: none; height: auto; }
+/* Logoet vises først, når den gennemsigtige kant er skåret fra (se site.js) */
+.logo img:not(.logo-klar) { visibility: hidden; }
+.footer .logo { width: min(224px, 100%); }
 
 .mainnav { min-width: 0; }
 .mainnav ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: clamp(14px, 1.8vw, 28px); overflow-x: auto; scrollbar-width: none; }
@@ -415,7 +417,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .contacts { grid-template-columns: 1fr; border-left: 0; }
   .contact-item { border-right: 0; border-top: 1px solid var(--ink); padding: 16px 0; }
   body { font-size: 16px; }
-  .site-header .logo img { width: 64%; max-width: 269px; }
+  .site-header .logo { width: 64%; max-width: 269px; }
   .mainnav ul { flex-wrap: wrap; gap: 0 16px; overflow: visible; }
   .mainnav a { padding: 6px 0 4px; }
   .hero-side { grid-template-columns: 1fr; }

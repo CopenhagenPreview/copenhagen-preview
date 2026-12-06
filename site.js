@@ -38,7 +38,36 @@
     var tel = function () { return "tel:+45" + String(S.kontaktTelefon || "").replace(/\s/g, ""); };
 
     /* Logo fra Indstillinger */
-    if (S.logo) document.querySelectorAll(".logo img").forEach(function (img) { img.src = src(S.logo); if (S.navn) img.alt = S.navn; });
+    /* Logoet skæres til, så gennemsigtig luft omkring det ikke gør headeren højere.
+       Selve billedfilen ændres ikke; det sker kun i visningen. */
+    var trimLogo = function (img) {
+      var box = img.parentNode, W = img.naturalWidth, H = img.naturalHeight;
+      try {
+        var sk = Math.min(1, 800 / W), cw = Math.max(1, Math.round(W * sk)), ch = Math.max(1, Math.round(H * sk));
+        var cv = document.createElement("canvas"); cv.width = cw; cv.height = ch;
+        var cx = cv.getContext("2d"); cx.drawImage(img, 0, 0, cw, ch);
+        var d = cx.getImageData(0, 0, cw, ch).data, x0 = cw, y0 = ch, x1 = -1, y1 = -1;
+        for (var y = 0; y < ch; y++) for (var x = 0; x < cw; x++) {
+          if (d[(y * cw + x) * 4 + 3] > 20) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+        }
+        if (x1 >= x0 && y1 >= y0) {
+          var l = x0 / sk, t = y0 / sk, vw = (x1 + 1) / sk - l, vh = (y1 + 1) / sk - t;
+          box.style.aspectRatio = vw + " / " + vh;
+          img.style.width = (W / vw * 100) + "%";
+          img.style.marginLeft = (-l / vw * 100) + "%";
+          img.style.marginTop = (-t / vw * 100) + "%";
+        }
+      } catch (e) { /* fx hvis billedet ikke kan læses: vis det uændret */ }
+      img.classList.add("logo-klar");
+    };
+    document.querySelectorAll(".logo img").forEach(function (img) {
+      var klar = function () { trimLogo(img); };
+      img.addEventListener("load", klar);
+      img.addEventListener("error", function () { img.classList.add("logo-klar"); });
+      if (S.logo) { img.src = src(S.logo); if (S.navn) img.alt = S.navn; }
+      else if (img.complete && img.naturalWidth) klar();
+    });
+    setTimeout(function () { document.querySelectorAll(".logo img").forEach(function (img) { img.classList.add("logo-klar"); }); }, 3000);
 
     /* Fælles felter */
     document.querySelectorAll("[data-konf]").forEach(function (el) {
