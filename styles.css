@@ -434,6 +434,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .site-header .wrap { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0 12px; padding-top: 16px; padding-bottom: 14px; }
   .site-header .logo { width: min(58%, 240px); max-width: none; }
   .header-tools { display: flex; }
+  #hvorfor { display: none; }   /* "Vi kigger frem, ikke tilbage" vises kun på større skærme */
   .mainnav .lang--stor { display: none; }
   /* Burgermenu: navigationen ligger skjult under headeren, til man åbner den */
   .site-header .mainnav { display: none; order: 3; width: 100%; margin-top: 14px; }
