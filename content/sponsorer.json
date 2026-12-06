@@ -1,7 +1,7 @@
 [
   {
     "navn": "Støttegivere og samarbejdspartnere",
-    "pladser": 3,
+    "pladser": 4,
     "sponsorer": [
       {
         "navn": "DM",
@@ -17,6 +17,11 @@
         "navn": "Nørrebro Teater",
         "logo": "/billeder/norrebro-teater-logo.svg",
         "url": "https://www.nbt.dk/"
+      },
+      {
+        "navn": "Copenhagen Review of Communication",
+        "logo": "/billeder/copenhagen-review-logo.png",
+        "url": "https://www.copenhagen-review-of-communication.com/"
       }
     ]
   }
