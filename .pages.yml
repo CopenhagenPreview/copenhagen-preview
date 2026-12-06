@@ -69,6 +69,10 @@ content:
         type: select
         options:
           values: [Session, Dagens vært, Keynote, Debat, Workshop, Tema]
+      - name: engelsk
+        label: Sessionen er på engelsk
+        type: boolean
+        description: Slå til, hvis sessionen foregår på engelsk. Slået fra = dansk. Vises som et lille mærke ved siden af typen.
       - name: titel
         label: Titel
         type: string
@@ -197,6 +201,10 @@ content:
         description: 'Pause, Netværk og Afslutning uden beskrivelse vises som smalle rækker.'
         options:
           values: [Åbning, Keynote, Debat, Oplæg, Workshop, Det store billede, Praksis, Pause, Netværk, Afslutning]
+      - name: engelsk
+        label: Sessionen er på engelsk
+        type: boolean
+        description: Slå til, hvis sessionen foregår på engelsk. Slået fra = dansk. Vises som et lille mærke ved siden af typen.
       - name: titel
         label: Titel
         type: string

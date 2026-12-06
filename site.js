@@ -198,13 +198,18 @@
       var ph = phText(p) || "";
       return '<div class="ph ph--' + tones[i % 3] + (ph.length > 4 ? " ph--word" : "") + '" aria-hidden="true"><span>' + esc(ph) + "</span></div>";
     };
+    /* Lille sprogmærke ved siden af typen: slå "På engelsk" til i CMS'en, ellers står der dansk */
+    var sprogTag = function (p) {
+      if (!p || p.type === "Dagens vært" || /^(Pause|Netværk)$/.test(p.type)) return "";
+      return '<span class="tag tag--sprog">' + (p.engelsk ? t("Engelsk", "English") : t("Dansk", "Danish")) + "</span>";
+    };
     var tagHtml = function (v) { return '<span class="tag tag--' + esc(String(v || "").replace(/\s/g, "-")) + '">' + esc(ord(v)) + "</span>"; };
     var boxHtml = function (p, i, wide, kilde, idx) {
       return '<article class="box' + (wide ? " box--wide" : "") + '" data-src="' + kilde + '" data-idx="' + idx + '" data-tone="' + i + '">' +
         '<button type="button" class="box-open" aria-label="' + t("Læs mere om ", "Read more about ") + esc(p.titel) + '"></button>' +
         '<div class="box-img">' + imgHtml(p, i) + "</div>" +
         '<div class="box-body">' +
-          '<p class="box-meta">' + tagHtml(p.type) + "</p>" +
+          '<p class="box-meta">' + tagHtml(p.type) + sprogTag(p) + "</p>" +
           "<h3>" + esc(p.titel) + "</h3>" +
           (p.beskrivelse ? "<p>" + esc(p.beskrivelse) + "</p>" : "") +
           (p.talere ? '<p class="box-who"><span class="mono">' + esc(ord(p.talereLabel) || t("Taler", "Speaker")) + "</span>" + esc(p.talere) + "</p>" : "") +
@@ -255,7 +260,7 @@
       } else if (p.talere) {
         people = '<div class="modal-speaker"><span class="mono">' + esc(ord(p.talereLabel) || t("Taler", "Speaker")) + "</span><strong>" + esc(p.talere) + "</strong></div>";
       }
-      dlg.innerHTML = shell(imgHtml(p, cur.tone), tagHtml(p.type),
+      dlg.innerHTML = shell(imgHtml(p, cur.tone), tagHtml(p.type) + sprogTag(p),
         '<h2 id="modal-title">' + esc(p.titel) + '</h2><div class="modal-text">' + paras(text) + "</div>" + people,
         '<a class="btn" href="billetter">' + t("Køb billet →", "Buy ticket →") + "</a>" + (cur.src === "program" ? "" : '<a class="link-arrow" href="program">' + t("Se programmet", "See the programme") + "</a>"));
     };

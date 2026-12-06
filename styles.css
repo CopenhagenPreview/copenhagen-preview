@@ -224,6 +224,8 @@ a.slot:hover img { opacity: 0.7; }
 .chip:hover:not([aria-pressed="true"]) { border-color: var(--signal); color: var(--signal); }
 
 .tag { justify-self: start; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--ink); padding: 2px 7px; }
+.tag--sprog { background: transparent; border-color: var(--ink); color: var(--ink); }
+.modal-top-left .tag + .tag { margin-left: 6px; }
 .tag--Velkomst, .tag--Afslutning { border-color: var(--ink); }
 .tag--Keynote { background: var(--signal); border-color: var(--signal); color: var(--paper); }
 .tag--Debat { background: var(--ink); color: var(--paper); }
@@ -277,7 +279,7 @@ a.slot:hover img { opacity: 0.7; }
 .ph--ink { background: var(--ink); color: var(--paper); }
 .ph--signal { background: var(--signal); color: var(--paper); }
 .box-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-.box-meta { display: flex; justify-content: flex-start; align-items: center; gap: 12px; font-variant-numeric: tabular-nums; }
+.box-meta { display: flex; justify-content: flex-start; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
 .box h3 { font-size: 1.6rem; line-height: 1.08; letter-spacing: -0.01em; }
 .box-body > p:not(.box-meta):not(.box-who) { color: var(--ink); max-width: 36em; }
 .box-who { margin-top: auto; border-top: 1px solid var(--ink); padding-top: 12px; font-family: var(--display); font-size: 1.15rem; display: grid; gap: 2px; }
@@ -374,6 +376,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
 .person-txt strong { font-family: var(--display); font-weight: 500; font-size: 1rem; line-height: 1.1; }
 .person-txt .mono { font-size: 0.62rem; color: var(--muted); }
 .person-txt::after { content: "Læs bio +"; font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--signal); }
+html[lang="en"] .person-txt::after { content: "Read bio +"; }
 .modal-back { padding: 12px 16px; }
 
 /* Responsive */

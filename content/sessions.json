@@ -2,6 +2,7 @@
   {
     "skjult": false,
     "type": "Dagens vært",
+    "engelsk": false,
     "titel": "Felicia Elisabeth Jackson",
     "billede": "/billeder/felicia-jackson.jpg",
     "billedeFokus": "50% 25%",
@@ -22,6 +23,7 @@
   {
     "skjult": true,
     "type": "Session",
+    "engelsk": true,
     "titel": "Historien bag brand storytelling: Hvad Roomies kan lære os",
     "titelEn": "The Story Behind Brand Storytelling: What Roomies Can Teach Us",
     "billede": "/billeder/roomies.jpg",
@@ -90,6 +92,7 @@
   {
     "skjult": false,
     "type": "Session",
+    "engelsk": true,
     "titel": "State of Corporate Communication 2027",
     "billede": "/billeder/pr-three-horizons.jpg",
     "billedeHele": true,
@@ -131,6 +134,7 @@
   {
     "skjult": false,
     "type": "Session",
+    "engelsk": false,
     "titel": "The Slopification of Everything",
     "billede": "/billeder/slopification.jpg",
     "billedeFokus": "50% 40%",
@@ -174,6 +178,7 @@
   {
     "skjult": false,
     "type": "Session",
+    "engelsk": true,
     "titel": "Mennesker i lænestole - hvad sker der på YouTube lige nu?",
     "titelEn": "People in armchairs: what’s happening on YouTube right now?",
     "billede": "/billeder/photo-1637806631554-bcfe2c618058[38].webp",
@@ -213,6 +218,7 @@
   {
     "skjult": false,
     "type": "Session",
+    "engelsk": false,
     "titel": "China Speed – Kan vi konkurrere med en udvikling vi ikke forstår?",
     "titelEn": "China Speed – How do we compete if we don’t understand?",
     "billede": "/billeder/Screenshot 2026-12-06 at 17.40.55.png",
