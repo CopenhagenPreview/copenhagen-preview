@@ -1,8 +1,7 @@
-/* Fonte fra Copenhagen Review of Communications designsystem */
-@font-face { font-family: "Caslon 224"; src: url("fonts/Caslon224Std-Book.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Caslon 224"; src: url("fonts/Caslon224Std-BookItalic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Caslon 224"; src: url("fonts/Caslon224Std-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: "Caslon 224"; src: url("fonts/Caslon224Std-MediumItalic.otf") format("opentype"); font-weight: 500; font-style: italic; font-display: swap; }
+/* Gratis fonte: Libre Caslon Text (SIL OFL) og General Sans (ITF Free Font License) */
+@font-face { font-family: "Libre Caslon Text"; src: url("fonts/libre-caslon-text-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; src: url("fonts/libre-caslon-text-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; src: url("fonts/libre-caslon-text-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "General Sans"; src: url("fonts/GeneralSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "General Sans"; src: url("fonts/GeneralSans-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "General Sans"; src: url("fonts/GeneralSans-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
@@ -16,7 +15,7 @@
   --wash: #E3E4DE;
   --signal: #D63A2C;
   --ok: #2E6A3B;
-  --display: "Caslon 224", "Big Caslon", Georgia, serif;
+  --display: "Libre Caslon Text", "Big Caslon", Georgia, serif;
   --body: "General Sans", "Helvetica Neue", Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
   --max: 1240px;
@@ -80,7 +79,7 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .hero { border-bottom: 1px solid var(--ink); }
 .hero .wrap { display: grid; grid-template-columns: repeat(12, 1fr); gap: 32px; padding-top: 48px; padding-bottom: 56px; }
 .hero-main { grid-column: span 8; display: grid; gap: 24px; align-content: start; }
-.hero h1 { font-size: clamp(2.9rem, 7.4vw, 6.6rem); line-height: 0.94; letter-spacing: -0.02em; font-weight: 500; }
+.hero h1 { font-size: clamp(2.9rem, 7.4vw, 6.6rem); line-height: 0.94; letter-spacing: -0.02em; font-weight: 400; }
 .hero h1 em { color: var(--signal); }
 .dek { font-size: 1.25rem; line-height: 1.45; max-width: 34em; }
 .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; padding-top: 8px; }
