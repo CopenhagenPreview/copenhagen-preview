@@ -255,7 +255,7 @@
       var pladser = Math.max(Number(lvl.pladser) || 0, sp.length);
       for (var i = sp.length; i < pladser; i++) slots.push('<div class="slot slot--empty">Ledig plads</div>');
       var cls = pladser === 1 ? "slots--1" : pladser <= 4 ? "slots--" + pladser : "slots--6";
-      return '<div class="tier"><h3>' + esc(lvl.navn) + '</h3><div class="slots ' + cls + '">' + slots.join("") + "</div></div>";
+      return '<div class="tier">' + (lvl.navn ? "<h3>" + esc(lvl.navn) + "</h3>" : "") + '<div class="slots ' + cls + '">' + slots.join("") + "</div></div>";
     }).join(""));
     /* Logoer fylder lige meget: størrelsen afhænger af forholdet mellem bredde og højde.
        På mobil får brede logoer mere plads på rækken. */

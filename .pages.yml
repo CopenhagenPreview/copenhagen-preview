@@ -267,7 +267,7 @@ content:
       - name: navn
         label: Niveau
         type: string
-        description: 'Fx "Støttegivere og samarbejdspartnere" eller "Hovedsponsor".'
+        description: 'Lille overskrift over logoerne, fx "Hovedsponsor". Tom = ingen overskrift.'
       - name: pladser
         label: Antal pladser
         type: number
