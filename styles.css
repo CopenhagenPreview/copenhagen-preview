@@ -66,10 +66,17 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .mainnav a[aria-current="page"] { border-bottom-color: var(--signal); }
 .mainnav .nav-cta { color: var(--signal); }
 /* Sprogskift DA / EN */
-.mainnav .lang { display: flex; align-items: center; gap: 0; border: 1px solid var(--ink); }
-.mainnav .lang a, .mainnav .lang span { padding: 3px 7px 2px; border: 0; line-height: 1.2; }
-.mainnav .lang span[aria-current] { background: var(--ink); color: var(--paper); }
-.mainnav .lang a:hover { color: var(--signal); }
+.lang { display: flex; align-items: center; gap: 0; border: 1px solid var(--ink); }
+.lang a, .lang span { display: block; padding: 3px 7px 2px; border: 0; line-height: 1.2; text-decoration: none; white-space: nowrap; }
+.lang span[aria-current] { background: var(--ink); color: var(--paper); }
+.lang a:hover { color: var(--signal); }
+/* Mobilens værktøjer (sprog + burger) vises kun på små skærme */
+.header-tools { display: none; align-items: center; gap: 12px; margin-left: auto; }
+.menu-knap { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; width: 40px; height: 40px; padding: 0 9px; background: transparent; border: 1px solid var(--ink); cursor: pointer; }
+.menu-knap span { display: block; height: 2px; background: var(--ink); transition: transform 0.2s, opacity 0.2s; }
+.site-header.menu-aaben .menu-knap span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.site-header.menu-aaben .menu-knap span:nth-child(2) { opacity: 0; }
+.site-header.menu-aaben .menu-knap span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; padding: 14px 22px; background: var(--ink); color: var(--paper); border: 1px solid var(--ink); cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s; }
@@ -424,9 +431,18 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .contacts { grid-template-columns: 1fr; border-left: 0; }
   .contact-item { border-right: 0; border-top: 1px solid var(--ink); padding: 16px 0; }
   body { font-size: 16px; }
-  .site-header .logo { width: 64%; max-width: 269px; }
-  .mainnav ul { flex-wrap: wrap; gap: 0 16px; overflow: visible; }
-  .mainnav a { padding: 6px 0 4px; }
+  .site-header .wrap { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0 12px; padding-top: 16px; padding-bottom: 14px; }
+  .site-header .logo { width: min(58%, 240px); max-width: none; }
+  .header-tools { display: flex; }
+  .mainnav .lang--stor { display: none; }
+  /* Burgermenu: navigationen ligger skjult under headeren, til man åbner den */
+  .site-header .mainnav { display: none; order: 3; width: 100%; margin-top: 14px; }
+  .site-header.menu-aaben .mainnav { display: block; }
+  .mainnav ul { flex-direction: column; align-items: stretch; gap: 0; overflow: visible; border-top: 1px solid var(--ink); }
+  .mainnav li { border-bottom: 1px solid var(--wash); }
+  .mainnav li:last-child, .mainnav li.nav-cta { border-bottom: 0; }
+  .mainnav a { padding: 14px 0; font-size: 0.95rem; border-bottom: 0; }
+  .mainnav a[aria-current="page"] { color: var(--signal); }
   .hero-side { grid-template-columns: 1fr; }
   .slots--4 { grid-template-columns: repeat(2, 1fr); }
   .slots--4 .slot img { max-width: 92%; }

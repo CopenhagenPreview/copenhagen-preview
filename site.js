@@ -55,6 +55,20 @@
       .catch(function (e) { console.error("Kunne ikke hente content/" + navn + ".json", e); return null; });
   };
 
+  /* Burgermenu på mobil */
+  (function () {
+    var header = document.querySelector(".site-header"), knap = header && header.querySelector(".menu-knap");
+    if (!knap) return;
+    var saet = function (aaben) {
+      header.classList.toggle("menu-aaben", aaben);
+      knap.setAttribute("aria-expanded", aaben ? "true" : "false");
+      knap.setAttribute("aria-label", aaben ? t("Luk menu", "Close menu") : t("Åbn menu", "Open menu"));
+    };
+    knap.addEventListener("click", function () { saet(!header.classList.contains("menu-aaben")); });
+    header.querySelector(".mainnav").addEventListener("click", function (e) { if (e.target.closest("a")) saet(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && header.classList.contains("menu-aaben")) { saet(false); knap.focus(); } });
+  })();
+
   /* Interne links er uden .html (fx "program"), hvilket GitHub Pages forstår.
      Hvor siden vises med .html i adressen eller i Claude-previewet, tilføjes .html ved klik. */
   if (/\.html$/.test(location.pathname) || /claude/.test(location.hostname)) {

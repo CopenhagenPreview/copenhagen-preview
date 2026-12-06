@@ -20,15 +20,19 @@
 <body>
 <header class="site-header"><div class="wrap">
   <a class="logo" href="./"><img src="../billeder/Logo+tagline.png" alt="Copenhagen Preview"></a>
-  <nav class="mainnav mono" aria-label="Main menu"><ul>
+  <nav class="mainnav mono" id="hovedmenu" aria-label="Main menu"><ul>
     <li><a href="./">Home</a></li>
     <li><a href="program">Programme</a></li>
     <li><a href="billetter" aria-current="page">Tickets</a></li>
     <li><a href="./#nyheder">News</a></li>
     <li><a href="om">About</a></li>
     <li class="nav-cta"><a href="billetter">Buy ticket →</a></li>
-    <li class="lang"><a href="../billetter" hreflang="da" lang="da" aria-label="Dansk">DA</a><span aria-current="true">EN</span></li>
+    <li class="lang lang--stor"><a href="../billetter" hreflang="da" lang="da" aria-label="Dansk">DA</a><span aria-current="true">EN</span></li>
   </ul></nav>
+  <div class="header-tools mono">
+    <div class="lang"><a href="../billetter" hreflang="da" lang="da" aria-label="Dansk">DA</a><span aria-current="true">EN</span></div>
+    <button type="button" class="menu-knap" aria-expanded="false" aria-controls="hovedmenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
 </div></header>
 <main>
 <section class="page-head"><div class="wrap">
