@@ -1,6 +1,6 @@
 {
   "navn": "Copenhagen Preview 2027",
-  "logo": "/billeder/logo-tagline.png",
+  "logo": "/billeder/Logo+tagline.png",
   "tema": "The Humans Are Coming",
   "temaFremhaev": "Humans",
   "dek": "Copenhagen Preview 2027 oversætter de internationale forskydninger i medier og kommunikation til danske vilkår. Et preview er ikke en forudsigelse, men et forsøg på at se det, der allerede er her, mens det stadig er her. Årets tema, The Humans Are Coming er hverken en protest mod teknologien eller et nostalgisk ønske om at skrue tiden tilbage. Men når AI kan klare mere og mere af det målbare, så er det menneskene der gør forskellen.",
@@ -10,9 +10,7 @@
   "sted": "Nørrebro Teater",
   "stedDetalje": "Ravnsborggade 3, 2200 København N",
   "faktaBillede": "/billeder/norrebro-teater-zoom.jpg",
-  "faktaBilledeTekst": "",
   "faktaBilledeAlt": "Tegning af Nørrebro Teater i Ravnsborggade",
-  "faktaBilledeLink": "",
   "kontaktEmail": "preview@copencom.dk",
   "kontaktTelefon": "28 30 90 91",
   "kontaktPerson": "Felicia Elisabeth Jackson",
