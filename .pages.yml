@@ -12,7 +12,10 @@ content:
     type: file
     path: content/nyheder.json
     format: json
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{dato} · {titel}'
     fields:
       - name: dato
         label: Dato
@@ -58,7 +61,10 @@ content:
     type: file
     path: content/sessions.json
     format: json
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{titel}'
     fields:
       - name: skjult
         label: Skjul på sitet
@@ -138,7 +144,10 @@ content:
       - name: personer
         label: Personer (klikbare i popuppen)
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{navn}'
         fields:
           - name: skjult
             label: Skjul på sitet
@@ -188,7 +197,10 @@ content:
     type: file
     path: content/program.json
     format: json
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{start} · {titel}'
     fields:
       - name: start
         label: Tidspunkt
@@ -256,7 +268,10 @@ content:
     type: file
     path: content/billetter.json
     format: json
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{navn}'
     fields:
       - name: navn
         label: Navn
@@ -331,7 +346,10 @@ content:
       - name: inkluderet
         label: Det er inkluderet
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{titel}'
         fields:
           - name: titel
             type: string
@@ -348,7 +366,10 @@ content:
       - name: praktisk
         label: Praktisk
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{titel}'
         fields:
           - name: titel
             type: string
@@ -378,7 +399,10 @@ content:
     type: file
     path: content/sponsorer.json
     format: json
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: Logoer, række {index}
     fields:
       - name: navn
         label: Niveau
@@ -397,7 +421,10 @@ content:
       - name: sponsorer
         label: Sponsorer
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{navn}'
         fields:
           - name: navn
             label: Navn
@@ -459,7 +486,10 @@ content:
       - name: principper
         label: Principper (vises også på forsiden)
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{titel}'
         fields:
           - name: titel
             type: string
@@ -485,7 +515,10 @@ content:
       - name: hold
         label: Holdet
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{navn}'
         fields:
           - name: navn
             type: string
@@ -519,7 +552,10 @@ content:
       - name: kontakt
         label: Kontakt
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}'
         fields:
           - name: label
             label: Overskrift
