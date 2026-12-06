@@ -52,7 +52,7 @@ content:
         label: Type
         type: select
         options:
-          values: [Session, Keynote, Debat, Workshop, Tema]
+          values: [Session, Dagens vært, Keynote, Debat, Workshop, Tema]
       - name: titel
         label: Titel
         type: string
@@ -369,49 +369,6 @@ content:
           - name: linkTekst
             label: Linktekst
             type: string
-
-  - name: vaert
-    label: Dagens vært
-    type: file
-    path: content/vaert.json
-    format: json
-    fields:
-      - name: vis
-        label: Vis værten på forsiden
-        type: boolean
-        description: 'Slå fra for at skjule værten uden at slette teksten.'
-      - name: label
-        label: Overskrift
-        type: string
-        description: 'Den lille overskrift i faktaboksen. Tom = "Dagens vært".'
-      - name: navn
-        label: Navn
-        type: string
-      - name: kortTekst
-        label: Kort tekst
-        type: string
-        description: 'Én linje, der vises på forsiden under navnet.'
-      - name: billede
-        label: Billede
-        type: image
-        description: 'Vises lille og kvadratisk på forsiden og stort i popuppen.'
-      - name: billedeFokus
-        label: Billedets fokuspunkt
-        type: string
-        description: 'Fx "50% 25%". Tom = midten.'
-      - name: bio
-        label: Bio (vises i popuppen)
-        type: text
-        list: true
-        description: 'Ét felt pr. afsnit.'
-      - name: url
-        label: Hjemmeside
-        type: string
-        description: 'Valgfrit link under bioen.'
-      - name: linkTekst
-        label: Linktekst
-        type: string
-        description: 'Tom = "Hjemmeside →".'
 
   - name: indstillinger
     label: Indstillinger
