@@ -65,6 +65,11 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .mainnav a:hover { color: var(--signal); }
 .mainnav a[aria-current="page"] { border-bottom-color: var(--signal); }
 .mainnav .nav-cta { color: var(--signal); }
+/* Sprogskift DA / EN */
+.mainnav .lang { display: flex; align-items: center; gap: 0; border: 1px solid var(--ink); }
+.mainnav .lang a, .mainnav .lang span { padding: 3px 7px 2px; border: 0; line-height: 1.2; }
+.mainnav .lang span[aria-current] { background: var(--ink); color: var(--paper); }
+.mainnav .lang a:hover { color: var(--signal); }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; padding: 14px 22px; background: var(--ink); color: var(--paper); border: 1px solid var(--ink); cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s; }

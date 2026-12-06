@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("laster");setTimeout(function(){document.documentElement.classList.remove("laster")},3000);</script>
+<title>Copenhagen Preview 2027</title>
+<meta name="description" content="Copenhagen Preview 2027: Media and communication in the context of our time. A one-day conference at Nørrebro Teater, Copenhagen, Thursday 11 March 2027.">
+<link rel="alternate" hreflang="da" href="https://copenhagenpreview.github.io/copenhagen-preview/index.html">
+<link rel="alternate" hreflang="en" href="https://copenhagenpreview.github.io/copenhagen-preview/en/index.html">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preload" href="../fonts/libre-caslon-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/libre-caslon-text-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="index.html"><img src="../billeder/Logo+tagline.png" alt="Copenhagen Preview"></a>
+  <nav class="mainnav mono" aria-label="Main menu"><ul>
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="program.html">Programme</a></li>
+    <li><a href="billetter.html">Tickets</a></li>
+    <li><a href="index.html#nyheder">News</a></li>
+    <li><a href="om.html">About</a></li>
+    <li class="nav-cta"><a href="billetter.html">Buy ticket →</a></li>
+    <li class="lang"><a href="../index.html" hreflang="da" lang="da" aria-label="Dansk">DA</a><span aria-current="true">EN</span></li>
+  </ul></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="hero-main">
+    <h1 data-tema></h1>
+    <p class="dek" data-konf="dek"></p>
+    <div class="cta-row">
+      <a class="btn" href="billetter.html">Buy ticket →</a>
+      <a class="link-arrow" href="program.html">See the programme</a>
+    </div>
+  </div>
+  <aside class="hero-side">
+    <dl class="facts">
+      <div><dt class="mono">When</dt><dd><span data-konf="datoLang"></span><small data-konf="tid"></small></dd></div>
+      <div><dt class="mono">Where</dt><dd><span data-konf="sted"></span><small data-konf="stedDetalje"></small></dd></div>
+      <div><dt class="mono">Tickets</dt><dd id="pris-fakta"></dd></div>
+    </dl>
+    <figure class="fakta-billede" id="fakta-billede" hidden></figure>
+  </aside>
+</div></section>
+
+<section class="section" id="speakers-sessions"><div class="wrap">
+  <div class="section-head">
+    <div><span class="mono label">Line-up</span><h2>Speakers &amp; sessions</h2></div>
+    <a class="link-arrow" href="program.html">See the programme →</a>
+  </div>
+  <p class="lede" id="sessions-note"></p>
+  <div class="boxes" id="teaser"></div>
+</div></section>
+
+<section class="section" id="hvorfor"><div class="wrap">
+  <div class="section-head">
+    <div><span class="mono label">Why a preview?</span><h2>We look ahead, not back</h2></div>
+    <a class="link-arrow" href="om.html">More about the conference →</a>
+  </div>
+  <div class="principles" id="om-principper"></div>
+</div></section>
+
+<section class="section" id="nyheder"><div class="wrap">
+  <div class="section-head">
+    <div><span class="mono label">News</span><h2>Latest from Copenhagen Preview</h2></div>
+    <a class="link-arrow" data-nyhedsbrev href="#">Get news by email →</a>
+  </div>
+  <div class="news" id="news"></div>
+</div></section>
+
+<section class="section" id="sponsorer"><div class="wrap">
+  <div class="section-head">
+    <div><span class="mono label">Partners</span><h2>Supported by</h2></div>
+  </div>
+  <div class="sponsors">
+    <div class="tiers" id="tiers"></div>
+    <aside class="sponsor-pitch">
+      <div class="sponsor-pitch-head"><p class="mono red">Become a partner</p>
+      <h3>Would you like to help make Copenhagen Preview happen?</h3></div>
+      <p id="sponsor-tekst"></p>
+      <p><a class="email" data-mail href="#"></a><br><a class="email" data-tel href="#"></a></p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band" aria-label="Newsletter"><div class="wrap">
+  <h2>Hear first when the <em>programme</em> is ready</h2>
+  <div>
+    <p>Sign up for the newsletter to be the first to hear about speakers, programme and tickets.</p>
+    <a class="btn btn--signal" data-nyhedsbrev href="#">Sign up →</a>
+  </div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">
+  <div><a class="logo" href="index.html"><img src="../billeder/Logo+tagline.png" alt="Copenhagen Preview"></a></div>
+  <div><h4>Copenhagen Preview</h4><ul><li><a href="program.html">Programme</a></li><li><a href="billetter.html">Tickets</a></li><li><a href="index.html#nyheder">News</a></li><li><a href="om.html">About</a></li><li><a data-nyhedsbrev href="#">Newsletter</a></li></ul></div>
+  <div><h4>Venue and contact</h4><ul><li data-konf="sted"></li><li data-konf="stedDetalje"></li><li><a class="email" data-mail href="#"></a></li></ul></div>
+  <div><h4>In partnership with</h4><ul><li><a data-soster href="https://www.copenhagen-review-of-communication.com/">copenhagen review of communication</a></li></ul></div>
+</div>
+<div class="footer-bottom mono"><div class="wrap"><span>© <span id="year">2026</span> Copenhagen Preview</span><span>Tickets sold via Ticket Tailor</span></div></div>
+</footer>
+<script src="../site.js"></script>
+</body>
+</html>

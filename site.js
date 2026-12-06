@@ -2,6 +2,36 @@
 (function () {
   var FILER = ["indstillinger", "billetter", "nyheder", "sessions", "program", "sponsorer", "om", "billetinfo"];
 
+  /* Sprog: de engelske sider ligger i /en/ og har <html lang="en" data-base="../">.
+     Indholdet hentes fra de samme filer; hvert tekstfelt kan have et engelsk søskendefelt
+     med "En" til sidst (fx titel / titelEn). Er det engelske felt tomt, bruges det danske. */
+  var EN = document.documentElement.lang === "en";
+  var BASE = document.documentElement.getAttribute("data-base") || "";
+  var t = function (da, en) { return EN ? en : da; };
+  var ORD = {
+    "Dagens vært": "Your host", "Sessionvært": "Session host", "Speaker": "Speaker", "Moderator": "Moderator",
+    "Session": "Session", "Keynote": "Keynote", "Debat": "Debate", "Workshop": "Workshop", "Tema": "Theme",
+    "Åbning": "Opening", "Velkomst": "Welcome", "Afslutning": "Closing", "Pause": "Break", "Netværk": "Networking",
+    "Oplægsholder": "Speaker", "Oplægsholdere": "Speakers", "Taler": "Speaker", "Talere": "Speakers", "Vært": "Host",
+    "pr. person": "per person", "under 30 år": "under 30",
+    "Nyhed": "News", "Program": "Programme", "Billetter": "Tickets", "Partnere": "Partners", "Ny taler": "New speaker"
+  };
+  var ord = function (s) { return EN && ORD[s] ? ORD[s] : s; };
+  var udfyldt = function (v) {
+    if (Array.isArray(v)) return v.some(function (x) { return typeof x === "string" ? x.trim() !== "" : x != null; });
+    return typeof v === "string" ? v.trim() !== "" : v != null;
+  };
+  var lokaliser = function (x) {
+    if (Array.isArray(x)) { x.forEach(lokaliser); return x; }
+    if (x && typeof x === "object") {
+      Object.keys(x).forEach(function (k) {
+        if (/.En$/.test(k)) { if (udfyldt(x[k])) x[k.slice(0, -2)] = x[k]; }
+        else lokaliser(x[k]);
+      });
+    }
+    return x;
+  };
+
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -9,8 +39,8 @@
     });
   };
   /* Billedstier fra Pages CMS starter med "/". Gør dem relative, så de virker overalt. */
-  var src = function (p) { return String(p || "").replace(/^\//, ""); };
-  var kr = function (n) { return Number(n).toLocaleString("da-DK").replace(/,/g, ".") + " kr."; };
+  var src = function (p) { p = String(p || ""); return /^(https?:)?\/\//.test(p) ? p : BASE + p.replace(/^\//, ""); };
+  var kr = function (n) { return EN ? "DKK " + Number(n).toLocaleString("en-GB") : Number(n).toLocaleString("da-DK").replace(/,/g, ".") + " kr."; };
   var initials = function (name) {
     var w = String(name || "").split(/\s+/).filter(Boolean);
     return w.length > 1 ? w[0][0] + w[w.length - 1][0] : (w[0] || "").slice(0, 2);
@@ -20,14 +50,14 @@
   var list = function (x) { return Array.isArray(x) ? x : []; };
 
   var hent = function (navn) {
-    return fetch("content/" + navn + ".json", { cache: "no-cache" })
+    return fetch(BASE + "content/" + navn + ".json", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(navn + ": " + r.status); return r.json(); })
       .catch(function (e) { console.error("Kunne ikke hente content/" + navn + ".json", e); return null; });
   };
 
   Promise.all(FILER.map(hent)).then(function (res) {
     var C = {};
-    FILER.forEach(function (n, i) { C[n] = res[i]; });
+    FILER.forEach(function (n, i) { C[n] = EN ? lokaliser(res[i]) : res[i]; });
     render(C);
   });
 
@@ -76,9 +106,9 @@
     });
     var temaEl = document.querySelector("[data-tema]");
     if (temaEl && S.tema) {
-      var t = esc(S.tema), f = esc(S.temaFremhaev || "");
-      var at = f ? t.lastIndexOf(f) : -1;
-      temaEl.innerHTML = at >= 0 ? t.slice(0, at) + "<em>" + f + "</em>" + t.slice(at + f.length) : t;
+      var tt = esc(S.tema), f = esc(S.temaFremhaev || "");
+      var at = f ? tt.lastIndexOf(f) : -1;
+      temaEl.innerHTML = at >= 0 ? tt.slice(0, at) + "<em>" + f + "</em>" + tt.slice(at + f.length) : tt;
     }
     document.querySelectorAll("[data-tt]").forEach(function (a) { a.href = S.ticketTailorUrl; });
     document.querySelectorAll("[data-tt-admin]").forEach(function (a) { a.href = S.ticketTailorAdministrer; });
@@ -111,10 +141,10 @@
     if ($("news") && nyheder.length) {
       var item = function (n) {
         return '<article class="news-item">' +
-          '<p class="mono news-meta"><time>' + esc(n.dato) + "</time> · <b>" + esc(n.tag) + "</b></p>" +
+          '<p class="mono news-meta"><time>' + esc(n.dato) + "</time> · <b>" + esc(ord(n.tag)) + "</b></p>" +
           "<h3>" + esc(n.titel) + "</h3>" +
           '<p class="uddrag">' + esc(n.uddrag) + "</p>" +
-          (n.tekst ? "<details><summary>Læs mere</summary><p>" + esc(n.tekst) + "</p></details>" : "") +
+          (n.tekst ? "<details><summary>" + t("Læs mere", "Read more") + "</summary><p>" + esc(n.tekst) + "</p></details>" : "") +
           "</article>";
       };
       set("news", '<div class="news-lead">' + item(nyheder[0]) + "</div>" +
@@ -143,17 +173,17 @@
       var ph = phText(p) || "";
       return '<div class="ph ph--' + tones[i % 3] + (ph.length > 4 ? " ph--word" : "") + '" aria-hidden="true"><span>' + esc(ph) + "</span></div>";
     };
-    var tagHtml = function (t) { return '<span class="tag tag--' + esc(String(t || "").replace(/\s/g, "-")) + '">' + esc(t) + "</span>"; };
+    var tagHtml = function (v) { return '<span class="tag tag--' + esc(String(v || "").replace(/\s/g, "-")) + '">' + esc(ord(v)) + "</span>"; };
     var boxHtml = function (p, i, wide, kilde, idx) {
       return '<article class="box' + (wide ? " box--wide" : "") + '" data-src="' + kilde + '" data-idx="' + idx + '" data-tone="' + i + '">' +
-        '<button type="button" class="box-open" aria-label="Læs mere om ' + esc(p.titel) + '"></button>' +
+        '<button type="button" class="box-open" aria-label="' + t("Læs mere om ", "Read more about ") + esc(p.titel) + '"></button>' +
         '<div class="box-img">' + imgHtml(p, i) + "</div>" +
         '<div class="box-body">' +
           '<p class="box-meta">' + tagHtml(p.type) + "</p>" +
           "<h3>" + esc(p.titel) + "</h3>" +
           (p.beskrivelse ? "<p>" + esc(p.beskrivelse) + "</p>" : "") +
-          (p.talere ? '<p class="box-who"><span class="mono">' + esc(p.talereLabel || "Taler") + "</span>" + esc(p.talere) + "</p>" : "") +
-          '<span class="box-more">Læs mere +</span>' +
+          (p.talere ? '<p class="box-who"><span class="mono">' + esc(ord(p.talereLabel) || t("Taler", "Speaker")) + "</span>" + esc(p.talere) + "</p>" : "") +
+          '<span class="box-more">' + t("Læs mere +", "Read more +") + "</span>" +
         "</div></article>";
     };
 
@@ -166,7 +196,7 @@
     if ($("schedule") && S.visProgram) {
       var n = 0;
       set("schedule", program.map(function (p, idx) {
-        var time = '<div class="tl-time">' + esc(p.start) + (p.slut ? "<small>til " + esc(p.slut) + "</small>" : "") + "</div>";
+        var time = '<div class="tl-time">' + esc(p.start) + (p.slut ? "<small>" + t("til ", "to ") + esc(p.slut) + "</small>" : "") + "</div>";
         if (isBreak(p)) {
           return '<div class="tl-row tl-row--break">' + time + '<div class="tl-break">' + tagHtml(p.type) + "<h3>" + esc(p.titel) + "</h3></div></div>";
         }
@@ -180,7 +210,7 @@
       return '<div class="modal-inner">' +
         '<div class="modal-img">' + imgPart + "</div>" +
         '<div class="modal-body">' +
-          '<div class="modal-top"><div class="modal-top-left"><div class="modal-thumb" aria-hidden="true">' + imgPart + "</div>" + tag + '</div><button type="button" class="modal-close">Luk ×</button></div>' +
+          '<div class="modal-top"><div class="modal-top-left"><div class="modal-thumb" aria-hidden="true">' + imgPart + "</div>" + tag + '</div><button type="button" class="modal-close">' + t("Luk ×", "Close ×") + '</button></div>' +
           body +
           '<p class="modal-facts mono"><span>' + esc(S.datoLang) + "</span><span>" + esc(S.tid) + "</span><span>" + esc(S.sted) + "</span></p>" +
           '<div class="modal-actions">' + actions + "</div>" +
@@ -192,26 +222,26 @@
       var people = "";
       var personer = synlige(p.personer);
       if (personer.length) {
-        people = '<div class="modal-speaker"><span class="mono">' + (personer.length === 1 ? "Mød oplægsholderen" : "Mød oplægsholderne") + "</span>" + '<div class="people">' +
+        people = '<div class="modal-speaker"><span class="mono">' + (personer.length === 1 ? t("Mød oplægsholderen", "Meet the speaker") : t("Mød oplægsholderne", "Meet the speakers")) + "</span>" + '<div class="people">' +
           personer.map(function (x, i) {
             var pic = x.billede ? imgTag(x.billede, x.billedeFokus) : '<span class="person-ini">' + esc(initials(x.navn)) + "</span>";
-            return '<button type="button" class="person" data-person="' + i + '"><span class="person-img">' + pic + '</span><span class="person-txt"><strong>' + esc(x.navn) + '</strong><span class="mono">' + esc(x.rolle) + "</span></span></button>";
+            return '<button type="button" class="person" data-person="' + i + '"><span class="person-img">' + pic + '</span><span class="person-txt"><strong>' + esc(x.navn) + '</strong><span class="mono">' + esc(ord(x.rolle)) + "</span></span></button>";
           }).join("") + "</div></div>";
       } else if (p.talere) {
-        people = '<div class="modal-speaker"><span class="mono">' + esc(p.talereLabel || "Taler") + "</span><strong>" + esc(p.talere) + "</strong></div>";
+        people = '<div class="modal-speaker"><span class="mono">' + esc(ord(p.talereLabel) || t("Taler", "Speaker")) + "</span><strong>" + esc(p.talere) + "</strong></div>";
       }
       dlg.innerHTML = shell(imgHtml(p, cur.tone), tagHtml(p.type),
         '<h2 id="modal-title">' + esc(p.titel) + '</h2><div class="modal-text">' + paras(text) + "</div>" + people,
-        '<a class="btn" href="billetter.html">Køb billet →</a>' + (cur.src === "program" ? "" : '<a class="link-arrow" href="program.html">Se programmet</a>'));
+        '<a class="btn" href="billetter.html">' + t("Køb billet →", "Buy ticket →") + "</a>" + (cur.src === "program" ? "" : '<a class="link-arrow" href="program.html">' + t("Se programmet", "See the programme") + "</a>"));
     };
     var showPerson = function (i) {
       var x = synlige(cur.p.personer)[i]; if (!x) return;
       var pic = x.billede ? imgTag(x.billede, x.billedeFokus) : '<div class="ph ph--ink"><span>' + esc(initials(x.navn)) + "</span></div>";
       dlg.innerHTML = shell(pic, tagHtml(x.rolle),
         '<h2 id="modal-title">' + esc(x.navn) + '</h2><div class="modal-text">' + paras(x.bio) +
-          (x.url ? '<p><a class="link-arrow" href="' + esc(x.url) + '">' + esc(x.linkTekst || "Hjemmeside →") + "</a></p>" : "") + "</div>" +
-        '<div class="modal-speaker"><span class="mono">' + (x.rolle === "Sessionvært" ? "Vært for" : "Session") + "</span><strong>" + esc(cur.p.titel) + "</strong></div>",
-        '<button type="button" class="btn btn--ghost modal-back">← Tilbage til sessionen</button><a class="link-arrow" href="billetter.html">Køb billet →</a>');
+          (x.url ? '<p><a class="link-arrow" href="' + esc(x.url) + '">' + esc(x.linkTekst || t("Hjemmeside →", "Website →")) + "</a></p>" : "") + "</div>" +
+        '<div class="modal-speaker"><span class="mono">' + (x.rolle === "Sessionvært" ? t("Vært for", "Host of") : "Session") + "</span><strong>" + esc(cur.p.titel) + "</strong></div>",
+        '<button type="button" class="btn btn--ghost modal-back">' + t("← Tilbage til sessionen", "← Back to the session") + '</button><a class="link-arrow" href="billetter.html">' + t("Køb billet →", "Buy ticket →") + "</a>");
       var c = dlg.querySelector(".modal-back"); if (c) c.focus();
     };
     var aabn = function () {
@@ -253,7 +283,7 @@
         return s.url ? '<a class="slot" href="' + esc(s.url) + '">' + inner + "</a>" : '<div class="slot">' + inner + "</div>";
       });
       var pladser = Math.max(Number(lvl.pladser) || 0, sp.length);
-      for (var i = sp.length; i < pladser; i++) slots.push('<div class="slot slot--empty">Ledig plads</div>');
+      for (var i = sp.length; i < pladser; i++) slots.push('<div class="slot slot--empty">' + t("Ledig plads", "Available") + "</div>");
       var cls = pladser === 1 ? "slots--1" : pladser <= 4 ? "slots--" + pladser : "slots--6";
       return '<div class="tier">' + (lvl.navn ? "<h3>" + esc(lvl.navn) + "</h3>" : "") + '<div class="slots ' + cls + '">' + slots.join("") + "</div></div>";
     }).join(""));
@@ -289,39 +319,39 @@
     }).join(""));
     set("om-maalgruppe", list(om.maalgruppe).map(function (m) { return "<li>" + esc(m) + "</li>"; }).join(""));
     set("om-hold", list(om.hold).map(function (t) {
-      var portrait = t.foto ? '<img src="' + esc(src(t.foto)) + '" alt="Portræt af ' + esc(t.navn) + '">' : '<span aria-hidden="true">' + esc(initials(t.navn)) + "</span>";
+      var portrait = t.foto ? '<img src="' + esc(src(t.foto)) + '" alt="' + (EN ? "Portrait of " : "Portræt af ") + esc(t.navn) + '">' : '<span aria-hidden="true">' + esc(initials(t.navn)) + "</span>";
       return '<article class="speaker"><div class="portrait">' + portrait + "</div><h3>" + esc(t.navn) + '</h3><p class="mono rolle">' + esc(t.rolle) + "</p>" +
         (t.tekst ? "<p>" + esc(t.tekst) + "</p>" : "") +
-        (t.url ? '<p><a class="link-arrow" href="' + esc(t.url) + '">Læs mere →</a></p>' : "") + "</article>";
+        (t.url ? '<p><a class="link-arrow" href="' + esc(t.url) + '">' + (EN ? "Read more →" : "Læs mere →") + "</a></p>" : "") + "</article>";
     }).join(""));
     set("om-kontakt", list(om.kontakt).map(function (k) {
       return '<div class="contact-item"><h3>' + esc(k.label) + "</h3><p>" + esc(k.tekst) + "</p>" +
         (k.visEmail ? '<a class="email" href="mailto:' + esc(S.kontaktEmail) + '">' + esc(S.kontaktEmail) + "</a>" : "") +
-        (k.visTelefon ? '<a class="email" href="' + tel() + '">Tlf. ' + esc(S.kontaktTelefon) + "</a>" : "") +
-        (k.link ? '<a class="link-arrow" href="' + esc(k.link) + '">' + esc(k.linkTekst || "Læs mere →") + "</a>" : "") + "</div>";
+        (k.visTelefon ? '<a class="email" href="' + tel() + '">' + t("Tlf. ", "Tel. ") + esc(S.kontaktTelefon) + "</a>" : "") +
+        (k.link ? '<a class="link-arrow" href="' + esc(k.link) + '">' + esc(k.linkTekst || t("Læs mere →", "Read more →")) + "</a>" : "") + "</div>";
     }).join(""));
 
     /* Billetside */
     if ($("tickets")) {
-      var label = { salg: "På salg", snart: "Kommer snart", udsolgt: "Udsolgt" };
-      set("tickets", billetter.map(function (t) {
-        var open = t.status === "salg";
-        var price = t.pris != null && t.pris !== ""
-          ? '<div class="price">' + esc(kr(t.pris)) + "<small>" + esc(t.enhed || "pr. person") + "</small></div>"
-          : '<div class="price price--text">' + esc(t.enhed || "") + "</div>";
-        return '<article class="ticket' + (t.fremhaevet ? " ticket--featured" : "") + '">' +
-          "<div><h2>" + esc(t.navn) + (t.stempel ? ' <span class="flag">' + esc(t.stempel) + "</span>" : "") + "</h2><p>" + esc(t.beskrivelse) + "</p></div>" +
-          "<ul>" + list(t.inkluderer).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" +
+      var label = EN ? { salg: "On sale", snart: "Coming soon", udsolgt: "Sold out" } : { salg: "På salg", snart: "Kommer snart", udsolgt: "Udsolgt" };
+      set("tickets", billetter.map(function (b) {
+        var open = b.status === "salg";
+        var price = b.pris != null && b.pris !== ""
+          ? '<div class="price">' + esc(kr(b.pris)) + "<small>" + esc(ord(b.enhed) || t("pr. person", "per person")) + "</small></div>"
+          : '<div class="price price--text">' + esc(b.enhed || "") + "</div>";
+        return '<article class="ticket' + (b.fremhaevet ? " ticket--featured" : "") + '">' +
+          "<div><h2>" + esc(b.navn) + (b.stempel ? ' <span class="flag">' + esc(ord(b.stempel)) + "</span>" : "") + "</h2><p>" + esc(b.beskrivelse) + "</p></div>" +
+          "<ul>" + list(b.inkluderer).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" +
           price +
-          '<div class="ticket-action"><span class="status status--' + esc(t.status) + '">' + esc(label[t.status] || t.status) + "</span>" +
-          '<a class="btn' + (t.fremhaevet ? " btn--signal" : "") + '" href="' + esc(t.url || S.ticketTailorUrl) + '"' + (open ? "" : ' aria-disabled="true" tabindex="-1"') + ">" +
-          (open ? "Køb billet →" : esc(label[t.status] || "")) + "</a></div></article>";
+          '<div class="ticket-action"><span class="status status--' + esc(b.status) + '">' + esc(label[b.status] || b.status) + "</span>" +
+          '<a class="btn' + (b.fremhaevet ? " btn--signal" : "") + '" href="' + esc(b.url || S.ticketTailorUrl) + '"' + (open ? "" : ' aria-disabled="true" tabindex="-1"') + ">" +
+          (open ? t("Køb billet →", "Buy ticket →") : esc(label[b.status] || "")) + "</a></div></article>";
       }).join(""));
     }
     var faq = function (arr, firstOpen) {
       return list(arr).map(function (q, i) {
         return "<details" + (firstOpen && i === 0 ? " open" : "") + "><summary>" + esc(q.titel) + "</summary><p>" + esc(q.tekst) +
-          (q.link ? ' <a href="' + esc(q.link) + '">' + esc(q.linkTekst || "Læs mere →") + "</a>" : "") + "</p></details>";
+          (q.link ? ' <a href="' + esc(q.link) + '">' + esc(q.linkTekst || t("Læs mere →", "Read more →")) + "</a>" : "") + "</p></details>";
       }).join("");
     };
     set("billet-inkluderet", faq(info.inkluderet, true));

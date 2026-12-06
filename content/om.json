@@ -1,11 +1,18 @@
 {
   "temaLabel": "Årets tema",
+  "temaLabelEn": "This year’s theme",
   "temaOverskrift": "The Humans Are Coming",
   "temaUnderoverskrift": "Comeback til mennesker, hvis vi tør",
+  "temaUnderoverskriftEn": "A comeback for people, if we dare",
   "indledning": [
     "Copenhagen Preview 2027 oversætter de internationale forskydninger i medier og kommunikation til danske vilkår. Et preview er ikke en forudsigelse, men et forsøg på at se det, der allerede er her, mens det stadig er her. Årets tema, The Humans Are Coming er hverken en protest mod teknologien eller et nostalgisk ønske om at skrue tiden tilbage. Temaet bygger på en enkel påstand: Når AI kan klare mere og mere af det målbare, er adgangen til AI ikke længere det, der gør forskellen. Det gør evnen til at vide, hvad vi vil bruge den til, og modet til at stå ved det.",
     "For de journalister, redaktører, forskere, formidlere og kommunikatører, der samles på Nørrebro Teater, er det et meget konkret spørgsmål. Det rører ved selve produktet, ved relationen til publikum og ved den tillid, som både medier og afsendere er afhængige af. Når maskinen kan skrive det første udkast, bliver vurderingen, prioriteringen og holdningen det menneskelige bidrag. Det er dømmekraften, ikke produktionen, der gør forskellen. Publikum følger i stigende grad stemmer og personer frem for institutioner, og tilliden hviler på mennesker, der holder det, de lover. Algoritmen kan hjælpe indhold frem, men den kan ikke erstatte en stærk idé, og originalitet vejer tungere end perfekt polering. Nogle gange er det netop friktionen, altså den svære samtale, den skæve idé og det uperfekte, der skaber forbindelse mellem mennesker. Derfor bliver nysgerrighed, mod, kreativitet, empati og kommunikation til hårde kompetencer.",
     "Dagens samlende spørgsmål er derfor ikke, hvor meget vi kan automatisere. Det er snarere, hvordan godt ser ud: medier og organisationer, hvor AI løfter mennesker frem i stedet for at skjule dem. Det er også et demokratisk spørgsmål. Få globale platforme afgør i stigende grad, hvad borgerne får adgang til, og mistillid bliver dyrket digitalt. Derfor er medier og institutioner den infrastruktur, som den offentlige samtale hviler på. Hver session sætter teori op mod praksis og slutter et sted, du kan bruge mandag morgen. The humans are coming, hvis vi tør."
+  ],
+  "indledningEn": [
+    "Copenhagen Preview 2027 translates the international shifts in media and communication into Danish conditions. A preview is not a prediction, but an attempt to see what is already here, while it is still here. This year’s theme, The Humans Are Coming, is neither a protest against technology nor a nostalgic wish to turn back the clock. The theme rests on a simple claim: when AI can handle more and more of what can be measured, access to AI is no longer what makes the difference. What does is knowing what we want to use it for, and having the courage to stand by it.",
+    "For the journalists, editors, researchers, communicators and cultural professionals gathering at Nørrebro Teater, this is a very concrete question. It touches the product itself, the relationship with audiences and the trust that both media and senders depend on. When the machine can write the first draft, judgement, prioritisation and point of view become the human contribution. It is judgement, not production, that makes the difference. Audiences increasingly follow voices and people rather than institutions, and trust rests on people who keep their promises. The algorithm can help content along, but it cannot replace a strong idea, and originality counts for more than perfect polish. Sometimes it is precisely the friction – the difficult conversation, the odd idea, the imperfect – that creates connection between people. That is why curiosity, courage, creativity, empathy and communication are becoming hard skills.",
+    "So the question that ties the day together is not how much we can automate. It is rather what good looks like: media and organisations where AI lifts people up instead of hiding them. It is also a democratic question. A few global platforms increasingly decide what citizens get access to, and distrust is cultivated digitally. That is why media and institutions are the infrastructure on which public conversation rests. Every session puts theory up against practice and ends somewhere you can use on Monday morning. The humans are coming, if we dare."
   ],
   "frem": [
     "Vi ser nutiden gennem et bakspejl, sagde McLuhan. Vi marcherer baglæns ind i fremtiden.",
@@ -15,22 +22,38 @@
     "Problemet er ikke adgangen til tallene. Problemet er, at vi læser dem som nyheder om teknologi i stedet for som beskrivelser af vores eget marked, og af de vilkår, borgerne får adgang til viden, nyheder og kultur under.",
     "AI & klimakrisen kræver fælles beslutninger af en størrelse, demokratierne aldrig har stået over for. Samtidig vinder autokratierne frem, og mistillid dyrkes og udnyttes digitalt af aktører, der ved præcis, hvor samfundets revner går. Hvilken rolle skal journalister og kommunikatører og medier spille, når andre ikke spiller efter reglerne? Og hvad kan vi konkret gøre?"
   ],
+  "fremEn": [
+    "We look at the present through a rear-view mirror, said McLuhan. We march backwards into the future.",
+    "That is how the industry is built. We do reviews. We analyse what has happened with a precision that only becomes possible once it is too late to act on it. A preview is the opposite movement. Not a prediction, because those rarely hit the mark. An attempt to see what is already here, while it is still here.",
+    "Every year the industry budgets for a year it cannot see. In March we realise that what mattered happened in November.",
+    "The numbers are not secret. Around half of all English-language articles online are now AI-generated. YouTube is the most-used podcast platform in the US at 44 per cent, against Spotify’s 14. And in the US, 72 per cent of teenagers have used AI chatbots for personal conversations, while a Danish study from Aarhus University finds that 14.6 per cent of young people have had friend-like conversations with a chatbot. The gap is not a free pass. It is a head start we can use.",
+    "The problem is not access to the numbers. The problem is that we read them as technology news rather than as descriptions of our own market, and of the conditions under which citizens gain access to knowledge, news and culture.",
+    "AI and the climate crisis demand collective decisions on a scale democracies have never faced. At the same time, autocracies are gaining ground, and distrust is cultivated and exploited digitally by actors who know exactly where society’s cracks run. What role should journalists, communicators and media play when others don’t play by the rules? And what can we actually do?"
+  ],
   "principper": [
     {
       "titel": "Én sal, ét program",
-      "tekst": "Alle oplever det samme, så samtalen kan fortsætte i pauserne."
+      "titelEn": "One room, one programme",
+      "tekst": "Alle oplever det samme, så samtalen kan fortsætte i pauserne.",
+      "tekstEn": "Everyone experiences the same thing, so the conversation can continue during the breaks."
     },
     {
       "titel": "Et preview af året",
-      "tekst": "Dagen åbner med et blik på det, der endnu ikke er en trend, men snart bliver det."
+      "titelEn": "A preview of the year",
+      "tekst": "Dagen åbner med et blik på det, der endnu ikke er en trend, men snart bliver det.",
+      "tekstEn": "The day opens with a look at what is not yet a trend, but soon will be."
     },
     {
       "titel": "Kurateret til mandag morgen",
-      "tekst": "Programmet er redaktionelt sammensat, og hver session sætter teori op mod praksis, så du går hjem med noget, du kan bruge."
+      "titelEn": "Curated for Monday morning",
+      "tekst": "Programmet er redaktionelt sammensat, og hver session sætter teori op mod praksis, så du går hjem med noget, du kan bruge.",
+      "tekstEn": "The programme is editorially curated, and every session puts theory up against practice, so you leave with something you can use."
     },
     {
       "titel": "Dagen lever videre",
-      "tekst": "Analyser, artikler og optagelser fra dagen bliver udgivet på copenhagen review of communication bagefter."
+      "titelEn": "The day lives on",
+      "tekst": "Analyser, artikler og optagelser fra dagen bliver udgivet på copenhagen review of communication bagefter.",
+      "tekstEn": "Analyses, articles and recordings from the day are published afterwards on copenhagen review of communication."
     }
   ],
   "maalgruppe": [
@@ -41,25 +64,39 @@
     "Mediestrateger, producenter og indholdsskabere",
     "Alle, der arbejder med vilkårene for den offentlige samtale"
   ],
+  "maalgruppeEn": [
+    "Journalists, editors and editorial managers",
+    "Researchers and teachers in communication and media studies",
+    "Communicators and communication managers at museums, publishers, libraries, archives and festivals",
+    "Decision-makers in media and cultural institutions",
+    "Media strategists, producers and content creators",
+    "Everyone who works with the conditions for public conversation"
+  ],
   "hold": [
     {
       "navn": "Timme Bisgaard Munk",
       "rolle": "Ph.d. og kommunikationsanalytiker",
+      "rolleEn": "PhD and communication analyst",
       "tekst": "Research fellow ved SDU Center for Digital Democracy og udgiver af Copenhagen Review of Communication. Tidligere medstifter, direktør og redaktør af Kforum og rådgiver for blandt andre Dansk Erhverv, Kræftens Bekæmpelse og DM.",
+      "tekstEn": "Research fellow at the SDU Center for Digital Democracy and publisher of Copenhagen Review of Communication. Formerly co-founder, CEO and editor of Kforum, and adviser to organisations including the Danish Chamber of Commerce, the Danish Cancer Society and DM.",
       "foto": "/billeder/timme-bisgaard-munk-2-002.webp",
       "url": "https://www.copenhagen-review-of-communication.com/"
     },
     {
       "navn": "Felicia Elisabeth Jackson",
       "rolle": "Kommunikations- og medierådgiver",
+      "rolleEn": "Communication and media adviser",
       "tekst": "Baggrund i medie- og kulturbranchen, blandt andet DR, Copenhagen TV Festival, CPH Transform og THIS – Future of Media & Content. Kontaktperson for samarbejdspartnere.",
+      "tekstEn": "Background in the media and cultural sector, including DR, Copenhagen TV Festival, CPH Transform and THIS – Future of Media & Content. Contact person for partners.",
       "foto": "/billeder/felicia-jackson.jpg",
       "url": "https://feliciajackson.dk/"
     },
     {
       "navn": "Sidse Stausholm",
       "rolle": "Medierådgiver",
+      "rolleEn": "Media adviser",
       "tekst": "Erfaring med strategiudvikling, organisationsudvikling og produktudvikling.",
+      "tekstEn": "Experience with strategy development, organisational development and product development.",
       "foto": "/billeder/sidseProfil.jpg",
       "url": "https://redapt.dk/home/sidse-stausholm"
     }
@@ -68,26 +105,37 @@
     "Copenhagen Preview laves i samarbejde med copenhagen review of communication, et medie for alle, der er optaget af kommunikation.",
     "Efter konferencen bliver analyser, artikler og optagelser fra dagen publiceret på copenhagen review of communication."
   ],
+  "samarbejdeEn": [
+    "Copenhagen Preview is organised in partnership with copenhagen review of communication, a publication for everyone who cares about communication.",
+    "After the conference, analyses, articles and recordings from the day will be published on copenhagen review of communication."
+  ],
   "kontakt": [
     {
       "label": "Spørgsmål om konferencen",
+      "labelEn": "Questions about the conference",
       "tekst": "Skriv til os, så vender vi tilbage.",
+      "tekstEn": "Write to us and we will get back to you.",
       "visEmail": true,
       "visTelefon": false
     },
     {
       "label": "Samarbejdspartnere og støttegivere",
+      "labelEn": "Partners and supporters",
       "tekst": "Kontakt Felicia Elisabeth Jackson.",
+      "tekstEn": "Contact Felicia Elisabeth Jackson.",
       "visEmail": true,
       "visTelefon": true
     },
     {
       "label": "Din billet",
+      "labelEn": "Your ticket",
       "tekst": "Se, ret eller hent din billet hos Ticket Tailor.",
+      "tekstEn": "View, change or download your ticket at Ticket Tailor.",
       "visEmail": false,
       "visTelefon": false,
       "link": "https://www.tickettailor.com/self-service/copenhagenpreview",
-      "linkTekst": "Administrér din billet →"
+      "linkTekst": "Administrér din billet →",
+      "linkTekstEn": "Manage your ticket →"
     }
   ]
 }

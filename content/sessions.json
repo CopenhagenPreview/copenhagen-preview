@@ -7,26 +7,40 @@
     "billedeFokus": "50% 25%",
     "billedeHele": false,
     "beskrivelse": "Felicia Jackson er medie- og indholdsleder og strategisk kommunikationsrådgiver. Hun bygger partnerskaber mellem broadcastere, streamingtjenester, skabere og publikum og forbinder den danske mediebranche med den globale udvikling inden for indhold og teknologi.",
+    "beskrivelseEn": "Felicia Jackson is a media and content executive and strategic communications adviser. She builds partnerships between broadcasters, streamers, creators and audiences, connecting the Danish media industry with global developments in content and technology.",
     "mere": [
       "Felicia Jackson er medie- og indholdsleder og strategisk kommunikationsrådgiver.\n",
       "Hun bygger partnerskaber mellem broadcastere, streamingtjenester, skabere og publikum og forbinder den danske mediebranche med den globale udvikling inden for indhold og teknologi.",
       "Hun rådgiver virksomheder, fonde og medieorganisationer om kommunikation, indholdsstrategi og publikumsengagement. Hun grundlagde og ledede THIS – Future of Media & Content, var med til at stifte CPH Transform og har stået i spidsen for Copenhagen TV Festival. Hun har tidligere arbejdet i DR, hvor hun var seniorkonsulent, og på TV 2. I sit arbejde undersøger hun, hvor medier, teknologi og demokrati mødes, med fokus på inklusion, diversitet og bæredygtighed."
+    ],
+    "mereEn": [
+      "Felicia Jackson is a media and content executive and strategic communications adviser.",
+      "She builds partnerships between broadcasters, streamers, creators and audiences, connecting the Danish media industry with global developments in content and technology.",
+      "She advises companies, foundations and media organisations on communication, content strategy and audience engagement. She founded and directed THIS – Future of Media & Content, co-founded CPH Transform and has headed Copenhagen TV Festival. Her background includes DR, where she was a senior consultant, and TV 2. Her work explores where media, technology and democracy meet, with a focus on inclusion, diversity and sustainability."
     ]
   },
   {
     "skjult": true,
     "type": "Session",
     "titel": "Historien bag brand storytelling: Hvad Roomies kan lære os",
+    "titelEn": "The Story Behind Brand Storytelling: What Roomies Can Teach Us",
     "billede": "/billeder/roomies.jpg",
     "billedeFokus": "50% 38%",
     "billedeHele": false,
     "beskrivelse": "Hvad sker der, når et brand bevæger sig ud over traditionel markedsføring og skaber sin egen originale underholdning?",
+    "beskrivelseEn": "What happens when a brand moves beyond traditional marketing to create original entertainment of its own?",
     "mere": [
       "Hvad sker der, når et brand bevæger sig ud over traditionel markedsføring og skaber sin egen originale underholdning? Showrunnerne Cyrus Ferguson og Brooke Brazer tager os med bag kulisserne på Bilts vertikale sociale sitcom Roomies. De fortæller om tankerne, den kreative proces og produktionen bag serien, og om hvorfor et brand nogle gange gør det stærkeste indtryk ved at træde i baggrunden.",
       "De deler deres erfaringer med, hvordan brands og organisationer kan bruge vertikal fortælling til at skabe forbindelse til deres publikum. Derefter ser vi på en nordisk udgave af formatet med den danske manuskriptforfatter og instruktør Milan Ganesan, der har skabt GLAZE, Danmarks første mikrodrama."
     ],
+    "mereEn": [
+      "What happens when a brand moves beyond traditional marketing to create original entertainment of its own? Showrunners Cyrus Ferguson and Brooke Brazer take us behind the scenes of Bilt’s vertical social sitcom Roomies, exploring the thinking, creative process and production behind the series, and why a brand can sometimes make the strongest impression by stepping into the background.",
+      "They’ll share insights into how brands and organisations can use vertical storytelling to connect with audiences, before exploring a Nordic take on the format with Danish screenwriter and director Milan Ganesan, creator of GLAZE, Denmark’s first microdrama."
+    ],
     "talereLabel": "Oplægsholdere",
+    "talereLabelEn": "Speakers",
     "talere": "Cyrus Ferguson og Brooke Brazer. Vært: Milan Ganesan",
+    "talereEn": "Cyrus Ferguson and Brooke Brazer. Host: Milan Ganesan",
     "personer": [
       {
         "skjult": false,
@@ -37,6 +51,10 @@
         "bio": [
           "Cyrus Ferguson er forfatter, instruktør og indholdsstrateg med base i New York. Han har stået i spidsen for kreative teams i en række startups og er i dag senior content director hos Bilt, det første loyalitetsprogram for lejere i USA.",
           "Han er medskaber af Roomies, en viral komedieserie i kortformat på Instagram og TikTok, produceret af Bilt, som blandt andre Business Insider har kaldt »faktisk sjov«."
+        ],
+        "bioEn": [
+          "Cyrus Ferguson is a New York City based writer, director, and content strategist. He has led creative teams at various startups and is currently senior content director at Bilt, the first loyalty program for renters in the United States.",
+          "He is the co-creator of Roomies, a viral short-form comedy series on Instagram and TikTok produced by Bilt that publications like Business Insider have called “actually funny”."
         ]
       },
       {
@@ -48,6 +66,10 @@
         "bio": [
           "Brooke Brazer er skuespiller, forfatter, producer og instruktør med base i New York. Hun er co-showrunner på og medvirker i den prisvindende komedieserie i kortformat Roomies.",
           "Hun er desuden fortaler for kvinder med endometriose og bruger fortællingen til at skabe empati, opmærksomhed og fællesskab. Hendes arbejde ligger i krydsfeltet mellem humor og menneskelighed og udforsker identitet, tilhørsforhold og sygdom gennem sårbarhed og absurditet."
+        ],
+        "bioEn": [
+          "Brooke Brazer is an actor, writer, producer and director based in New York City. She is co-showrunner and performs in the award-winning short-form comedy series Roomies.",
+          "She additionally serves as an Endometriosis Advocate, utilizing storytelling to foster empathy, awareness, and community. Her work lives at the intersection of humor and humanity, exploring themes of identity, belonging, and illness through vulnerability and absurdity."
         ]
       },
       {
@@ -58,6 +80,9 @@
         "billedeFokus": "68% 35%",
         "bio": [
           "Milan er instruktør og tilrettelægger, der bygger bro mellem journalistisk research og stærk fiktionsfortælling. Han har bl.a. instrueret TV-serien Familier i Norden og skabt mikrodramaet Glaze, og han brænder for nye digitale fortælleformer, der fanger publikum fra første sekund."
+        ],
+        "bioEn": [
+          "Milan Ganesan is a director and producer. He bridges journalistic research and compelling fictional storytelling. His work includes directing the TV series Familier i Norden and creating the microdrama Glaze. He is passionate about new digital storytelling formats that grab audiences from the very first second."
         ]
       }
     ]
@@ -70,12 +95,19 @@
     "billedeHele": true,
     "billedeBaggrund": "#EBF4EC",
     "beskrivelse": "Kommunikation er kommet på agendaen og tættere på ledelsen end nogensinde.",
+    "beskrivelseEn": "Communication is on the agenda and closer to leadership than ever before.",
     "mere": [
       "Kommunikation er kommet på agendaen og tættere på ledelsen end nogensinde. Samtidig er vi på vej ind i et zero click-internet, hvor agenterne er vores nye læsere og afgør vores omdømme. Indhold er blevet gratis, opmærksomheden en mangelvare, og workslop er det nye problem.",
       "Hvordan implementerer vi AI uden at miste kvaliteten, når corporate communication samtidig er presset af hybride angreb og geopolitisk polarisering, og medarbejderne er blevet de workfluencers, omverdenen lytter til og stoler på?",
       "Hvad gør de store internationale virksomheder, og hvad kan vi lære af dem? Det giver Stephen Waddington sit bud på."
     ],
+    "mereEn": [
+      "Communication is on the agenda and closer to leadership than ever before. At the same time, we are entering a zero-click internet, where AI agents are our new readers and shape our reputation. Content has become free, attention is scarce, and workslop is the new problem.",
+      "How do we implement AI without losing quality, while corporate communication is under pressure from hybrid attacks and geopolitical polarisation, and employees have become the workfluencers the outside world listens to and trusts?",
+      "What are the big international companies doing, and what can we learn from them? Stephen Waddington shares his perspective."
+    ],
     "talereLabel": "Oplægsholder",
+    "talereLabelEn": "Speaker",
     "talere": "Stephen Waddington",
     "personer": [
       {
@@ -86,6 +118,10 @@
         "billedeFokus": "30% 25%",
         "bio": [
           "Stephen Waddington er britisk PR-rådgiver og skrevet en ph.d. om corporate communication ved Leeds Business School. Han driver rådgivningsvirksomheden Wadds Inc. og har tidligere været Chief Engagement Officer hos Ketchum. Han er medredaktør af standardværket Exploring Public Relations and Management Communication og af AI for Public Relations: A How-To Guide for Implementation and Management, der udkom på Kogan Page i maj 2026. I 2014 var han præsident for den britiske brancheorganisation CIPR."
+        ],
+        "bioEn": [
+          "Stephen Waddington is a British PR consultant who wrote his PhD on corporate communication at Leeds Business School. He runs the consultancy Wadds Inc. and was previously Chief Engagement Officer at Ketchum.",
+          "He is co-editor of the standard textbook Exploring Public Relations and Management Communication and of AI for Public Relations: A How-To Guide for Implementation and Management, published by Kogan Page in May 2026. In 2014, he served as President of the CIPR, the UK’s professional body for public relations."
         ],
         "url": "https://wadds.co.uk/",
         "linkTekst": "wadds.co.uk →"
@@ -101,13 +137,21 @@
     "billedeHele": false,
     "maerke": "Slop",
     "beskrivelse": "Ingen kan undslippe AI-slop. Flodbølgen af workslop, slopganda og thinkslop. Ja, whatever slop.",
+    "beskrivelseEn": "No one can escape AI slop. The tidal wave of workslop, slopaganda and thinkslop. Yes, whatever slop.",
     "mere": [
       "Ingen kan undslippe AI-slop. Flodbølgen af workslop, slopganda og thinkslop. Ja, whatever slop.",
       "Vi er seriøst ved at drukne i AI-slop. Slopganda er årets ord 2026 ifølge Oxford University Press. Trump truer os med sin slopganda. Vores arbejdsplads og mailbox er fulde af workslop. Blanke, farvestrålende spøgelsesskibe: tekster skrevet af robotter, men solgt og sendt rundt, som om et menneske havde skrevet dem.",
       "Slop flytter den kognitive opgave fra afsender til modtager, som må rydde op, gætte konteksten og skrive det hele om. Den energi, der skal til for at tilbagevise slop, er en størrelsesorden større end den, der skal til for at producere det.",
       "Hvad gør vi? Hvordan skal vi forstå det? Og hvordan påvirker det os? Johan Farkas giver sit bud."
     ],
+    "mereEn": [
+      "No one can escape AI slop. The tidal wave of workslop, slopaganda and thinkslop. Yes, whatever slop.",
+      "We are seriously drowning in AI slop. Slopaganda is Oxford University Press’s Word of the Year 2026. Trump threatens us with his slopaganda. Our workplaces and inboxes are full of workslop. Glossy, brightly coloured ghost ships: texts written by machines, but sold and passed around as if a human had written them.",
+      "Slop shifts the cognitive work from sender to recipient, who has to clean up, guess the context and rewrite the whole thing. The energy needed to refute slop is an order of magnitude greater than the energy needed to produce it.",
+      "What do we do? How should we understand it? And how does it affect us? Johan Farkas shares his take."
+    ],
     "talereLabel": "Oplægsholder",
+    "talereLabelEn": "Speaker",
     "talere": "Johan Farkas",
     "personer": [
       {
@@ -118,6 +162,11 @@
         "billedeFokus": "50% 30%",
         "bio": [
           "Johan Farkas er adjunkt i medievidenskab på Københavns Universitet og ekspert i slopganda. Han forsker i krydsfeltet mellem digitale medier og demokrati og har skrevet bogen Post-Truth, Fake News and Democracy."
+        ],
+        "bioEn": [
+          "Johan Farkas is an Assistant Professor of Media Studies at the University of Copenhagen and an expert on slopaganda.",
+          "His research explores the intersection of digital media and democracy. He has spent years researching disguised propaganda on social media, from fake Islamist Facebook pages to Russia’s Internet Research Agency, and is the co-author of Post-Truth, Fake News and Democracy. During the Danish general election, he described the parties’ AI videos as “slopaganda”, a blend of AI slop and propaganda.",
+          "That makes him the obvious guide to what cheap, strange and viral AI slop does to political communication, and why it works."
         ]
       }
     ]
@@ -126,15 +175,23 @@
     "skjult": false,
     "type": "Session",
     "titel": "Mennesker i lænestole - hvad sker der på YouTube lige nu?",
+    "titelEn": "People in armchairs: what’s happening on YouTube right now?",
     "billede": "/billeder/photo-1637806631554-bcfe2c618058[38].webp",
     "billedeHele": false,
     "beskrivelse": "YouTube er blevet verdens største tv-kanal og spiste podcasten til morgenmad. Se de trends der lige nu ændrer platformen og hør om, hvorfor smag og et tydeligt ståsted betyder mere end teknik.",
+    "beskrivelseEn": "YouTube has become the world’s biggest TV channel and ate podcasting for breakfast.",
     "mere": [
       "I dag ser folk YouTube på stuens fladskærm, og et af de mest sete formater er det mest enkle af dem alle: to mennesker, to mikrofoner og en lang samtale. Samtidig gør AI det muligt for alle at producere noget, der ligner høj kvalitet. Hvad får så folk til at se med?\n\n\n",
       "Joe Bergan, der har ansvaret for partnerskaber i Norden hos YouTube Northern Europe, viser de trends, der lige nu ændrer platformen. Han taler om creators, publikum og AI-video og om, hvorfor smag og et tydeligt ståsted betyder mere end teknik. Han bruger YouTubes nye rapport om menneskelig kreativitet og AI som afsæt.\n",
       "Hvis du arbejder med kommunikation, får du et billede af, hvor dit publikum er på vej hen. Og et bud på, hvad det kræver at få dem til at blive. "
     ],
+    "mereEn": [
+      "People now watch it on the living-room TV, and one of the most-watched formats is the simplest: two people, two microphones and a long conversation. Meanwhile, AI lets anyone produce something that looks high-quality. So what keeps people watching?",
+      "Joe Bergan, Head of Partnerships for the Nordics at YouTube Northern Europe, draws on YouTube’s new report on human creativity and AI to show the trends reshaping the platform: creators, audiences, AI video, and why taste and a clear point of view matter more than technique.",
+      "If you work in communication, you’ll learn where your audience is heading and what it takes to make them stay."
+    ],
     "talereLabel": "Oplægsholdere",
+    "talereLabelEn": "Speaker",
     "talere": "Joe Bergan",
     "personer": [
       {
@@ -144,6 +201,11 @@
         "billede": "/billeder/JorBergan farve.png",
         "bio": [
           "Joe Bergan har arbejdet hos YouTube i Norden de seneste ti år. Fra Stockholm har han stået i spidsen for YouTube i Danmark, Norge og Finland. Her har han arbejdet med indholdsskabere, nyhedsmedier, tv- og radiostationer og podcastere, der vil bruge YouTube til at få deres forretning eller brand til at vokse."
+        ],
+        "bioEn": [
+          "Joe Bergan is Head of News, Media and Society Partnerships at YouTube Northern Europe.",
+          "Originally from the United States, he began his career at NBC News in New York before moving to YouTube, where he has spent the past ten years working across the Nordics.",
+          "Based in Stockholm, he has led YouTube’s work in Denmark, Norway and Finland, partnering with creators, news publishers, TV and radio broadcasters, and podcasters who want to use YouTube to grow their business or brand."
         ]
       }
     ]
@@ -152,14 +214,21 @@
     "skjult": false,
     "type": "Session",
     "titel": "China Speed – Kan vi konkurrere med en udvikling vi ikke forstår?",
+    "titelEn": "China Speed – How do we compete if we don’t understand?",
     "billede": "/billeder/Screenshot 2026-12-06 at 17.40.55.png",
     "billedeHele": false,
     "beskrivelse": "Har vi i Europa egentlig forstået, hvor hurtigt den teknologiske udvikling i Kina bevæger sig? Og hvad kan vi lære af det?\n",
+    "beskrivelseEn": "Have we in Europe really understood the pace of technological development in China?",
     "mere": [
       "Med afsæt i førstehåndsoplevelser fra Shanghai og Kinas svar på Silicon Valley, Hangzhou, tager Pernille Holbøll os tættere på China Speed, scale, leapfrogging, robotteknologi, neurotech og AI-automatisering af stort set alt. Det er en udvikling, der både imponerer og bekymrer, og som udfordrer vores forståelse af innovation, digitalisering og konkurrenceevne.\n",
       "Hvad betyder det for kommercielle medier og public service-\nmedier, når teknologi, platforme og AI omkalfatrer adgangen til information, relationen til brugerne og fundamentet for vores medieforretninger?\n\nHvad kan vi lære af udviklingen i et land uden en teknologisk stopknap, men også uden demokrati og fri journalistik?"
     ],
+    "mereEn": [
+      "Drawing on first-hand experience from Shanghai and Hangzhou, China’s answer to Silicon Valley, Pernille Holbøll takes us inside China Speed: scale, leapfrogging, robotics, neurotech and the AI-powered automation of almost everything. It is impressive, overwhelming and concerning all at once.",
+      "What does this mean for commercial and public service media, as AI reshapes access to information, audience relationships and media business models? And what can we learn from a country with no technological pause button, but also no democracy or free press?"
+    ],
     "talereLabel": "Oplægsholdere",
+    "talereLabelEn": "Speaker",
     "talere": "Pernille Holbøll",
     "personer": [
       {
@@ -169,6 +238,12 @@
         "billede": "/billeder/pernille-holboell-better-collective.webp",
         "bio": [
           "Pernille Holbøll er uddannet journalist og har en mangeårig karriere som medieleder og ansvarshavende chefredaktør i krydsfeltet mellem strategi, journalistik, forretning og teknologi.\n\nHun har ledet både danske og internationale medier med publicistisk, strategisk og kommercielt ansvar og har gennem sin karriere arbejdet med digital transformation og organisatorisk udvikling.\n\nHun er særligt optaget af, hvordan organisationer i en tid med store teknologiske og samfundsmæssige forandringer udvikler deres forretning, styrker deres relevans og tager ansvar for den rolle, de spiller i samfundet.\n\nHun læser en Executive MBA på Copenhagen Business School med specialisering i AI og digitalisering."
+        ],
+        "bioEn": [
+          "Pernille Holbøll is a media executive and former editor-in-chief with extensive experience leading major media brands at the intersection of journalism, business, strategy and technology.",
+          "She has led both Danish and international media organisations, holding editorial, strategic and commercial responsibility. Throughout her career, she has worked with digital transformation and organisational development.",
+          "She is particularly interested in how organisations develop their businesses, strengthen their relevance and take responsibility for the role they play in society at a time of profound technological and societal change.",
+          "She is currently pursuing an Executive MBA at Copenhagen Business School, specialising in AI and digitalisation."
         ]
       }
     ]

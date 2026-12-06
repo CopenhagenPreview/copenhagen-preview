@@ -1,14 +1,22 @@
 [
   {
     "navn": "Standardbillet",
+    "navnEn": "Standard ticket",
     "pris": 595,
     "enhed": "pr. person",
+    "enhedEn": "per person",
     "stempel": "",
     "beskrivelse": "Billetten er inklusiv kaffe og frokost.",
+    "beskrivelseEn": "The ticket includes coffee and lunch.",
     "inkluderer": [
       "Hele dagen på Nørrebro Teater",
       "Kaffe og frokost",
       "Lidt sødt om eftermiddagen"
+    ],
+    "inkludererEn": [
+      "The full day at Nørrebro Teater",
+      "Coffee and lunch",
+      "Something sweet in the afternoon"
     ],
     "status": "salg",
     "fremhaevet": true,
@@ -16,14 +24,23 @@
   },
   {
     "navn": "Ungdomsbillet",
+    "navnEn": "Youth ticket",
     "pris": 295,
     "enhed": "pr. person",
+    "enhedEn": "per person",
     "stempel": "under 30 år",
+    "stempelEn": "under 30",
     "beskrivelse": "Ungdomsbilletten er til dig, der er under 30 år. Billetten er inklusiv kaffe og frokost.",
+    "beskrivelseEn": "The youth ticket is for anyone under 30. The ticket includes coffee and lunch.",
     "inkluderer": [
       "Hele dagen på Nørrebro Teater",
       "Kaffe og frokost",
       "Lidt sødt om eftermiddagen"
+    ],
+    "inkludererEn": [
+      "The full day at Nørrebro Teater",
+      "Coffee and lunch",
+      "Something sweet in the afternoon"
     ],
     "status": "salg",
     "fremhaevet": false,
