@@ -5,22 +5,18 @@
     "pris": 595,
     "enhed": "pr. person",
     "enhedEn": "per person",
-    "stempel": "",
     "beskrivelse": "Billetten er inklusiv kaffe og frokost.",
     "beskrivelseEn": "The ticket includes coffee and lunch.",
     "inkluderer": [
       "Hele dagen på Nørrebro Teater",
-      "Kaffe og frokost",
-      "Lidt sødt om eftermiddagen"
+      "Kaffe og frokost"
     ],
     "inkludererEn": [
       "The full day at Nørrebro Teater",
-      "Coffee and lunch",
-      "Something sweet in the afternoon"
+      "Coffee and lunch"
     ],
     "status": "salg",
-    "fremhaevet": true,
-    "url": ""
+    "fremhaevet": true
   },
   {
     "navn": "Ungdomsbillet",
@@ -34,16 +30,13 @@
     "beskrivelseEn": "The youth ticket is for anyone under 30. The ticket includes coffee and lunch.",
     "inkluderer": [
       "Hele dagen på Nørrebro Teater",
-      "Kaffe og frokost",
-      "Lidt sødt om eftermiddagen"
+      "Kaffe og frokost"
     ],
     "inkludererEn": [
       "The full day at Nørrebro Teater",
-      "Coffee and lunch",
-      "Something sweet in the afternoon"
+      "Coffee and lunch"
     ],
     "status": "salg",
-    "fremhaevet": false,
-    "url": ""
+    "fremhaevet": false
   }
 ]
