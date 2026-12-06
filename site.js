@@ -272,7 +272,7 @@
           (x.url ? '<p><a class="link-arrow" href="' + esc(x.url) + '">' + esc(x.linkTekst || t("Hjemmeside →", "Website →")) + "</a></p>" : "") + "</div>" +
         '<div class="modal-speaker"><span class="mono">' + (x.rolle === "Sessionvært" ? t("Vært for", "Host of") : "Session") + "</span><strong>" + esc(cur.p.titel) + "</strong></div>",
         '<button type="button" class="btn btn--ghost modal-back">' + t("← Tilbage til sessionen", "← Back to the session") + '</button><a class="link-arrow" href="billetter">' + t("Køb billet →", "Buy ticket →") + "</a>");
-      var c = dlg.querySelector(".modal-back"); if (c) c.focus();
+      var c = dlg.querySelector(".modal-back"); if (c) c.focus({ preventScroll: true });
     };
     var aabn = function () {
       document.documentElement.classList.add("modal-open");
@@ -294,7 +294,7 @@
         dlg.addEventListener("click", function (e) {
           var person = e.target.closest(".person");
           if (person) { showPerson(+person.dataset.person); return; }
-          if (e.target.closest(".modal-back")) { showSession(); var f = dlg.querySelector(".person"); if (f) f.focus(); return; }
+          if (e.target.closest(".modal-back")) { showSession(); var f = dlg.querySelector(".person"); if (f) f.focus({ preventScroll: true }); return; }
           if (e.target === dlg || e.target.closest(".modal-close")) dlg.close();
         });
         dlg.addEventListener("close", function () { document.documentElement.classList.remove("modal-open"); });

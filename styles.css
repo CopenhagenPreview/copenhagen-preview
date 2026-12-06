@@ -385,14 +385,13 @@ html[lang="en"] .person-txt::after { content: "Read bio +"; }
   .site-header .mainnav { width: 100%; }
 }
 @media (max-width: 960px) {
-  .modal-inner { grid-template-columns: 1fr; }
-  .modal-img { display: none; }
-  .modal-thumb { display: block; width: 64px; height: 64px; flex: none; overflow: hidden; border: 1px solid var(--ink); }
-  .modal-thumb img { width: 100%; height: 100%; object-fit: cover; }
-  .modal-thumb .ph { padding: 4px 6px; }
-  .modal-thumb .ph span { font-size: 1.6rem; }
-  .modal-thumb .ph--word span { font-size: 0.8rem; letter-spacing: 0; }
-  .modal-top-left { display: flex; align-items: center; gap: 12px; }
+  /* Popup på tablet og mobil: billedet som bred top over teksten; teksten scroller indeni */
+  .modal-inner { display: flex; flex-direction: column; }
+  .modal-img { display: block; flex: none; height: clamp(120px, 30dvh, 320px); border-right: 0; border-bottom: 1px solid var(--ink); overflow: hidden; }
+  .modal-thumb { display: none; }
+  .modal-body { flex: 1 1 auto; min-height: 0; max-height: none; }
+  .modal-top-left { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .modal-top-left .tag + .tag { margin-left: 0; }
   .principles { grid-template-columns: 1fr 1fr; }
   .about-label, .about-text, .about-venue > div, .audience,
   .x-none,
@@ -408,7 +407,7 @@ html[lang="en"] .person-txt::after { content: "Read bio +"; }
 @media (max-width: 720px) {
   .people { gap: 6px; }
   .person { flex-direction: column; align-items: flex-start; gap: 6px; padding: 5px; }
-  .person-img { width: 36px; height: 36px; }
+  .person-img { width: 48px; height: 48px; }
   .person-txt strong { font-size: 0.85rem; }
   .person-txt::after { display: none; }
   .principles { grid-template-columns: 1fr; border-left: 0; }
@@ -418,13 +417,6 @@ html[lang="en"] .person-txt::after { content: "Read bio +"; }
   .slots--3 .slot { aspect-ratio: auto; padding: 0; }
   .slots--3 .slot img { max-width: 100%; }
   .modal { width: calc(100% - 24px); max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); box-shadow: 6px 6px 0 var(--signal); }
-  .modal-inner { grid-template-columns: 1fr; }
-  .modal-img { display: none; }
-  .modal-thumb { display: block; width: 52px; height: 52px; flex: none; overflow: hidden; border: 1px solid var(--ink); }
-  .modal-thumb img { width: 100%; height: 100%; object-fit: cover; }
-  .modal-thumb .ph { padding: 4px 6px; }
-  .modal-thumb .ph span { font-size: 1.5rem; }
-  .modal-top-left { display: flex; align-items: center; gap: 12px; }
   .modal-body { padding: 16px 18px 18px; gap: 10px; }
   .modal h2 { font-size: clamp(1.4rem, 3.6vh, 1.9rem); }
   .modal-text { font-size: clamp(0.86rem, 2vh, 0.95rem); line-height: 1.45; gap: 6px; }
@@ -435,7 +427,9 @@ html[lang="en"] .person-txt::after { content: "Read bio +"; }
   .contact-item { border-right: 0; border-top: 1px solid var(--ink); padding: 16px 0; }
   body { font-size: 16px; }
   .site-header .wrap { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0 12px; padding-top: 16px; padding-bottom: 14px; }
-  .site-header .logo { width: min(58%, 240px); max-width: none; }
+  .site-header .logo { width: min(240px, calc(100% - 124px)); max-width: none; }
+  .header-tools { gap: 8px; }
+  .menu-knap { width: 38px; height: 38px; padding: 0 9px; }
   .header-tools { display: flex; }
   #hvorfor { display: none; }   /* "Vi kigger frem, ikke tilbage" vises kun på større skærme */
   .mainnav .lang--stor { display: none; }
@@ -474,14 +468,10 @@ html[lang="en"] .person-txt::after { content: "Read bio +"; }
   .modal h2 { font-size: 1.25rem; }
   .modal-speaker { padding-top: 8px; }
   .modal-actions .link-arrow { display: none; }
-  .modal-thumb { display: none; }
   .modal-text { font-size: 0.8rem; }
-  .person-img { width: 30px; height: 30px; }
-  .person { padding: 4px; gap: 4px; }
 }
 @media (max-width: 380px) and (max-height: 680px) {
   .modal { width: calc(100% - 12px); max-height: calc(100vh - 12px); max-height: calc(100dvh - 12px); box-shadow: none; }
-  .modal-thumb { display: none; }
   .modal-text { font-size: 0.78rem; line-height: 1.34; }
   .modal h2 { font-size: 1.12rem; }
   .modal-speaker strong { font-size: 1rem; }
