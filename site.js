@@ -55,6 +55,17 @@
       .catch(function (e) { console.error("Kunne ikke hente content/" + navn + ".json", e); return null; });
   };
 
+  /* Interne links er uden .html (fx "program"), hvilket GitHub Pages forstår.
+     Hvor siden vises med .html i adressen eller i Claude-previewet, tilføjes .html ved klik. */
+  if (/\.html$/.test(location.pathname) || /claude/.test(location.hostname)) {
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
+      var m = /^((?:\.\.\/|\.\/)?(?:en\/)?)([a-z-]*)(#.*)?$/.exec(a.getAttribute("href"));
+      if (!m || (!m[1] && !m[2])) return;
+      a.setAttribute("href", m[1].replace(/^\.\/$/, "") + (m[2] || "index") + ".html" + (m[3] || ""));
+    }, true);
+  }
+
   Promise.all(FILER.map(hent)).then(function (res) {
     var C = {};
     FILER.forEach(function (n, i) { C[n] = EN ? lokaliser(res[i]) : res[i]; });
@@ -232,7 +243,7 @@
       }
       dlg.innerHTML = shell(imgHtml(p, cur.tone), tagHtml(p.type),
         '<h2 id="modal-title">' + esc(p.titel) + '</h2><div class="modal-text">' + paras(text) + "</div>" + people,
-        '<a class="btn" href="billetter.html">' + t("Køb billet →", "Buy ticket →") + "</a>" + (cur.src === "program" ? "" : '<a class="link-arrow" href="program.html">' + t("Se programmet", "See the programme") + "</a>"));
+        '<a class="btn" href="billetter">' + t("Køb billet →", "Buy ticket →") + "</a>" + (cur.src === "program" ? "" : '<a class="link-arrow" href="program">' + t("Se programmet", "See the programme") + "</a>"));
     };
     var showPerson = function (i) {
       var x = synlige(cur.p.personer)[i]; if (!x) return;
@@ -241,7 +252,7 @@
         '<h2 id="modal-title">' + esc(x.navn) + '</h2><div class="modal-text">' + paras(x.bio) +
           (x.url ? '<p><a class="link-arrow" href="' + esc(x.url) + '">' + esc(x.linkTekst || t("Hjemmeside →", "Website →")) + "</a></p>" : "") + "</div>" +
         '<div class="modal-speaker"><span class="mono">' + (x.rolle === "Sessionvært" ? t("Vært for", "Host of") : "Session") + "</span><strong>" + esc(cur.p.titel) + "</strong></div>",
-        '<button type="button" class="btn btn--ghost modal-back">' + t("← Tilbage til sessionen", "← Back to the session") + '</button><a class="link-arrow" href="billetter.html">' + t("Køb billet →", "Buy ticket →") + "</a>");
+        '<button type="button" class="btn btn--ghost modal-back">' + t("← Tilbage til sessionen", "← Back to the session") + '</button><a class="link-arrow" href="billetter">' + t("Køb billet →", "Buy ticket →") + "</a>");
       var c = dlg.querySelector(".modal-back"); if (c) c.focus();
     };
     var aabn = function () {
