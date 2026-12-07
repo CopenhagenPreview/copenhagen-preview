@@ -3,15 +3,15 @@
     "slug": "program-annonceres-loebende",
     "kategori": "Nyhed",
     "dato": "2026-11-27",
-    "datoTekst": "",
-    "datoTekstEn": "",
-    "forfatter": "",
+    "datoTekst": null,
+    "datoTekstEn": null,
+    "forfatter": null,
     "titel": "De første sessions er annonceret og det fulde program præsenteres i slutningen af januar",
     "titelEn": "The first sessions are announced, and the full programme will be presented at the end of January",
     "uddrag": "Programmet kurateres redaktionelt med både medierne og kommunikationsbranchen for øje.",
     "uddragEn": "The programme is curated editorially with both the media and the communication industry in mind.",
-    "billede": "",
-    "billedeFokus": ""
+    "billede": "/billeder/brooke.jpg",
+    "billedeFokus": null
   },
   {
     "slug": "billetsalget-er-aabent",
