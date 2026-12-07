@@ -1,0 +1,35 @@
+# Bygger nyhedssiderne, hver gang indhold ændres (fx når der gemmes i Pages CMS),
+# og lægger de færdige sider tilbage i repoet, så GitHub Pages viser dem.
+name: Byg sider
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: byg-sider
+  cancel-in-progress: false
+
+jobs:
+  byg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install markdown==3.11
+      - run: python tools/byg.py
+      - name: Gem de byggede sider
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Ingen ændringer"; exit 0; fi
+          git commit -m "Byg sider"
+          git pull --rebase origin main
+          git push origin HEAD:main

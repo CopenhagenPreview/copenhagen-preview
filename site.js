@@ -1,6 +1,6 @@
 /* Copenhagen Preview: henter indhold fra content/*.json (redigeres i Pages CMS) og bygger siderne. */
 (function () {
-  var FILER = ["indstillinger", "billetter", "nyheder", "sessions", "program", "sponsorer", "om", "billetinfo"];
+  var FILER = ["indstillinger", "billetter", "nyheder-oversigt", "sessions", "program", "sponsorer", "om", "billetinfo"];
 
   /* Sprog: de engelske sider ligger i /en/ og har <html lang="en" data-base="../">.
      Indholdet hentes fra de samme filer; hvert tekstfelt kan have et engelsk søskendefelt
@@ -14,7 +14,7 @@
     "Åbning": "Opening", "Velkomst": "Welcome", "Afslutning": "Closing", "Pause": "Break", "Netværk": "Networking",
     "Oplægsholder": "Speaker", "Oplægsholdere": "Speakers", "Taler": "Speaker", "Talere": "Speakers", "Vært": "Host",
     "pr. person": "per person", "under 30 år": "under 30",
-    "Nyhed": "News", "Program": "Programme", "Billetter": "Tickets", "Partnere": "Partners", "Ny taler": "New speaker"
+    "Nyhed": "News", "Tema": "Theme", "Program": "Programme", "Billetter": "Tickets", "Partnere": "Partners", "Ny taler": "New speaker"
   };
   var ord = function (s) { return EN && ORD[s] ? ORD[s] : s; };
   var udfyldt = function (v) {
@@ -74,9 +74,11 @@
   if (/\.html$/.test(location.pathname) || /claude/.test(location.hostname)) {
     document.addEventListener("click", function (e) {
       var a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
-      var m = /^((?:\.\.\/|\.\/)?(?:en\/)?)([a-z-]*)(#.*)?$/.exec(a.getAttribute("href"));
+      var m = /^((?:\.\.\/|\.\/)*)([a-z0-9æøå\/-]*)(#.*)?$/.exec(a.getAttribute("href"));
       if (!m || (!m[1] && !m[2])) return;
-      a.setAttribute("href", m[1].replace(/^\.\/$/, "") + (m[2] || "index") + ".html" + (m[3] || ""));
+      var sti = m[2];
+      sti = !sti || /\/$/.test(sti) ? sti + "index.html" : sti + ".html";
+      a.setAttribute("href", m[1].replace(/^\.\/$/, "") + sti + (m[3] || ""));
     }, true);
   }
 
@@ -88,7 +90,7 @@
 
   function render(C) {
     var S = C.indstillinger || {};
-    var billetter = list(C.billetter), nyheder = list(C.nyheder), sessions = list(C.sessions).filter(function (x) { return !x.skjult; }),
+    var billetter = list(C.billetter), nyheder = list(C["nyheder-oversigt"]), sessions = list(C.sessions).filter(function (x) { return !x.skjult; }),
         program = list(C.program), sponsorer = list(C.sponsorer), om = C.om || {}, info = C.billetinfo || {};
     var tel = function () { return "tel:+45" + String(S.kontaktTelefon || "").replace(/\s/g, ""); };
 
@@ -164,16 +166,25 @@
 
     /* Nyheder */
     if ($("news") && nyheder.length) {
+      var MDR = EN ? ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+                   : ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december"];
+      var nDato = function (n) {
+        if (n.datoTekst) return n.datoTekst;
+        var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(n.dato || ""); if (!m) return "";
+        return EN ? (+m[3]) + " " + MDR[+m[2] - 1] + " " + m[1] : (+m[3]) + ". " + MDR[+m[2] - 1] + " " + m[1];
+      };
       var item = function (n) {
+        var url = "nyheder/" + encodeURIComponent(n.slug);
         return '<article class="news-item">' +
-          '<p class="mono news-meta"><time>' + esc(n.dato) + "</time> · <b>" + esc(ord(n.tag)) + "</b></p>" +
-          "<h3>" + esc(n.titel) + "</h3>" +
-          '<p class="uddrag">' + esc(n.uddrag) + "</p>" +
-          (n.tekst ? "<details><summary>" + t("Læs mere", "Read more") + "</summary><p>" + esc(n.tekst) + "</p></details>" : "") +
+          '<p class="mono news-meta"><time>' + esc(nDato(n)) + "</time> · <b>" + esc(ord(n.kategori || "Nyhed")) + "</b></p>" +
+          '<h3><a href="' + url + '">' + esc(n.titel) + "</a></h3>" +
+          (n.uddrag ? '<p class="uddrag">' + esc(n.uddrag) + "</p>" : "") +
+          '<p><a class="news-mere mono" href="' + url + '">' + t("Læs mere →", "Read more →") + "</a></p>" +
           "</article>";
       };
-      set("news", '<div class="news-lead">' + item(nyheder[0]) + "</div>" +
-        '<div class="news-list">' + nyheder.slice(1).map(item).join("") + "</div>");
+      var vis = nyheder.slice(0, 5);
+      set("news", '<div class="news-lead">' + item(vis[0]) + "</div>" +
+        '<div class="news-list">' + vis.slice(1).map(item).join("") + "</div>");
     }
 
     /* Kasser */

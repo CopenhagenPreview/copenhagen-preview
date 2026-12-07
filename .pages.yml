@@ -9,32 +9,51 @@ media:
 content:
   - name: nyheder
     label: Nyheder
-    type: file
-    path: content/nyheder.json
+    type: collection
+    path: content/nyheder
     format: json
-    list:
-      collapsible:
-        collapsed: true
-        summary: '{dato} · {titel}'
+    filename: '{primary}.json'
+    view:
+      primary: titel
+      fields: [titel, kategori, dato]
+      sort: [dato, titel]
+      default:
+        sort: dato
+        order: desc
     fields:
-      - name: dato
-        label: Dato
-        type: string
-        required: true
-        description: 'Fx "4. nov. 2026". Den øverste nyhed vises stort på forsiden. Træk nyhederne for at ændre rækkefølgen.'
-      - name: datoEn
-        label: Dato (engelsk)
-        type: string
-        description: Vises på den engelske side. Tom = den danske tekst bruges.
-      - name: tag
+      - name: skjult
+        label: Skjul på sitet
+        type: boolean
+        description: 'Slå til for at gemme nyheden som kladde eller skjule den uden at slette den.'
+      - name: kategori
         label: Kategori
         type: select
+        default: Nyhed
         options:
-          values: [Nyhed, Program, Billetter, Partnere, Ny taler]
+          values: [Nyhed, Tema]
+        description: 'Nyhed = om konferencen. Tema = tekster om årets tema. Vises som et lille mærke.'
+      - name: dato
+        label: Dato
+        type: date
+        required: true
+        description: 'Nyhederne sorteres efter dato, nyeste først. Forsiden viser de fem nyeste.'
+      - name: datoTekst
+        label: Vis i stedet for datoen
+        type: string
+        description: 'Valgfrit, fx "Efterår 2026". Tom = datoen vises.'
+      - name: datoTekstEn
+        label: Vis i stedet for datoen (engelsk)
+        type: string
+        description: Vises på den engelske side. Tom = den danske tekst bruges.
+      - name: forfatter
+        label: Forfatter
+        type: string
+        description: 'Valgfrit. Vises som "af …" ved nyheden.'
       - name: titel
         label: Overskrift
         type: string
         required: true
+        description: 'Første gang du gemmer, bliver overskriften også til nyhedens adresse.'
       - name: titelEn
         label: Overskrift (engelsk)
         type: string
@@ -42,20 +61,39 @@ content:
       - name: uddrag
         label: Kort tekst
         type: text
-        description: 'Vises altid under overskriften.'
+        description: 'Vises under overskriften på forsiden og øverst i nyheden, og når nyheden deles.'
       - name: uddragEn
         label: Kort tekst (engelsk)
         type: text
         description: Vises på den engelske side. Tom = den danske tekst bruges.
-      - name: tekst
-        label: Læs mere-tekst
-        type: text
-        description: 'Vises, når man klikker på "Læs mere". Kan være tom.'
-
-      - name: tekstEn
-        label: Læs mere-tekst (engelsk)
-        type: text
+      - name: billede
+        label: Billede
+        type: image
+        description: 'Vises i feedet og øverst i nyheden, og når nyheden deles på fx LinkedIn.'
+      - name: billedeFokus
+        label: Billedets fokuspunkt
+        type: string
+        description: 'Fx "50% 30%". Tom = midten.'
+      - name: billedeAlt
+        label: Billedbeskrivelse
+        type: string
+        description: 'Kort beskrivelse af billedet til skærmlæsere.'
+      - name: billedeTekst
+        label: Billedtekst
+        type: string
+        description: 'Valgfrit. Vises i kursiv under billedet øverst i nyheden.'
+      - name: billedeTekstEn
+        label: Billedtekst (engelsk)
+        type: string
         description: Vises på den engelske side. Tom = den danske tekst bruges.
+      - name: tekst
+        label: Tekst
+        type: rich-text
+        description: 'Indsæt billeder midt i teksten med billedknappen. Skriv en linje i kursiv lige under et billede, så bliver den til billedtekst.'
+      - name: tekstEn
+        label: Tekst (engelsk)
+        type: rich-text
+        description: 'Vises på den engelske side. Tom = den danske tekst vises med en note om, at nyheden kun findes på dansk.'
   - name: sessions
     label: Speakers & sessions (forsiden)
     type: file
