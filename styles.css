@@ -242,17 +242,20 @@ a.slot:hover img { opacity: 0.7; }
 .news-mere:hover { color: var(--signal); }
 
 /* Nyhedsfeed (/nyheder/) */
-.feed { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px 32px; padding: 48px 0 96px; }
-.feed-kort { display: grid; gap: 10px; align-content: start; }
-.feed-link { display: grid; gap: 12px; text-decoration: none; color: inherit; }
-.feed-img { aspect-ratio: 16 / 9; overflow: hidden; background: var(--wash); }
+.feed { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 24px; padding: 48px 0 96px; }
+.feed-kort { display: grid; align-content: start; }
+/* Samme hover som sessions: kant om hele nyheden, løftet med skygge */
+.feed-link { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; border: 1px solid transparent; background: var(--paper); transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s; }
+.feed-link:hover, .feed-link:focus-visible { border-color: var(--ink); transform: translate(-4px, -4px); box-shadow: 6px 6px 0 var(--ink); outline: none; }
+.feed-body { display: grid; gap: 10px; padding: 14px 12px 16px; }
+.feed-img { aspect-ratio: 16 / 9; overflow: hidden; background: var(--wash); border-bottom: 1px solid transparent; transition: border-color 0.18s; }
+.feed-link:hover .feed-img { border-bottom-color: var(--ink); }
 .feed-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 0.2s; }
 .feed-img--tom { display: grid; place-items: center; }
 .feed-img--tom span { font-family: var(--display); font-size: 2rem; color: var(--muted); }
-.feed-link:hover .feed-img img { opacity: 0.8; }
-.feed-link:hover h2 { color: var(--signal); }
+.feed-link:hover h2 { color: var(--ink); }
 .feed-tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 0; }
-.feed-kort h2 { font-size: 1.5rem; line-height: 1.12; letter-spacing: -0.01em; }
+.feed-kort h2 { font-size: 1.22rem; line-height: 1.15; letter-spacing: -0.005em; }
 .byline { color: var(--muted); font-size: 0.76rem; letter-spacing: 0.03em; margin: 0; }
 .byline-navn { color: var(--ink); }
 
@@ -501,7 +504,7 @@ html[lang="en"] .person-txt::after { content: "Read bio +"; }
 }
 @media (prefers-reduced-motion: reduce) {
   .person, .person:hover { transition: none; transform: none; }
-  .box, .box:hover { transition: none; transform: none; }
+  .box, .box:hover, .feed-link, .feed-link:hover { transition: none; transform: none; }
   .modal[open] { animation: none; }
   .stamp, .stamp:hover { transition: none; transform: rotate(-9deg); }
   * { scroll-behavior: auto !important; }

@@ -464,8 +464,8 @@ def feed_body(L, d):
     base = d['B']
     if nyheder:
         kort = ''.join(
-            '<article class="feed-kort"><a class="feed-link" href="%s">%s<p class="feed-tags">%s</p><h2>%s</h2></a>'
-            '<p class="byline mono">%s</p></article>' % (
+            '<article class="feed-kort"><a class="feed-link" href="%s">%s<div class="feed-body"><p class="feed-tags">%s</p><h2>%s</h2>'
+            '<p class="byline mono">%s</p></div></a></article>' % (
                 esc(n['slug']), billede_html(n, base, 'feed-img'), tag(n, L), esc(felt(n, 'titel', L)), byline(n, L))
             for n in nyheder)
     else:
