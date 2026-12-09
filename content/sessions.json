@@ -178,6 +178,45 @@
   {
     "skjult": false,
     "type": "Session",
+    "engelsk": false,
+    "titel": "China Speed – Kan vi konkurrere med en udvikling vi ikke forstår?",
+    "titelEn": "China Speed – How do we compete if we don’t understand?",
+    "billede": "/billeder/Screenshot 2026-12-06 at 17.40.55.png",
+    "billedeHele": false,
+    "beskrivelse": "Har vi i Europa egentlig forstået, hvor hurtigt den teknologiske udvikling i Kina bevæger sig? Og hvad kan vi lære af det?\n",
+    "beskrivelseEn": "Have we in Europe really understood the pace of technological development in China?",
+    "mere": [
+      "Med afsæt i førstehåndsoplevelser fra Shanghai og Kinas svar på Silicon Valley, Hangzhou, tager Pernille Holbøll os tættere på China Speed, scale, leapfrogging, robotteknologi, neurotech og AI-automatisering af stort set alt. Det er en udvikling, der både imponerer og bekymrer, og som udfordrer vores forståelse af innovation, digitalisering og konkurrenceevne.\n",
+      "Hvad betyder det for kommercielle medier og public service-\nmedier, når teknologi, platforme og AI omkalfatrer adgangen til information, relationen til brugerne og fundamentet for vores medieforretninger?\n\nHvad kan vi lære af udviklingen i et land uden en teknologisk stopknap, men også uden demokrati og fri journalistik?"
+    ],
+    "mereEn": [
+      "Drawing on first-hand experience from Shanghai and Hangzhou, China’s answer to Silicon Valley, Pernille Holbøll takes us inside China Speed: scale, leapfrogging, robotics, neurotech and the AI-powered automation of almost everything. It is impressive, overwhelming and concerning all at once.",
+      "What does this mean for commercial and public service media, as AI reshapes access to information, audience relationships and media business models? And what can we learn from a country with no technological pause button, but also no democracy or free press?"
+    ],
+    "talereLabel": "Speaker",
+    "talereLabelEn": "Speaker",
+    "talere": "Pernille Holbøll",
+    "personer": [
+      {
+        "skjult": false,
+        "navn": "Pernille Holbøll",
+        "rolle": "Speaker",
+        "billede": "/billeder/pernille-holboell-better-collective.webp",
+        "bio": [
+          "Pernille Holbøll er uddannet journalist og har en mangeårig karriere som medieleder og ansvarshavende chefredaktør i krydsfeltet mellem strategi, journalistik, forretning og teknologi.\n\nHun har ledet både danske og internationale medier med publicistisk, strategisk og kommercielt ansvar og har gennem sin karriere arbejdet med digital transformation og organisatorisk udvikling.\n\nHun er særligt optaget af, hvordan organisationer i en tid med store teknologiske og samfundsmæssige forandringer udvikler deres forretning, styrker deres relevans og tager ansvar for den rolle, de spiller i samfundet.\n\nHun læser en Executive MBA på Copenhagen Business School med specialisering i AI og digitalisering."
+        ],
+        "bioEn": [
+          "Pernille Holbøll is a media executive and former editor-in-chief with extensive experience leading major media brands at the intersection of journalism, business, strategy and technology.",
+          "She has led both Danish and international media organisations, holding editorial, strategic and commercial responsibility. Throughout her career, she has worked with digital transformation and organisational development.",
+          "She is particularly interested in how organisations develop their businesses, strengthen their relevance and take responsibility for the role they play in society at a time of profound technological and societal change.",
+          "She is currently pursuing an Executive MBA at Copenhagen Business School, specialising in AI and digitalisation."
+        ]
+      }
+    ]
+  },
+  {
+    "skjult": false,
+    "type": "Session",
     "engelsk": true,
     "titel": "Mennesker i lænestole - hvad sker der på YouTube lige nu?",
     "titelEn": "People in armchairs: what’s happening on YouTube right now?",
@@ -211,45 +250,6 @@
           "Joe Bergan is Head of News, Media and Society Partnerships at YouTube Northern Europe.",
           "Originally from the United States, he began his career at NBC News in New York before moving to YouTube, where he has spent the past ten years working across the Nordics.",
           "Based in Stockholm, he has led YouTube’s work in Denmark, Norway and Finland, partnering with creators, news publishers, TV and radio broadcasters, and podcasters who want to use YouTube to grow their business or brand."
-        ]
-      }
-    ]
-  },
-  {
-    "skjult": false,
-    "type": "Session",
-    "engelsk": false,
-    "titel": "China Speed – Kan vi konkurrere med en udvikling vi ikke forstår?",
-    "titelEn": "China Speed – How do we compete if we don’t understand?",
-    "billede": "/billeder/Screenshot 2026-12-06 at 17.40.55.png",
-    "billedeHele": false,
-    "beskrivelse": "Har vi i Europa egentlig forstået, hvor hurtigt den teknologiske udvikling i Kina bevæger sig? Og hvad kan vi lære af det?\n",
-    "beskrivelseEn": "Have we in Europe really understood the pace of technological development in China?",
-    "mere": [
-      "Med afsæt i førstehåndsoplevelser fra Shanghai og Kinas svar på Silicon Valley, Hangzhou, tager Pernille Holbøll os tættere på China Speed, scale, leapfrogging, robotteknologi, neurotech og AI-automatisering af stort set alt. Det er en udvikling, der både imponerer og bekymrer, og som udfordrer vores forståelse af innovation, digitalisering og konkurrenceevne.\n",
-      "Hvad betyder det for kommercielle medier og public service-\nmedier, når teknologi, platforme og AI omkalfatrer adgangen til information, relationen til brugerne og fundamentet for vores medieforretninger?\n\nHvad kan vi lære af udviklingen i et land uden en teknologisk stopknap, men også uden demokrati og fri journalistik?"
-    ],
-    "mereEn": [
-      "Drawing on first-hand experience from Shanghai and Hangzhou, China’s answer to Silicon Valley, Pernille Holbøll takes us inside China Speed: scale, leapfrogging, robotics, neurotech and the AI-powered automation of almost everything. It is impressive, overwhelming and concerning all at once.",
-      "What does this mean for commercial and public service media, as AI reshapes access to information, audience relationships and media business models? And what can we learn from a country with no technological pause button, but also no democracy or free press?"
-    ],
-    "talereLabel": "Speaker",
-    "talereLabelEn": "Speaker",
-    "talere": "Pernille Holbøll",
-    "personer": [
-      {
-        "skjult": false,
-        "navn": "Pernille Holbøll",
-        "rolle": "Speaker",
-        "billede": "/billeder/pernille-holboell-better-collective.webp",
-        "bio": [
-          "Pernille Holbøll er uddannet journalist og har en mangeårig karriere som medieleder og ansvarshavende chefredaktør i krydsfeltet mellem strategi, journalistik, forretning og teknologi.\n\nHun har ledet både danske og internationale medier med publicistisk, strategisk og kommercielt ansvar og har gennem sin karriere arbejdet med digital transformation og organisatorisk udvikling.\n\nHun er særligt optaget af, hvordan organisationer i en tid med store teknologiske og samfundsmæssige forandringer udvikler deres forretning, styrker deres relevans og tager ansvar for den rolle, de spiller i samfundet.\n\nHun læser en Executive MBA på Copenhagen Business School med specialisering i AI og digitalisering."
-        ],
-        "bioEn": [
-          "Pernille Holbøll is a media executive and former editor-in-chief with extensive experience leading major media brands at the intersection of journalism, business, strategy and technology.",
-          "She has led both Danish and international media organisations, holding editorial, strategic and commercial responsibility. Throughout her career, she has worked with digital transformation and organisational development.",
-          "She is particularly interested in how organisations develop their businesses, strengthen their relevance and take responsibility for the role they play in society at a time of profound technological and societal change.",
-          "She is currently pursuing an Executive MBA at Copenhagen Business School, specialising in AI and digitalisation."
         ]
       }
     ]
