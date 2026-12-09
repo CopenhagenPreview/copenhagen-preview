@@ -262,8 +262,8 @@
     "titelEn": "The global consumer brand: On the offensive in a turbulent world",
     "billede": "/billeder/Jasper 20Carlberg 20Pandora 20assembly 2023394_Original 20file.png",
     "billedeHele": false,
-    "beskrivelse": "Pandora's Senior Vice President Mads Twomey-Madsen fortæller, hvordan de arbejder, når ambassadører, influencers og AI taler på virksomhedens vegne. Hvorfor Pamela Anderson? Hvad styrer man, og hvad slipper man? Hvad ligger der i bunden af æsken?",
-    "beskrivelseEn": "Pandora Senior Vice President, Mads Twomey-Madsen, shares how they work across media, influencers, politics and employees to set a new agenda in a traditional industry. When does something become communication? What do you control, and what do you let go of?",
+    "beskrivelse": "Pandora's Senior Vice President Mads Twomey-Madsen fortæller, hvordan de arbejder, når ambassadører, influencers og AI taler på virksomhedens vegne.  Hvad styrer man, og hvad slipper man? Hvad ligger der i bunden af æsken?",
+    "beskrivelseEn": "Pandora Senior Vice President, Mads Twomey-Madsen, shares how they work across media, when ambassadors, influencers, and AI speak for the company. What do you control, and what do you let go of?",
     "mere": [
       "Corporate communication hos verdens største smykkebrand, Pandora, byder på store muligheder og dilemmaer - og udfordrer evnen til at spille strategisk og offensivt. \n",
       "Pandora's Senior Vice President Mads Twomey-Madsen fortæller, hvordan de arbejder, når ambassadører, influencers og AI taler på virksomhedens vegne. Hvorfor Pamela Anderson? Hvad styrer man, og hvad slipper man? Hvad ligger der i bunden af æsken?",
@@ -299,7 +299,8 @@
           "He has held senior communications and sustainability roles at Novozymes (now Novonesis) and Ericsson, and he has served on the board of the agency Advice.\nHe sits on the Confederation of Danish Industry's sustainability council and the Danish Design Centre's alliance for circular industrial design.",
           "His expertise spans strategic communications, ESG, change management and executive advisory. He holds an M.Sc. in International Business from CBS."
         ],
-        "url": "https://www.linkedin.com/in/mads-twomey-madsen/"
+        "url": "https://www.linkedin.com/in/mads-twomey-madsen/",
+        "linkTekst": "LinkedIn"
       }
     ]
   }
