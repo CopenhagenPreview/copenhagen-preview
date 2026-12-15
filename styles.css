@@ -234,7 +234,6 @@ a.slot:hover img { opacity: 0.7; }
 
 /* Nyheder: kategori-mærker */
 .tag--Nyhed { background: var(--signal); border-color: var(--signal); color: var(--paper); }
-.tag--Tema { background: var(--ink); color: var(--paper); }
 .section-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .news-item h3 a { text-decoration: none; }
 .news-item h3 a:hover { color: var(--signal); }
@@ -276,7 +275,7 @@ a.slot:hover img { opacity: 0.7; }
 .artikel-tekst h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.12; letter-spacing: -0.015em; margin-top: 1.8em; }
 .artikel-tekst h3 { font-size: 1.35rem; line-height: 1.2; margin-top: 1.5em; }
 .artikel-tekst figure { margin: 2em 0; }
-.artikel-tekst a { color: var(--signal); }
+.artikel-tekst a { color: var(--signal); overflow-wrap: anywhere; }
 .artikel-tekst blockquote { font-family: var(--display); font-style: italic; font-size: 1.45rem; line-height: 1.35; border-left: 2px solid var(--ink); padding-left: 20px; margin-left: 0; }
 .artikel-tekst ul, .artikel-tekst ol { padding-left: 1.3em; }
 .artikel-tekst li + li { margin-top: 0.4em; }
@@ -409,8 +408,8 @@ html.modal-open, html.modal-open body { overflow: hidden; }
 .tag--Speaker { background: var(--ink); color: var(--paper); }
 .tag--Sessionvært { border-color: var(--ink); }
 .tag--Dagens-vært { background: var(--ink); color: var(--paper); }
-.tag--Session { background: var(--signal); border-color: var(--signal); color: var(--paper); }
-.tag--Tema, .tag--Åbning { border-color: var(--signal); color: var(--signal); }
+.tag--Session, .tag--Tema { background: var(--signal); border-color: var(--signal); color: var(--paper); }
+.tag--Åbning { border-color: var(--signal); color: var(--signal); }
 .tag--Det-store-billede { background: var(--ink); color: var(--paper); }
 .tag--Praksis { background: var(--signal); border-color: var(--signal); color: var(--paper); }
 .contact-item .link-arrow { justify-self: start; }
