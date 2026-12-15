@@ -144,8 +144,16 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .news-lead { grid-column: span 7; border-right: 1px solid var(--ink); padding-right: 32px; display: grid; gap: 14px; align-content: start; }
 .news-list { grid-column: span 5; display: grid; grid-auto-rows: auto; align-content: space-between; }
 .news-item { display: grid; gap: 8px; }
-.news-list .news-item { border-top: 1px solid var(--ink); padding: 16px 0 18px; }
+.news-list .news-item { border-top: 1px solid var(--ink); padding: 12px 0; gap: 5px; }
 .news-list .news-item:first-child { border-top: 0; padding-top: 0; }
+.news-list .news-item:last-child { padding-bottom: 0; }
+.news-list .uddrag { font-size: 0.95rem; line-height: 1.4; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+@media (max-width: 1240px) { .news-list .uddrag { -webkit-line-clamp: 1; } }
+@media (max-width: 960px) { .news { gap: 18px; } .news-list .news-item { padding: 10px 0; } }
+/* Hele nyheden i listen er klikbar */
+.news-list .news-item { position: relative; }
+.news-list h3 a::after { content: ""; position: absolute; inset: 0; }
+.news-list .news-item:hover h3 a { color: var(--signal); }
 .news-meta { color: var(--muted); }
 .news-meta b { color: var(--signal); font-weight: 500; }
 .news-lead h3 { font-size: clamp(1.8rem, 2.9vw, 2.4rem); line-height: 1.05; letter-spacing: -0.02em; }
@@ -153,7 +161,7 @@ html.laster main, html.laster .footer, html.laster .logo img { visibility: hidde
 .news-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 0.2s; }
 .news-img:hover img { opacity: 0.85; }
 .news-lead .uddrag { font-size: 1.05rem; max-width: 36em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
-.news-list h3 { font-size: 1.45rem; line-height: 1.12; }
+.news-list h3 { font-size: 1.28rem; line-height: 1.12; }
 .news-item details summary { cursor: pointer; font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.05em; text-transform: uppercase; list-style: none; display: inline-block; border-bottom: 1px solid currentColor; }
 .news-item details summary::-webkit-details-marker { display: none; }
 .news-item details summary:hover { color: var(--signal); }

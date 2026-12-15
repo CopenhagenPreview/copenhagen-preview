@@ -173,7 +173,7 @@
         var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(n.dato || ""); if (!m) return "";
         return EN ? (+m[3]) + " " + MDR[+m[2] - 1] + " " + m[1] : (+m[3]) + ". " + MDR[+m[2] - 1] + " " + m[1];
       };
-      /* Den nyeste nyhed vises stort med billede; de næste fire kun med dato og overskrift */
+      /* Den nyeste nyhed vises stort med billede; de næste fire med overskrift og begyndelsen af teksten */
       var item = function (n, stor) {
         var url = "nyheder/" + encodeURIComponent(n.slug);
         var fokus = /^[\d.]+% [\d.]+%$/.test(n.billedeFokus || "") ? ' style="object-position:' + n.billedeFokus + '"' : "";
@@ -181,7 +181,7 @@
           (stor && n.billede ? '<a class="news-img" href="' + url + '" tabindex="-1" aria-hidden="true"><img src="' + esc(src(n.billede)) + '" alt=""' + fokus + "></a>" : "") +
           '<p class="mono news-meta"><time>' + esc(nDato(n)) + "</time> · <b>" + esc(ord(n.kategori || "Nyhed")) + "</b></p>" +
           '<h3><a href="' + url + '">' + esc(n.titel) + "</a></h3>" +
-          (stor && n.uddrag ? '<p class="uddrag">' + esc(n.uddrag) + "</p>" : "") +
+          (n.uddrag ? '<p class="uddrag">' + esc(n.uddrag) + "</p>" : "") +
           (stor ? '<p><a class="news-mere mono" href="' + url + '">' + t("Læs mere →", "Read more →") + "</a></p>" : "") +
           "</article>";
       };
