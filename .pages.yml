@@ -35,7 +35,6 @@ content:
       - name: dato
         label: Dato
         type: date
-        required: true
         description: 'Nyhederne sorteres efter dato, nyeste først. Forsiden viser de fem nyeste.'
       - name: datoTekst
         label: Vis i stedet for datoen
@@ -52,7 +51,6 @@ content:
       - name: titel
         label: Overskrift
         type: string
-        required: true
         description: 'Første gang du gemmer, bliver overskriften også til nyhedens adresse.'
       - name: titelEn
         label: Overskrift (engelsk)
@@ -120,7 +118,6 @@ content:
       - name: titel
         label: Titel
         type: string
-        required: true
       - name: titelEn
         label: Titel (engelsk)
         type: string
@@ -194,7 +191,6 @@ content:
           - name: navn
             label: Navn
             type: string
-            required: true
           - name: rolle
             label: Rolle
             type: select
@@ -243,7 +239,6 @@ content:
       - name: start
         label: Tidspunkt
         type: string
-        required: true
         description: 'Fx "9.30" eller "Formiddag".'
       - name: type
         label: Type
@@ -258,7 +253,6 @@ content:
       - name: titel
         label: Titel
         type: string
-        required: true
       - name: titelEn
         label: Titel (engelsk)
         type: string
@@ -314,7 +308,6 @@ content:
       - name: navn
         label: Navn
         type: string
-        required: true
       - name: navnEn
         label: Navn (engelsk)
         type: string
@@ -467,7 +460,6 @@ content:
           - name: navn
             label: Navn
             type: string
-            required: true
           - name: logo
             label: Logo
             type: image
