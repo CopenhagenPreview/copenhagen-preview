@@ -1,27 +1,5 @@
 [
   {
-    "skjult": false,
-    "type": "Dagens vært",
-    "engelsk": false,
-    "titel": "Felicia Elisabeth Jackson",
-    "billede": "/billeder/felicia-jackson.jpg",
-    "billedeFokus": "50% 25%",
-    "billedeHele": false,
-    "beskrivelse": "Felicia Jackson er medie- og indholdsleder og strategisk kommunikationsrådgiver. Hun bygger partnerskaber mellem broadcastere, streamingtjenester, skabere og publikum og forbinder den danske mediebranche med den globale udvikling inden for indhold og teknologi.",
-    "beskrivelseEn": "Felicia Jackson is a media and content executive and strategic communications adviser. She builds partnerships between broadcasters, streamers, creators and audiences, connecting the Danish media industry with global developments in content and technology.",
-    "mere": [
-      "Felicia Jackson er medie- og indholdsleder og strategisk kommunikationsrådgiver.\n",
-      "Hun bygger partnerskaber mellem broadcastere, streamingtjenester, skabere og publikum og forbinder den danske mediebranche med den globale udvikling inden for indhold og teknologi.",
-      "Hun rådgiver virksomheder, fonde og medieorganisationer om kommunikation, indholdsstrategi og publikumsengagement. Hun grundlagde og ledede THIS – Future of Media & Content, var med til at stifte CPH Transform og har stået i spidsen for Copenhagen TV Festival. Hun har tidligere arbejdet i DR, hvor hun var seniorkonsulent, og på TV 2. I sit arbejde undersøger hun, hvor medier, teknologi og demokrati mødes, med fokus på inklusion, diversitet og bæredygtighed."
-    ],
-    "mereEn": [
-      "Felicia Jackson is a media and content executive and strategic communications adviser.",
-      "She builds partnerships between broadcasters, streamers, creators and audiences, connecting the Danish media industry with global developments in content and technology.",
-      "She advises companies, foundations and media organisations on communication, content strategy and audience engagement. She founded and directed THIS – Future of Media & Content, co-founded CPH Transform and has headed Copenhagen TV Festival. Her background includes DR, where she was a senior consultant, and TV 2. Her work explores where media, technology and democracy meet, with a focus on inclusion, diversity and sustainability."
-    ],
-    "personer": []
-  },
-  {
     "skjult": true,
     "type": "Session",
     "engelsk": true,
@@ -307,8 +285,14 @@
   },
   {
     "skjult": true,
+    "type": "Session",
     "engelsk": false,
+    "titel": "Det, vi ikke taler om, handler vi ikke på",
+    "titelEn": "What we don't talk about, we don't act on",
+    "billede": "/billeder/andel-collage-3x2.png",
     "billedeHele": false,
+    "beskrivelse": "Kan humor få flere danskere til at tale om klimaet? Kan provokationer? Ja, lyder svaret fra energikoncernen Andel. Energikæmpen er blevet berømt og berygtet for den ene vilde kampagne efter den anden.",
+    "beskrivelseEn": "Can humour get more Danes talking about the climate? Can provocation? Yes, says the energy group Andel. The energy giant has become famous, and infamous, for one wild campaign after another.",
     "mere": [
       "Kan humor få flere danskere til at tale om klimaet? Kan provokationer? Ja, lyder svaret fra energikoncernen Andel. Energikæmpen er blevet berømt og berygtet for den ene vilde kampagne efter den anden, senest med tegneren Morgenthaler i en stor outdoorkampagne.",
       "Vi danskere vil have, at der sker noget på klimaområdet. Men mange af os tror, vi står alene med vores frygt for klimakollaps. Det gør vi ikke. Den tavshed vil Andel bryde.\nKommunikationsdirektør Rikke Trikker fortæller om tankerne bag. Hvad har virket, hvad har ikke, og hvad er det næste? Og hvornår helliger målet midlet?\n"
@@ -317,33 +301,46 @@
       "Can humour get more Danes talking about the climate? Can provocation? Yes, says the energy group Andel. The energy giant has become famous, and infamous, for one wild campaign after another, most recently a large outdoor campaign with the cartoonist Morgenthaler.",
       "The Danes want to see action on climate. But many of us believe we are alone in our fear of climate collapse. We are not. Andel wants to break that silence.\nCommunications director Rikke Trikker explains the thinking behind it. What has worked, what hasn't, and what comes next? And when does the end justify the means?\n"
     ],
+    "talereLabel": "Speaker",
+    "talereLabelEn": "Speaker",
+    "talere": "Rikke Harbo Trikker ",
+    "talereEn": "Rikke Harbo Trikker ",
     "personer": [
       {
         "skjult": false,
+        "navn": "Rikke Harbo Trikker ",
+        "rolle": "Speaker",
         "bio": [
           "Rikke Harbo Trikker er Senior Vice President for HR, kommunikation, brand og stakeholder relations i Andel og sidder i koncernledelsen. Hun er en markant stemme i kommunikationsbranchen og en af erhvervslivets tydeligste stemmer i klimadebatten. Det gælder også nu, hvor den grønne omstilling mange steder er blevet rullet tilbage. Andel har blandt andet givet sin annonceplads til uafhængig klimajournalistik, da mediernes klimadækning faldt. Hun var tidligere koncernens kommunikationsdirektør og har arbejdet i DR, Lindpro og Compass. Cand.mag. fra Aalborg Universitet og lederuddannet fra Henley Business School."
         ],
         "bioEn": [
           "Rikke Harbo Trikker is Senior Vice President for HR, Communications, Brand and Stakeholder Relations at Andel and a member of the group's executive management. She is a prominent voice in the communications industry and one of the business world's clearest voices in the climate debate, also now that the green transition has been rolled back in many places. Among other things, Andel gave its advertising space to independent climate journalism when media coverage of the climate declined. She was previously the group's communications director and has worked at DR, Lindpro and Compass. She holds an MA from Aalborg University and has completed executive leadership training at Henley Business School."
-        ],
-        "rolle": "Speaker",
-        "navn": "Rikke Harbo Trikker "
+        ]
       },
       {
-        "skjult": false,
-        "bio": [],
-        "bioEn": []
+        "skjult": false
       }
+    ]
+  },
+  {
+    "skjult": false,
+    "type": "Dagens vært",
+    "engelsk": false,
+    "titel": "Felicia Elisabeth Jackson",
+    "billede": "/billeder/felicia-jackson.jpg",
+    "billedeFokus": "50% 25%",
+    "billedeHele": false,
+    "beskrivelse": "Felicia Jackson er medie- og indholdsleder og strategisk kommunikationsrådgiver. Hun bygger partnerskaber mellem broadcastere, streamingtjenester, skabere og publikum og forbinder den danske mediebranche med den globale udvikling inden for indhold og teknologi.",
+    "beskrivelseEn": "Felicia Jackson is a media and content executive and strategic communications adviser. She builds partnerships between broadcasters, streamers, creators and audiences, connecting the Danish media industry with global developments in content and technology.",
+    "mere": [
+      "Felicia Jackson er medie- og indholdsleder og strategisk kommunikationsrådgiver.\n",
+      "Hun bygger partnerskaber mellem broadcastere, streamingtjenester, skabere og publikum og forbinder den danske mediebranche med den globale udvikling inden for indhold og teknologi.",
+      "Hun rådgiver virksomheder, fonde og medieorganisationer om kommunikation, indholdsstrategi og publikumsengagement. Hun grundlagde og ledede THIS – Future of Media & Content, var med til at stifte CPH Transform og har stået i spidsen for Copenhagen TV Festival. Hun har tidligere arbejdet i DR, hvor hun var seniorkonsulent, og på TV 2. I sit arbejde undersøger hun, hvor medier, teknologi og demokrati mødes, med fokus på inklusion, diversitet og bæredygtighed."
     ],
-    "type": "Session",
-    "titel": "Det, vi ikke taler om, handler vi ikke på",
-    "titelEn": "What we don't talk about, we don't act on",
-    "billede": "/billeder/andel-collage-3x2.png",
-    "beskrivelse": "Kan humor få flere danskere til at tale om klimaet? Kan provokationer? Ja, lyder svaret fra energikoncernen Andel. Energikæmpen er blevet berømt og berygtet for den ene vilde kampagne efter den anden.",
-    "beskrivelseEn": "Can humour get more Danes talking about the climate? Can provocation? Yes, says the energy group Andel. The energy giant has become famous, and infamous, for one wild campaign after another.",
-    "talereLabel": "Speaker",
-    "talereLabelEn": "Speaker",
-    "talere": "Rikke Harbo Trikker ",
-    "talereEn": "Rikke Harbo Trikker "
+    "mereEn": [
+      "Felicia Jackson is a media and content executive and strategic communications adviser.",
+      "She builds partnerships between broadcasters, streamers, creators and audiences, connecting the Danish media industry with global developments in content and technology.",
+      "She advises companies, foundations and media organisations on communication, content strategy and audience engagement. She founded and directed THIS – Future of Media & Content, co-founded CPH Transform and has headed Copenhagen TV Festival. Her background includes DR, where she was a senior consultant, and TV 2. Her work explores where media, technology and democracy meet, with a focus on inclusion, diversity and sustainability."
+    ]
   }
 ]
