@@ -276,6 +276,7 @@ a.slot:hover img { opacity: 0.7; }
 .artikel-tekst h3 { font-size: 1.35rem; line-height: 1.2; margin-top: 1.5em; }
 .artikel-tekst figure { margin: 2em 0; }
 .artikel-tekst a { color: var(--signal); overflow-wrap: anywhere; }
+.artikel-tekst .video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--ink); }
 .artikel-tekst blockquote { font-family: var(--display); font-style: italic; font-size: 1.45rem; line-height: 1.35; border-left: 2px solid var(--ink); padding-left: 20px; margin-left: 0; }
 .artikel-tekst ul, .artikel-tekst ol { padding-left: 1.3em; }
 .artikel-tekst li + li { margin-top: 0.4em; }

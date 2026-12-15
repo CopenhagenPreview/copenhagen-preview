@@ -413,6 +413,14 @@ def md_til_html(tekst, base):
     h = re.sub(r'<p>\s*(<img[^>]+>)\s*</p>\s*<p>\s*<em>(.*?)</em>\s*</p>',
                r'<figure>\1<figcaption>\2</figcaption></figure>', h, flags=re.S)
     h = re.sub(r'<p>\s*(<img[^>]+>)\s*</p>', r'<figure>\1</figure>', h)
+    # Et YouTube-link alene på en linje bliver til en afspiller (evt. med kursiv tekst under)
+    yt = r'(?:https?://)(?:www\.)?(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})[^\s<"]*'
+    def video(m):
+        cap = '<figcaption>%s</figcaption>' % m.group(2) if m.group(2) else ''
+        return ('<figure><iframe class="video" src="https://www.youtube-nocookie.com/embed/%s" title="Video" loading="lazy" '
+                'allow="encrypted-media; picture-in-picture; fullscreen" '
+                'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>%s</figure>') % (m.group(1), cap)
+    h = re.sub(r'<p>\s*(?:<a [^>]*>)?' + yt + r'(?:</a>)?\s*</p>(?:\s*<p>\s*<em>([^<]*)</em>\s*</p>)?', video, h)
     return h
 
 
