@@ -1,5 +1,19 @@
 [
   {
+    "slug": "copenhagen-preview-2027-de-foerste-fire-talere",
+    "kategori": "Nyhed",
+    "dato": "2026-12-11",
+    "datoTekst": "",
+    "datoTekstEn": "",
+    "forfatter": "Timme Bisgaard Munk",
+    "titel": "Copenhagen Preview 2027: de første fire talere",
+    "titelEn": "",
+    "uddrag": "Den 11. marts 2027 samler Copenhagen Review of Communication kommunikations- og mediefolk på Nørrebro Teater til en hel dag om, hvor faget og medierne er på vej hen. Her er de første fire talere.",
+    "uddragEn": "",
+    "billede": "/billeder/Nyhedsopslag/talere-00-forside.png",
+    "billedeFokus": ""
+  },
+  {
     "slug": "ais-plan-for-k-afdelingen-de-naeste-20-ansatte-er-agenter",
     "kategori": "Tema",
     "dato": "2026-12-03",
@@ -11,6 +25,48 @@
     "uddrag": "Andrew Bruce Smith bad Claude Fable 5.2 om at tegne fremtidens kommunikationsafdeling. Den foreslog 20 agenter og fem mennesker. Det mest interessante er, hvordan afdelingen bliver organiseret, mere end hvad maskinerne kan.",
     "uddragEn": "",
     "billede": "/billeder/Nyhedsopslag/photo-1579566346927-c68383817a25.png",
+    "billedeFokus": ""
+  },
+  {
+    "slug": "post-the-lie-hvorfor-vi-ikke-kan-lade-vaere-med-at-kigge-paa-elizabeth-holmes",
+    "kategori": "Tema",
+    "dato": "2026-11-27",
+    "datoTekst": "",
+    "datoTekstEn": "",
+    "forfatter": "Timme Bisgaard Munk",
+    "titel": "Post the lie. Hvorfor vi ikke kan lade være med at kigge på Elizabeth Holmes",
+    "titelEn": "",
+    "uddrag": "På Elizabeth Holmes' skrivebord i Theranos var der et lille skilt, hvorpå der stod: What Would You Do If You Knew You Would Not Fail? Lyve var hendes svar, for at fejle var ikke en mulighed. Siden hun var barn, havde hun drømt om at blive multimillionær.",
+    "uddragEn": "",
+    "billede": "/billeder/Nyhedsopslag/holmes-00-forside.png",
+    "billedeFokus": ""
+  },
+  {
+    "slug": "skal-du-tie-eller-eje-skandalen-den-der-framer-foerst-framer-bedst",
+    "kategori": "Tema",
+    "dato": "2026-11-23",
+    "datoTekst": "",
+    "datoTekstEn": "",
+    "forfatter": "Timme Bisgaard Munk",
+    "titel": "Skal du tie eller eje skandalen? Den, der framer først, framer bedst",
+    "titelEn": "",
+    "uddrag": "Det er 10.000-kronersspørgsmålet, der har holdt kommunikationsrådgivere vågne i årtier. Et nyt studie i Journal of Public Relations Research giver et klart svar: Den, der selv navngiver anklagen, før modstanderen gør det, beskytter sit omdømme bedst. Den, der framer først, framer bedst.",
+    "uddragEn": "",
+    "billede": "/billeder/Nyhedsopslag/skandalen-00-forside.png",
+    "billedeFokus": ""
+  },
+  {
+    "slug": "ai-tvinger-os-til-at-genoverveje-hvad-vi-synes-er-godt",
+    "kategori": "Tema",
+    "dato": "2026-11-21",
+    "datoTekst": "",
+    "datoTekstEn": "",
+    "forfatter": "Rasmus Thomsen, konsulent",
+    "titel": "AI tvinger os til at genoverveje, hvad vi synes er godt",
+    "titelEn": "",
+    "uddrag": "Jeg misunder nogle gange de mennesker, der med stor sikkerhed kan fortælle os, hvad kunstig intelligens kommer til at betyde for fremtiden. Ofte enten som vores redning eller vores undergang.",
+    "uddragEn": "",
+    "billede": "/billeder/Nyhedsopslag/godt-00-forside.png",
     "billedeFokus": ""
   },
   {
@@ -54,5 +110,19 @@
     "uddragEn": "",
     "billede": "/billeder/Nyhedsopslag/photo-1710322144652-bcea73280334.png",
     "billedeFokus": "50% 27%"
+  },
+  {
+    "slug": "comeback-til-mennesker-hvis-vi-toer",
+    "kategori": "Tema",
+    "dato": "2026-06-12",
+    "datoTekst": "",
+    "datoTekstEn": "",
+    "forfatter": "Pernille Holbøll og Felicia Elisabeth Jackson",
+    "titel": "Comeback til mennesker, hvis vi tør",
+    "titelEn": "",
+    "uddrag": "SXSW London 2026 løb af stablen 1.–6. juni i Shoreditch, hvor det var andet år for den europæiske udgave af den legendariske Austin-festival, der går tilbage til 1987 i Texas.",
+    "uddragEn": "",
+    "billede": "/billeder/Nyhedsopslag/comeback-00-forside.png",
+    "billedeFokus": ""
   }
 ]
