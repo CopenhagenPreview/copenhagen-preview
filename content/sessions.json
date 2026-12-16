@@ -1,6 +1,6 @@
 [
   {
-    "skjult": true,
+    "skjult": false,
     "type": "Session",
     "engelsk": true,
     "titel": "Historien bag brand storytelling: Hvad Roomies kan lære os",
@@ -69,7 +69,7 @@
     ]
   },
   {
-    "skjult": true,
+    "skjult": false,
     "type": "Session",
     "engelsk": false,
     "titel": "Det, vi ikke taler om, handler vi ikke på",
@@ -106,7 +106,7 @@
     ]
   },
   {
-    "skjult": true,
+    "skjult": false,
     "type": "Session",
     "engelsk": false,
     "titel": "Pandora: Offensiv agenda i en turbulent verden",
